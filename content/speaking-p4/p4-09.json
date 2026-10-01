@@ -1,0 +1,35 @@
+{
+  "id": "p4-09",
+  "title": "A teacher who influenced me",
+  "p4": {
+    "questions": [
+      "Tell me about a teacher who had a big influence on you.",
+      "Why do you think this teacher was so good at their job?",
+      "Do you think teachers are still as important now that so much information is online?"
+    ]
+  },
+  "plan": [
+    [
+      "Marta, maths, secondary school",
+      "puzzles every Friday",
+      "after-school science club"
+    ],
+    [
+      "passionate, contagious",
+      "patient, no stupid questions",
+      "believed in us"
+    ],
+    [
+      "info ≠ understanding",
+      "motivation, notices you're lost",
+      "AI tools",
+      "screens → switch off"
+    ]
+  ],
+  "model": "The teacher who influenced me most was my maths teacher in secondary school, a woman called Marta. Before I had her, I thought maths was just memorising formulas, and I was getting fairly average marks. But she taught it as if it were a series of puzzles. Every Friday she'd give us a problem that wasn't in the textbook, and whoever solved it first got to choose the music for the next lesson. She also started a small science club after school, and that's where I discovered how much I enjoyed solving problems. Without her, I honestly don't think I'd have studied engineering.\n\nMoving on to why she was so good, I think it was a combination of things. She was clearly passionate about her subject, and that enthusiasm was contagious. She was also incredibly patient: she never made you feel stupid for asking a question twice. Above all, she believed in students who didn't believe in themselves.\n\nAs for whether teachers are still important now that everything's online, I'd say they're more important than ever. It's true that you can find any information in seconds, and AI tools can explain almost anything. Having said that, information isn't the same as understanding. A good teacher notices when you're lost, keeps you motivated and shows you what's worth learning. If schools tried to replace teachers with screens, I think a lot of students would simply switch off.\n\nAll in all, technology can support teachers, but it can't replace the human side of the job.",
+  "tips_es": [
+    "Adjetivos de personalidad B2 para describir al profesor (enthusiastic, patient, demanding, inspiring) y una frase con «as if» («she taught it as if it were a puzzle»).",
+    "La Q2 pide razones: ordénalas con «First of all… She was also… Above all…».",
+    "En la Q3 concede y rebate: «It's true that… Having said that, information isn't the same as understanding»."
+  ]
+}

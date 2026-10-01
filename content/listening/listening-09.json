@@ -1,0 +1,295 @@
+{
+  "id": "listening-09",
+  "title": "Listening 9",
+  "p1": [
+    {
+      "question": "What time is Ellie's dentist appointment?",
+      "options": ["11.15", "10.45", "11.45"],
+      "answer": 0,
+      "explain": "La cita ya no es a «a quarter to eleven» (10.45): ahora es a «a quarter past eleven», las once y cuarto (11.15). Las 11.45 no se mencionan.",
+      "lines": [
+        {"v": "M1", "t": "Hi Ellie, it's Dad. The dentist rang. Your appointment on Monday isn't at a quarter to eleven any more."},
+        {"v": "M1", "t": "It's at a quarter past eleven now. Don't forget your bus pass. See you tonight!"}
+      ]
+    },
+    {
+      "question": "Which floor is Amir's new office on?",
+      "options": ["the 7th", "the 17th", "the 11th"],
+      "answer": 2,
+      "explain": "Su oficina antigua estaba en la séptima planta; la nueva está en la «eleventh», la 11. Eleventh empieza por /ɪ/ y tiene tres sílabas; seventeenth (17) no se menciona.",
+      "lines": [
+        {"v": "M3", "t": "Hi Lena, it's Amir. Come and visit me in my new office next week! It isn't on the seventh floor like my old one."},
+        {"v": "M3", "t": "It's on the eleventh, so take the lift. The view of the river is amazing!"}
+      ]
+    },
+    {
+      "question": "Where did Nora find the cat?",
+      "options": ["in the garden", "in the garage", "under the bed"],
+      "answer": 1,
+      "explain": "Nora lo buscó en el jardín y debajo de las camas, pero al final estaba «in the garage», dormido sobre una caja. Garage y garden se parecen al oído: la clave es «in the end».",
+      "lines": [
+        {"v": "F2", "t": "Hi Sam, it's Nora. Don't worry, I've found Tiger! I looked everywhere in the garden and under all the beds."},
+        {"v": "F2", "t": "In the end he was in the garage, fast asleep on a box. He's absolutely fine."}
+      ]
+    },
+    {
+      "question": "When is Leo's driving test?",
+      "options": ["Saturday", "Tuesday", "Friday"],
+      "answer": 2,
+      "explain": "Leo pidió un sábado, pero no quedaba ninguno, así que el examen es «on Friday morning». El martes no se menciona.",
+      "lines": [
+        {"v": "M4", "t": "Hi Mum, it's Leo. I've got a date for my driving test! I asked for a Saturday, but there weren't any left."},
+        {"v": "M4", "t": "So it's on Friday morning, in town. Can you give me a lift? I'm so nervous!"}
+      ]
+    },
+    {
+      "question": "How much did Sophie pay for the lamp?",
+      "options": ["£20", "£12", "£22"],
+      "answer": 1,
+      "explain": "El vendedor pedía «twenty pounds» (20), pero Sophie se la llevó por «twelve» (12): eso es lo que pagó. Twelve tiene una sola sílaba; el 22 no se menciona.",
+      "lines": [
+        {"v": "F1", "t": "Hi Kate, it's Sophie. I found a beautiful old lamp at the market today. The man wanted twenty pounds for it."},
+        {"v": "F1", "t": "But I got it for twelve! I'll show you tonight. You'll love it."}
+      ]
+    },
+    {
+      "question": "When will they go to the exhibition?",
+      "options": ["on Thursday evening", "on Saturday", "on Sunday morning"],
+      "answer": 0,
+      "explain": "Él propone el jueves por la tarde y ella acepta y va a reservar ya («Thursday's perfect… I'll book the tickets now»). El sábado estará lleno de familias, y el domingo, que sale al final, no le viene bien: come con sus padres.",
+      "lines": [
+        {"v": "F3", "t": "Shall we go and see that Viking exhibition at the museum on Saturday?"},
+        {"v": "M2", "t": "Saturday will be packed with families. How about Thursday evening? It stays open until nine."},
+        {"v": "F3", "t": "Thursday's perfect, actually. I finish work early that day, so I'll book the tickets now."},
+        {"v": "M2", "t": "My brother says Sunday mornings are quiet too, if that's easier for you."},
+        {"v": "F3", "t": "Not this week. I've promised to have lunch with my parents on Sunday."}
+      ]
+    },
+    {
+      "question": "Which entrance should visitors use this week?",
+      "options": ["the King Street entrance", "the back entrance", "the Park Lane entrance"],
+      "answer": 2,
+      "explain": "Esta semana los visitantes deben entrar por Park Lane, junto al aparcamiento, donde hay una recepción provisional. La entrada principal de King Street está cerrada por obras y la trasera es solo para ambulancias y repartos.",
+      "lines": [
+        {"v": "F4", "t": "Good morning, and welcome to Westfield Hospital. Please note that the main entrance on King Street is closed this week while the doors are being replaced."},
+        {"v": "F4", "t": "All visitors should use the Park Lane entrance, next to the car park, where there's a temporary reception desk."},
+        {"v": "F4", "t": "The entrance at the back of the building is for ambulances and deliveries only. Thank you for your patience."}
+      ]
+    },
+    {
+      "question": "What size boots does the man buy?",
+      "options": ["size 9", "size 10", "size 8"],
+      "answer": 1,
+      "explain": "Pide un 9, pero solo quedan 8 y 10; se prueba el 10, le va bien con calcetines gruesos y se lo lleva («I'll take them»). El 8, que sale al final, lo rechaza: en otra tienda casi no le entraba el pie.",
+      "lines": [
+        {"v": "M3", "t": "Excuse me, have you got these boots in a size nine?"},
+        {"v": "F2", "t": "I'm afraid we've only got eights and tens left in that colour."},
+        {"v": "M3", "t": "Oh. Well, I'll try the tens, then."},
+        {"v": "F2", "t": "How do they feel?"},
+        {"v": "M3", "t": "Actually, they're fine with thick socks, and I'll be wearing them in winter anyway. I'll take them."},
+        {"v": "F2", "t": "Would you like to try the eight as well, just to compare?"},
+        {"v": "M3", "t": "No, thanks. I could hardly get my foot into an eight in the last shop."}
+      ]
+    },
+    {
+      "question": "What will the woman do this evening?",
+      "options": ["read at home", "have dinner at a friend's", "go to a quiz"],
+      "answer": 0,
+      "explain": "La cena en casa de Sarah se ha cancelado porque está resfriada, y el concurso del pub lo deja para otra semana («Maybe next week»). Se quedará en casa a terminar su libro.",
+      "lines": [
+        {"v": "F1", "t": "I was meant to be having dinner at Sarah's tonight, but she's just cancelled. She's got a terrible cold."},
+        {"v": "M4", "t": "Oh, that's a shame. Why don't you come to the quiz at the pub with us, then? We need someone who knows about films."},
+        {"v": "F1", "t": "I'm hopeless at quizzes, honestly. I'd only let you down."},
+        {"v": "M4", "t": "Go on, it's just for fun."},
+        {"v": "F1", "t": "Maybe next week. Tonight I think I'll just stay in and finish my book. I've only got a few chapters left."}
+      ]
+    },
+    {
+      "question": "What is the problem with the woman's room?",
+      "options": ["the noise", "the Wi-Fi", "the shower"],
+      "answer": 2,
+      "explain": "El problema es la ducha: no sale agua caliente. El ruido de la calle no le importa, y el wifi, por el que pregunta él al final, le funciona bien («it's fine»).",
+      "lines": [
+        {"v": "F3", "t": "Hello, I'm in room two hundred and fourteen. The bed's really comfortable, and to be honest, I don't mind the noise from the street."},
+        {"v": "M1", "t": "I'm glad to hear it. How can I help?"},
+        {"v": "F3", "t": "It's the shower. There's no hot water at all, only cold."},
+        {"v": "M1", "t": "I'm so sorry, I'll send someone up straight away. While I'm at it, is the Wi-Fi working? A few guests have had problems."},
+        {"v": "F3", "t": "Yes, it's fine. I've been online all evening."}
+      ]
+    },
+    {
+      "question": "Why is the woman leaving her Saturday job?",
+      "options": ["Her hours were too unpredictable.", "The pay was too low.", "She didn't enjoy dealing with customers."],
+      "answer": 0,
+      "explain": "El dueño cambiaba el turno la noche anterior y no podía planear nada (se perdió dos veces el cumpleaños de su sobrina). El sueldo no era bueno, pero dice que nunca lo hizo por dinero, y los clientes eran lo mejor del trabajo.",
+      "lines": [
+        {"v": "F4", "t": "I've just handed in my notice at the bookshop where I work on Saturdays, which is sad, because I really loved it."},
+        {"v": "F4", "t": "The pay wasn't great, but I never did it for the money, and the customers were the best part. Some of them came in every week just to chat about what they were reading."},
+        {"v": "F4", "t": "The problem was the owner. He kept changing the rota the night before, so I couldn't plan anything, and I missed my niece's birthday party twice because he rang me at ten at night asking me to come in."}
+      ]
+    },
+    {
+      "question": "What does the woman advise the man to do?",
+      "options": ["write out his whole talk", "practise it in front of people", "make his talk shorter"],
+      "answer": 1,
+      "explain": "Le propone ensayar la charla delante del equipo el viernes («Try it out on the team»). Le desaconseja escribirla palabra por palabra porque acabaría leyéndola, y le dice que veinte minutos está bien, así que no hace falta acortarla.",
+      "lines": [
+        {"v": "M2", "t": "I've got to give a talk at the sales conference next month, and I'm already terrified. I'm thinking of writing the whole thing out, word for word."},
+        {"v": "F1", "t": "Please don't. You'll end up reading it with your head down, and everyone will switch off."},
+        {"v": "M2", "t": "But what if I forget something? Maybe I should cut it to ten minutes instead of twenty."},
+        {"v": "F1", "t": "Twenty minutes is fine; you know the subject inside out. What you need is to hear yourself say it out loud."},
+        {"v": "M2", "t": "So what do you suggest?"},
+        {"v": "F1", "t": "Try it out on the team on Friday afternoon. We'll be honest with you, I promise."}
+      ]
+    },
+    {
+      "question": "What is the main aim of the free bus scheme?",
+      "options": ["to cut traffic in the city centre", "to help young people get to work or college", "to reduce the number of cars outside schools"],
+      "answer": 1,
+      "explain": "El plan nace de una encuesta: uno de cada cinco jóvenes había rechazado un trabajo o una plaza de estudios por no poder pagar el autobús. Menos tráfico en el centro y menos coches en los colegios serían «a nice bonus», pero «that's not why the scheme was set up».",
+      "lines": [
+        {"v": "AM", "t": "From January, everyone under twenty-two who lives in the county will be able to travel free on local buses. Some people have welcomed it as a way of cutting traffic in the city centre, and head teachers hope there'll be fewer cars outside the school gates."},
+        {"v": "AM", "t": "The council says both would be a nice bonus, but that's not why the scheme was set up. A survey last year found that one in five young people had turned down a job or a college place because they couldn't afford the fares."},
+        {"v": "AM", "t": "Councillors hope free travel will put an end to that. The scheme will be reviewed after two years."}
+      ]
+    }
+  ],
+  "p2": {
+    "topic": "Four people are talking about making things by hand.",
+    "instr": "Four people are talking about making things by hand. Complete the sentences. Use each answer only once. You will not need two of them.",
+    "options": [
+      "earns a significant part of their income from it",
+      "prefers to work on their own",
+      "took it up to cut down on screen time",
+      "wishes they had taken it up sooner",
+      "was inspired by something they saw online",
+      "likes the imperfections in what they make"
+    ],
+    "speakers": [
+      {
+        "name": "Speaker 1",
+        "lines": [
+          {"v": "F4", "t": "I took up pottery at an evening class two years ago. My first bowls were so wonky that my husband used them for his keys and loose change."},
+          {"v": "F4", "t": "Now I could make them perfectly round if I wanted to, but I leave my fingerprints in the clay on purpose. Shop-bought plates are flawless, and somehow they feel dead."},
+          {"v": "F4", "t": "Friends keep telling me I should sell my things online, but I'd much rather give them away as presents."}
+        ],
+        "answer": 5,
+        "explain": "Deja sus huellas en el barro a propósito y dice que los platos perfectos de tienda parecen «muertos»: valora las imperfecciones. Sus amigos le dicen que venda por internet, pero prefiere regalarlo todo, así que no gana dinero con ello."
+      },
+      {
+        "name": "Speaker 2",
+        "lines": [
+          {"v": "M1", "t": "I started knitting on the train, of all places. I've got a long commute, and I realised I was spending nearly two hours a day scrolling through my phone and feeling worse for it."},
+          {"v": "M1", "t": "I'd love to tell you I was inspired by some amazing jumper I saw online, but no. I simply needed something to keep my hands busy."},
+          {"v": "M1", "t": "Three scarves later, I hardly look at my phone on the train any more, and I'm a lot calmer when I get to work."}
+        ],
+        "answer": 2,
+        "explain": "Empezó a tejer porque pasaba casi dos horas al día mirando el móvil en el tren y se sentía peor: quería dejar la pantalla. Niega expresamente que le inspirara algo visto en internet («but no»)."
+      },
+      {
+        "name": "Speaker 3",
+        "lines": [
+          {"v": "F1", "t": "I've been making silver jewellery since I was at university, but it only became serious four years ago, when a gift shop asked to stock my earrings."},
+          {"v": "F1", "t": "These days it pays about a third of my bills, and I've cut my office job down to three days a week."},
+          {"v": "F1", "t": "People imagine it must be lonely, sitting at a bench all day. Actually, I share a workshop with four other makers, and I honestly couldn't do without their company."}
+        ],
+        "answer": 0,
+        "explain": "Las joyas le pagan un tercio de sus facturas y ha reducido su trabajo de oficina a tres días: es una parte importante de sus ingresos. No prefiere trabajar sola: comparte taller y no podría pasar sin la compañía de los demás."
+      },
+      {
+        "name": "Speaker 4",
+        "lines": [
+          {"v": "M3", "t": "I was an engineer for forty years, and I only picked up woodwork when I retired. Now I'm in my shed every morning, making chairs and little tables for the grandchildren."},
+          {"v": "M3", "t": "If I'm honest, I could kick myself. All those weekends I spent in front of the television, when I could have been out here making things."},
+          {"v": "M3", "t": "Mind you, I'm still an engineer at heart: if a joint is even slightly out, I'll take it apart and do it again."}
+        ],
+        "answer": 3,
+        "explain": "«I could kick myself»: se reprocha todos los fines de semana delante de la tele en los que podría haber estado haciendo muebles, es decir, ojalá hubiera empezado antes. No le gustan las imperfecciones: si una unión no encaja, la rehace."
+      }
+    ]
+  },
+  "p3": {
+    "topic": "A man and a woman are discussing who is responsible for food waste.",
+    "lines": [
+      {"v": "M4", "t": "I've just thrown out half a bag of salad again. I bought it on Saturday, and by Tuesday it had turned to slime."},
+      {"v": "F2", "t": "Let me guess. Was it one of those buy one, get one free deals?"},
+      {"v": "M4", "t": "Of course it was. Who buys one bag when the second one's free?"},
+      {"v": "F2", "t": "That's exactly how they get you. Those offers aren't there to save you money; they're there to make you carry home more than you can possibly eat."},
+      {"v": "M4", "t": "You're absolutely right. Half of what ends up in my bin started life as some offer or other."},
+      {"v": "F2", "t": "Mine too, until I stopped falling for them. I'd happily see them banned on fresh food."},
+      {"v": "M4", "t": "And another thing: best-before dates. My yoghurt says Monday, so on Tuesday I throw it away, even though it's probably fine for days. I'd get rid of them on fruit, vegetables and yoghurt altogether, and let people trust their noses."},
+      {"v": "F2", "t": "Hmm, I'm not so sure. With two small children in the house, I'd much rather have a date to go by than guess. And you can't smell everything; some things look and smell perfectly normal and can still make you ill."},
+      {"v": "M4", "t": "That's what use-by dates are for, though. Best before is only about quality."},
+      {"v": "F2", "t": "Even so, most people don't know the difference, and I'm not going to start testing it on my kids."},
+      {"v": "M4", "t": "Fair enough. But you'd agree the supermarkets are the real problem here?"},
+      {"v": "F2", "t": "Partly. But blaming them is easier than looking in our own fridges. Most wasted food is thrown away at home, and if we all planned our meals and shopped with a list, we'd achieve far more than any new law could."},
+      {"v": "M4", "t": "That's letting them off much too lightly. They decide how food is packaged, what size the bags are and what goes on special offer, so we're only reacting to what they put in front of us."},
+      {"v": "F2", "t": "We're adults. Nobody forces us to put anything in the trolley."},
+      {"v": "M4", "t": "I'd go further than banning offers, actually. In some countries, big supermarkets aren't allowed to throw edible food away; they have to give it to charities, and we should do the same."},
+      {"v": "F2", "t": "It sounds good on paper, but my sister helps at a food bank, and they already turn down fresh food because they haven't got the fridges or the people to hand it out in time. Forcing more on them would just move the waste from one bin to another."},
+      {"v": "M4", "t": "Then give them the money for fridges."},
+      {"v": "F2", "t": "Out of whose budget?"}
+    ],
+    "items": [
+      {"statement": "Supermarket deals encourage people to buy more than they need.", "answer": 2,
+       "explain": "Ella dice que las ofertas están para que te lleves más de lo que puedes comer y él le da la razón («You're absolutely right»): media basura suya viene de alguna oferta. Los dos."},
+      {"statement": "Best-before dates should be removed from some foods.", "answer": 0,
+       "explain": "Él quitaría las fechas de fruta, verdura y yogures y dejaría que la gente se fíe del olfato. Ella no lo ve claro («I'm not so sure»): con niños prefiere tener una fecha. Solo el hombre."},
+      {"statement": "Changing people's own habits would make the biggest difference.", "answer": 1,
+       "explain": "Ella cree que la mayor parte se tira en casa y que planificar las comidas y comprar con lista lograría más que cualquier ley. Él dice que eso es dejar libres a los supermercados («letting them off much too lightly»). Solo la mujer."},
+      {"statement": "Supermarkets should be legally obliged to give unsold food away.", "answer": 0,
+       "explain": "Él propone obligarles por ley a dar la comida a organizaciones benéficas, como en otros países. Ella lo rechaza: los bancos de alimentos ya no dan abasto y solo cambiaría la basura de sitio. Solo el hombre."}
+    ]
+  },
+  "p4": [
+    {
+      "context": "Listen to a woman talking about her first year with an electric car.",
+      "lines": [
+        {"v": "F3", "t": "A year ago I swapped my old diesel for an electric car, and I've been asked about it so often since then that I thought I'd better put my thoughts in order."},
+        {"v": "F3", "t": "Let's start with the thing everybody asks about: range. Before I bought it, I used to lie awake worrying about running out of battery on the motorway."},
+        {"v": "F3", "t": "In practice, it's been a non-issue. I drive about thirty miles a day, I charge it on my driveway overnight, and I set off every morning with a full battery."},
+        {"v": "F3", "t": "Long trips are a different story. Last summer I drove to my sister's in Scotland, and two of the four chargers I'd planned to use were out of order. What should have been a seven-hour journey took nearly ten, and I arrived in a very bad mood."},
+        {"v": "F3", "t": "Running costs are lower, there's no question about that. Charging at home costs me about a quarter of what I used to spend on diesel."},
+        {"v": "F3", "t": "But I paid a lot more for the car in the first place, and I've worked out that it'll take me around six years to make up the difference. So if anyone tells you it's a quick way to save money, be careful."},
+        {"v": "F3", "t": "What I genuinely didn't expect was how much I'd enjoy driving it. It's quiet, it's smooth, and when the lights turn green, it leaves most other cars standing."},
+        {"v": "F3", "t": "Would I go back to petrol or diesel? No, I wouldn't. But I'd tell anybody without a driveway to think very hard first."},
+        {"v": "F3", "t": "Relying on public chargers every week would drive me mad, and plenty of people in this country live in flats, or on streets where you can't even park outside your own front door."}
+      ],
+      "items": [
+        {"stem": "What does she say about the cost of owning the car?",
+         "options": ["Its running costs have been higher than she expected.", "It has quickly paid for itself.", "The savings will only cover the higher price in the long run."],
+         "answer": 2,
+         "explain": "Cargar en casa le cuesta una cuarta parte que el diésel, pero el coche fue mucho más caro y calcula unos seis años para recuperar la diferencia: solo compensa a largo plazo. Por eso avisa de que no es «a quick way to save money». Y los gastos de uso son menores, no mayores."},
+        {"stem": "What is her overall attitude to her electric car?",
+         "options": ["She loves driving it, but she's thinking of going back to diesel.", "She's glad she switched, though her circumstances make it easier.", "She's mainly pleased with how much money it has saved her."],
+         "answer": 1,
+         "explain": "No volvería a la gasolina ni al diésel («No, I wouldn't») y disfruta conduciéndolo, pero reconoce que cargar en su propia entrada es clave: a quien no la tenga le aconseja pensarlo mucho. El ahorro tardará años, así que no es lo que más valora."}
+      ]
+    },
+    {
+      "context": "Listen to a local radio presenter talking about podcasts and the future of radio.",
+      "lines": [
+        {"v": "M2", "t": "I've presented the breakfast show on this station for nineteen years, and at least once a month somebody asks me whether podcasts are going to kill off radio."},
+        {"v": "M2", "t": "I can see why they ask. As far as I know, my own children have never listened to a live radio programme in their lives."},
+        {"v": "M2", "t": "And I'll admit it, I'm a podcast fan myself. There's one about the history of medicine that I've followed for three years, and you simply couldn't do it on the radio: two-hour episodes, no news breaks, no adverts for double glazing."},
+        {"v": "M2", "t": "Mind you, a lot of what's out there is, frankly, two friends with microphones chatting for an hour and a half without anyone editing a word. Some of it's charming. Plenty of it isn't."},
+        {"v": "M2", "t": "What podcasts can't do is be there when something happens. Three winters ago, the river burst its banks overnight, and by six in the morning our phone lines were jammed."},
+        {"v": "M2", "t": "People were telling us which roads were under water, a farmer was offering his tractor, and a woman was asking if anyone could check on her father. For four hours, the programme was basically the town talking to itself."},
+        {"v": "M2", "t": "You can't download that afterwards. It only matters because it's live."},
+        {"v": "M2", "t": "So no, I don't lose sleep over podcasts. What does worry me is what's happening inside our own industry."},
+        {"v": "M2", "t": "Stations like ours are being bought up and merged, and every time it happens, the local programmes are the first thing to go, replaced by one presenter in London broadcasting to the whole country. It saves money, I understand that, but a presenter in London doesn't know which roads flood."},
+        {"v": "M2", "t": "If local radio disappears, it won't be because of podcasts. It'll be because we stopped doing the one thing nobody else can."}
+      ],
+      "items": [
+        {"stem": "What does he see as the main danger to local radio?",
+         "options": ["Owners replacing local shows to cut costs.", "Young people never getting into the habit of listening.", "Podcasts taking away its most loyal listeners."],
+         "answer": 0,
+         "explain": "Lo que le preocupa son las compras y fusiones de emisoras, que eliminan los programas locales y los sustituyen por un presentador en Londres para ahorrar dinero. Menciona que sus hijos nunca han oído la radio en directo, pero no lo presenta como la gran amenaza, y los pódcast no le quitan el sueño."},
+        {"stem": "What is his overall attitude to podcasts?",
+         "options": ["They're often amateurish, but they'll gradually replace radio.", "They're a serious rival that radio must learn to compete with.", "They offer something different from what live radio does."],
+         "answer": 2,
+         "explain": "Para él cada medio hace lo suyo: el pódcast permite episodios largos sin cortes y la radio local está ahí en directo cuando pasa algo, como en la inundación. Es cierto que muchos pódcast le parecen flojos, pero no cree que vayan a sustituir a la radio («it won't be because of podcasts») ni le preocupan como rival."}
+      ]
+    }
+  ]
+}

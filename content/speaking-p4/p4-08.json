@@ -1,0 +1,36 @@
+{
+  "id": "p4-08",
+  "title": "A mistake I learnt from",
+  "p4": {
+    "questions": [
+      "Tell me about a mistake you made that taught you something important.",
+      "How did you feel when you realised what you had done?",
+      "Why are so many people afraid of making mistakes?"
+    ]
+  },
+  "plan": [
+    [
+      "junior dev, first job",
+      "Friday afternoon, in a hurry",
+      "deleted real orders table",
+      "backup: 3 hours lost"
+    ],
+    [
+      "hands shaking, sick",
+      "told manager straight away",
+      "she was calm; double-check now"
+    ],
+    [
+      "school: marked down",
+      "social media: only successes",
+      "blame culture",
+      "but: changing"
+    ]
+  ],
+  "model": "In my first job as a junior developer, I made a mistake I'll never forget. It was a Friday afternoon, I was in a hurry to leave, and I ran a command that I thought was connected to the test database. Unfortunately, it was the real one, and I deleted a whole table of customer orders. Luckily, there was a backup, but we lost about three hours of data and some colleagues had to stay late to sort it out.\n\nAs for how I felt, my hands were shaking and I felt physically sick. My first instinct was to fix it quietly, but I decided to tell my manager straight away. She was surprisingly calm. She said that if I'd hidden it, it would have been much worse, and that the real problem was that the system allowed it to happen. Since then, I always double-check before I touch anything important, and I never change anything on a Friday!\n\nMoving on to why people are afraid of mistakes, I think it starts at school. From a young age we're marked down for every error, so we learn that mistakes are shameful. Social media makes it worse, because everyone only shows their successes. And in some companies there's a culture of blame, so people prefer to hide problems. Having said that, things are slowly changing. Good companies now talk openly about what went wrong without looking for someone to blame.\n\nAll in all, a mistake is only a waste if you don't learn anything from it.",
+  "tips_es": [
+    "Narrativa con tres tiempos: past continuous para el contexto («I was in a hurry»), past simple para la acción y past perfect para lo anterior.",
+    "Modales de pasado para reflexionar: «I should have checked», «it could have been much worse», «if I'd hidden it, it would have been…».",
+    "Es «make a mistake» (nunca «do a mistake»); «own up to something» = admitirlo; «learn from your mistakes»."
+  ]
+}

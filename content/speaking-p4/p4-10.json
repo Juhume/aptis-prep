@@ -1,0 +1,36 @@
+{
+  "id": "p4-10",
+  "title": "Saving money",
+  "p4": {
+    "questions": [
+      "Tell me about a time when you saved up for something special.",
+      "How did you feel when you finally had enough money?",
+      "Why do you think many young people find it difficult to save money?"
+    ]
+  },
+  "plan": [
+    [
+      "trip to Japan",
+      "€3,500, one year",
+      "spreadsheet, no takeaway coffee",
+      "separate account on payday"
+    ],
+    [
+      "proud, not disciplined",
+      "enjoyed trip more",
+      "habit stayed"
+    ],
+    [
+      "rent = half salary",
+      "low salaries",
+      "one-click spending, ads",
+      "money lessons at school"
+    ]
+  ],
+  "model": "A few years ago I decided to go to Japan for three weeks, which isn't exactly a cheap holiday. I worked out that I needed about three and a half thousand euros, so I gave myself a year to save it. Being a bit of a numbers person, of course, I made a spreadsheet! I cut down on eating out, stopped buying takeaway coffee every morning and cancelled a couple of streaming subscriptions I hardly ever used. Every month I moved a fixed amount into a separate account as soon as I got paid, so I wasn't tempted to spend it.\n\nAs for how I felt when I reached the target, I was really proud of myself, because I'm not naturally very disciplined with money. And I enjoyed the trip more because I'd worked so hard for it. It also changed my habits: I still put a bit aside every month without thinking about it.\n\nMoving on to why young people find it hard to save, I think the biggest reason is housing. In big cities, rent can easily take half your salary, so there's simply not much left at the end of the month. Salaries for young people are quite low, too. Having said that, there's also the problem of temptation. With apps and one-click payments, spending money has never been easier, and social media constantly shows you things you supposedly need. If schools taught basic money management, it would really help.\n\nAll in all, saving is partly about discipline, but mostly about having something left to save.",
+  "tips_es": [
+    "Phrasal verbs del dinero: save up for, cut down on, put aside, run out of, work out. Dos o tres bien usados valen más que una lista.",
+    "Errores típicos: «spend money on» (no «in»), «I couldn't afford it» (sin «to» delante del objeto), «pay for something» (no «pay something» si es el producto).",
+    "En la Q3, causa y efecto con «so», «which means that…» y un condicional de propuesta («If schools taught…, it would…»)."
+  ]
+}

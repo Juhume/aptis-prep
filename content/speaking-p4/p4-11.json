@@ -1,0 +1,37 @@
+{
+  "id": "p4-11",
+  "title": "Change at work",
+  "p4": {
+    "questions": [
+      "Tell me about a time when something important changed at your workplace.",
+      "How did you feel about the change at first, and later on?",
+      "Why do you think many people find change at work so difficult?"
+    ]
+  },
+  "plan": [
+    [
+      "last year",
+      "AI coding assistants for all",
+      "reviewing, not writing",
+      "training, targets"
+    ],
+    [
+      "sceptical, a bit worried",
+      "colleagues: replaced?",
+      "later: less boring work",
+      "still check everything"
+    ],
+    [
+      "fear of the unknown",
+      "feel competent, safe",
+      "job security",
+      "bad communication"
+    ]
+  ],
+  "model": "Last year my company decided that every developer had to start using AI coding assistants. Almost overnight, the way we worked changed completely. Instead of writing most of the code ourselves, we were suddenly reviewing code that the tool had suggested, and management even set targets for how much we should use it.\n\nAs for how I felt, at first I was quite sceptical and, to be honest, a little worried. I'd spent years learning to do my job well, and suddenly it felt as if a machine could do part of it in seconds. Some colleagues were even more negative; they thought it was the first step towards replacing us. Having said that, after a couple of months my attitude changed. The tool takes care of the repetitive, boring tasks, so I can spend more time on the interesting problems. I still check everything it writes, though, because it makes mistakes very confidently!\n\nMoving on to why people find change at work difficult, I think the main reason is fear of the unknown. When you've been doing something the same way for years, you feel competent and safe, and change threatens that. People also worry about their job security. On top of that, managers often communicate changes badly: they announce them without explaining why. If companies involved employees earlier and listened to their concerns, I'm sure there would be much less resistance.\n\nAll in all, change at work is inevitable, so the best thing is to stay curious rather than defensive.",
+  "tips_es": [
+    "Contrasta antes y después: «At first I was sceptical… but after a couple of months my attitude changed»; «used to + infinitivo» para la rutina antigua.",
+    "Vocabulario del tema: resistance to change, job security, comfort zone, adapt to, take something on board.",
+    "En la Q3 cierra con una solución en segundo condicional: «If companies involved employees earlier, there would be less resistance»."
+  ]
+}

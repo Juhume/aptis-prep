@@ -1,0 +1,35 @@
+{
+  "id": "p4-02",
+  "title": "Moving to a new city",
+  "p4": {
+    "questions": [
+      "Tell me about a time when you moved to a new home or city.",
+      "How did you feel during the first few weeks?",
+      "Why do so many young people leave small towns to live in big cities?"
+    ]
+  },
+  "plan": [
+    [
+      "coastal town → capital, 23",
+      "first job, engineer",
+      "shared flat, city centre"
+    ],
+    [
+      "excited but lonely",
+      "missed sea, family",
+      "flatmates → bars"
+    ],
+    [
+      "jobs, salaries",
+      "concerts, people",
+      "rent, empty villages",
+      "remote work → back?"
+    ]
+  ],
+  "model": "I'd like to talk about when I moved from the small coastal town where I grew up to the capital. I was twenty-three and I'd just been offered my first job as an engineer, so I packed two suitcases and took the train. I ended up sharing a tiny flat in the city centre with two people I'd found online.\n\nMoving on to my feelings, the first few weeks were a real mix. On the one hand, I was excited, because everything was new and there was always something going on. On the other hand, I felt quite lonely. I missed the sea, I missed my family, and I didn't know anybody apart from my flatmates. Luckily, they were really friendly and they took me out to their favourite bars, which made a huge difference. Within a couple of months it felt like home.\n\nAs for why young people leave small towns, I think the main reason is work. In big cities there are far more jobs and the salaries are usually higher, especially in sectors like tech. There's also more to do: concerts, exhibitions, people from all over the world. Having said that, it comes at a cost. Rents in the capital are crazy, and lots of villages are slowly emptying. If remote work became more common, I think quite a few people would actually go back, because the quality of life in smaller places is often better.\n\nAll in all, moving was one of the best decisions I've ever made, but I can understand people who choose to stay.",
+  "tips_es": [
+    "Describe los sentimientos con contraste («On the one hand… on the other hand…») y vocabulario B2 como homesick, settle in, make friends, feel at home.",
+    "Ojo a los falsos amigos: «move house» es mudarse de casa y «move to Madrid» de ciudad; nunca «change my house» ni «change of city» como verbo.",
+    "En la Q3, un segundo condicional sobre el futuro («If remote work became more common, people would…») sube nota."
+  ]
+}

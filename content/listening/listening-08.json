@@ -1,0 +1,286 @@
+{
+  "id": "listening-08",
+  "title": "Listening 8",
+  "p1": [
+    {
+      "question": "What time does Auntie Pat's plane land?",
+      "options": ["2.50", "3.50", "3.10"],
+      "answer": 2,
+      "explain": "El avión iba a aterrizar a «ten to three» (2.50), pero va con retraso y ahora llega a «ten past three», las tres y diez (3.10). Las 3.50 no se mencionan.",
+      "lines": [
+        {"v": "F1", "t": "Hi Ruth, it's Mum. Auntie Pat's plane was going to land at ten to three on Friday, but it's a bit late."},
+        {"v": "F1", "t": "It lands at ten past three now. Could you meet her at the airport? Thanks, love!"}
+      ]
+    },
+    {
+      "question": "Which room is the training session in?",
+      "options": ["40", "14", "44"],
+      "answer": 0,
+      "explain": "La sesión no es en la sala de siempre, la «fourteen» (14), sino en la «forty» (40), con el acento en la primera sílaba. Fourteen se acentúa al final; el 44 no se menciona.",
+      "lines": [
+        {"v": "F3", "t": "Hi Marcus, it's Priya from work. Tomorrow's training session isn't in room fourteen as usual."},
+        {"v": "F3", "t": "It's in room forty, next to the lifts. It starts straight after lunch, so don't be late!"}
+      ]
+    },
+    {
+      "question": "Where is Sally waiting?",
+      "options": ["outside the bank", "next to the cinema", "opposite the post office"],
+      "answer": 2,
+      "explain": "Habían quedado delante del banco, pero llueve y Sally espera en la parada «opposite the post office», enfrente de Correos. «Opposite» es «enfrente», no «al lado» (next to); el cine no se menciona.",
+      "lines": [
+        {"v": "F2", "t": "Hi Ed, it's Sally. We said we'd meet outside the bank, but it's raining."},
+        {"v": "F2", "t": "So I'm waiting at the bus stop opposite the post office instead. Where are you?"}
+      ]
+    },
+    {
+      "question": "When does Jake start his new job?",
+      "options": ["Thursday", "Tuesday", "Monday"],
+      "answer": 1,
+      "explain": "Querían que empezara el lunes, pero ese día tiene su último examen, así que empieza el martes («on Tuesday instead»). Thursday (jueves) empieza con /θ/ y no se menciona.",
+      "lines": [
+        {"v": "M4", "t": "Hi Grandma, it's Jake. Great news: I got the job at the hotel! They wanted me to start on Monday."},
+        {"v": "M4", "t": "But I've got my last exam that day, so I'm starting on Tuesday instead. Speak soon!"}
+      ]
+    },
+    {
+      "question": "What colour is Mia's new car?",
+      "options": ["red", "white", "blue"],
+      "answer": 0,
+      "explain": "Mia quería un coche blanco, pero al final se compró uno rojo («in the end I got a red one»). El azul no se menciona.",
+      "lines": [
+        {"v": "F4", "t": "Hi Tom, it's Mia. I'll pick you up from the station tonight in my new car."},
+        {"v": "F4", "t": "I wanted a white one, but in the end I got a red one. See you at the front entrance!"}
+      ]
+    },
+    {
+      "question": "Where are they going to have lunch?",
+      "options": ["at the sandwich bar", "at the pub", "at the Thai restaurant"],
+      "answer": 1,
+      "explain": "Ella acepta el pub junto al río («Perfect… Let's go there»). El tailandés se descarta porque los viernes está lleno, y el bar de bocadillos, que sale al final, lo rechaza ella: hoy tienen una hora entera.",
+      "lines": [
+        {"v": "F1", "t": "Shall we try that new Thai restaurant for lunch?"},
+        {"v": "M3", "t": "It's always packed on Fridays. We'd never get a table. What about the pub by the river?"},
+        {"v": "F1", "t": "Perfect. They've got tables outside, and it's lovely and sunny. Let's go there."},
+        {"v": "M3", "t": "Or there's the sandwich bar round the corner, if you'd rather be quick."},
+        {"v": "F1", "t": "No, we've got a whole hour today. I'm not eating at my desk again."}
+      ]
+    },
+    {
+      "question": "Where can people buy drinks during the interval?",
+      "options": ["in the ground-floor bar", "inside the theatre", "in the first-floor café"],
+      "answer": 2,
+      "explain": "Como el bar de la planta baja está cerrado por reparaciones, en el descanso las bebidas se sirven en la cafetería del primer piso. Dentro de la sala solo se venden helados.",
+      "lines": [
+        {"v": "M2", "t": "Good evening, and welcome to the Playhouse. Please note that the bar on the ground floor is closed tonight for repairs."},
+        {"v": "M2", "t": "During the interval, drinks will be served in the café on the first floor instead. Ice creams will be on sale inside the theatre, as usual."},
+        {"v": "M2", "t": "And please remember to switch off your mobile phones before the performance begins. Thank you, and enjoy the show."}
+      ]
+    },
+    {
+      "question": "How many people will be at the dinner?",
+      "options": ["14", "12", "16"],
+      "answer": 0,
+      "explain": "Doce han dicho que sí y dos de ellas traen a su marido: 14, y ya ha reservado mesa para 14. Los gemelos, que serían 16, no vienen porque están fuera ese fin de semana.",
+      "lines": [
+        {"v": "M4", "t": "How many people have said yes to the dinner on Saturday?"},
+        {"v": "F3", "t": "Twelve so far. Oh, and Jo's bringing her husband, and so is Kate, so that makes fourteen. I've just booked a table for fourteen."},
+        {"v": "M4", "t": "Great, the restaurant can fit us all in, then. And the twins? They said they might come along."},
+        {"v": "F3", "t": "They're away that weekend, visiting their grandparents. I checked with their mum this morning."}
+      ]
+    },
+    {
+      "question": "How will the woman get home tonight?",
+      "options": ["by bus", "in the man's car", "by taxi"],
+      "answer": 1,
+      "explain": "Ha perdido el último autobús y pensaba coger un taxi, pero él se ofrece a llevarla («give you a lift») y al final ella acepta («that's very kind of you»).",
+      "lines": [
+        {"v": "F2", "t": "Oh no, I've missed the last bus. I'll have to get a taxi."},
+        {"v": "M1", "t": "They're really expensive after midnight. Why don't I give you a lift?"},
+        {"v": "F2", "t": "Are you sure? You'd have to drive right across town and back."},
+        {"v": "M1", "t": "Honestly, it's no trouble at all. The roads will be empty at this time of night."},
+        {"v": "F2", "t": "Well, if you really don't mind, that's very kind of you. Thank you."}
+      ]
+    },
+    {
+      "question": "Which evening class has the woman joined?",
+      "options": ["photography", "drawing", "cooking"],
+      "answer": 0,
+      "explain": "Se ha apuntado a fotografía los jueves y ya tiene la cámara de su padre. Quería dibujo, pero estaba completo, y el curso de cocina, que menciona al final, lo descartó por caro.",
+      "lines": [
+        {"v": "M3", "t": "Did you sign up for an evening class in the end?"},
+        {"v": "F4", "t": "I did. I'm doing photography on Thursday evenings, and I've borrowed my dad's old camera."},
+        {"v": "M3", "t": "Oh, I thought you wanted to do drawing."},
+        {"v": "F4", "t": "I did, but it was already full by the time I phoned. There was a cooking course as well, but it cost nearly two hundred pounds, plus ingredients!"}
+      ]
+    },
+    {
+      "question": "What does the report say about the tram line?",
+      "options": ["It takes longer than the timetable says.", "It's carrying fewer passengers than expected.", "Its tickets are cheaper than the bus."],
+      "answer": 1,
+      "explain": "Solo lo usan unas dos terceras partes de los pasajeros previstos: menos de lo esperado. Los trayectos son cuatro minutos más rápidos de lo que promete el horario, y el billete cuesta casi el doble que el autobús.",
+      "lines": [
+        {"v": "M4", "t": "Six months after it opened, the new tram line between the city centre and the airport has had a mixed start. Journeys take just eighteen minutes, which is actually four minutes faster than the timetable promised."},
+        {"v": "M4", "t": "However, only about two thirds of the expected number of passengers are using it. In a survey, many people said the problem was the price: a single ticket costs four pounds twenty, nearly twice as much as the bus, which still runs along the same route."},
+        {"v": "M4", "t": "The council says it will look again at fares in the spring."}
+      ]
+    },
+    {
+      "question": "What did the man think of the restaurant?",
+      "options": ["The service was worse than the food.", "It was poor value for money.", "It would be better at lunchtime."],
+      "answer": 1,
+      "explain": "Le parece caro para lo que es: 40 libras por cabeza por un plato de pasta que él hace mejor en casa. El servicio fue lo mejor (el camarero era «lovely»), y aunque el menú del mediodía cuesta la mitad, no piensa volver «at any time of day».",
+      "lines": [
+        {"v": "F3", "t": "So, how was the new Italian place? You'd been looking forward to it for weeks."},
+        {"v": "M2", "t": "Well, the food was fine. Nothing special, but fine. And our waiter was lovely, really friendly and quick."},
+        {"v": "F3", "t": "So what's the problem? Didn't you enjoy it?"},
+        {"v": "M2", "t": "Forty pounds a head, for a bowl of pasta and a glass of house wine. I make better pasta than that at home for about three pounds."},
+        {"v": "F3", "t": "Apparently their lunch menu's half the price."},
+        {"v": "M2", "t": "Maybe, but it's the same pasta, made by the same chef. I won't be going back at any time of day, to be honest."}
+      ]
+    },
+    {
+      "question": "What is the problem with Mrs Hall's order?",
+      "options": ["The delivery has been put back.", "Her payment hasn't gone through.", "The fabric she chose isn't available."],
+      "answer": 2,
+      "explain": "El proveedor ha dejado de fabricar la tela azul oscuro que eligió, así que le ofrecen otra parecida o la devolución del dinero. La entrega sigue siendo el jueves 9 y ya lo ha pagado todo.",
+      "lines": [
+        {"v": "M3", "t": "Hello, this is Daniel from Harper's Furniture, with a message for Mrs Hall about the sofa you ordered last month."},
+        {"v": "M3", "t": "First of all, don't worry: your delivery is still booked for Thursday the ninth, and as you've already paid in full, there's nothing more to pay."},
+        {"v": "M3", "t": "The thing is, our supplier has just told us they've stopped making the dark blue fabric you chose. We've got a very similar navy in stock at the same price, or we can give you a full refund."},
+        {"v": "M3", "t": "Could you call me back to let me know which you'd prefer? Thanks very much."}
+      ]
+    }
+  ],
+  "p2": {
+    "topic": "Four people are talking about learning a language as an adult.",
+    "instr": "Four people are talking about learning a language as an adult. Complete the sentences. Use each answer only once. You will not need two of them.",
+    "options": [
+      "is more afraid of making mistakes than they used to be",
+      "started learning because of their job",
+      "has learnt most of it outside the classroom",
+      "has given up on it more than once",
+      "wants to communicate better with relatives",
+      "thinks getting older has worked in their favour"
+    ],
+    "speakers": [
+      {
+        "name": "Speaker 1",
+        "lines": [
+          {"v": "M2", "t": "My wife's Brazilian, and for fifteen years I sat at her family's dinners, smiling and nodding while everyone laughed at jokes I didn't understand."},
+          {"v": "M2", "t": "Her grandmother doesn't speak a word of English, so I'd never had a proper conversation with her. My company has an office in Rio and keeps offering free lessons, but honestly, work had nothing to do with it."},
+          {"v": "M2", "t": "Last Christmas I told her grandmother a story in Portuguese, very badly, and she cried. That made two years of grammar worth it."}
+        ],
+        "answer": 4,
+        "explain": "Aprende portugués para poder hablar con la familia de su mujer, sobre todo con la abuela, que no habla inglés. Su empresa le ofrece clases, pero dice que el trabajo no tuvo nada que ver («work had nothing to do with it»)."
+      },
+      {
+        "name": "Speaker 2",
+        "lines": [
+          {"v": "F3", "t": "I started Japanese at fifty-two, and everyone warned me it'd be much harder than learning as a child. In some ways it is: new words take me ages to remember."},
+          {"v": "F3", "t": "But I'm far more patient than I was at twenty, and I know exactly how I learn best. I'm not embarrassed to sound silly any more, either."},
+          {"v": "F3", "t": "At school I'd rather have said nothing than make a mistake in front of the class. Now I just have a go, and if people laugh, I laugh too."}
+        ],
+        "answer": 5,
+        "explain": "Reconoce que memoriza más despacio, pero con la edad es más paciente, sabe cómo aprende mejor y ya no le da vergüenza: la edad le ha ayudado. Justo lo contrario de tener más miedo a equivocarse: eso le pasaba en el colegio, no ahora."
+      },
+      {
+        "name": "Speaker 3",
+        "lines": [
+          {"v": "M4", "t": "I did two years of Spanish evening classes and could conjugate any verb you like, but I couldn't order a coffee without panicking. I nearly gave up, to be honest."},
+          {"v": "M4", "t": "Then I moved into a flat with two guys from Valencia, and within six months I was arguing about films and following all their jokes."},
+          {"v": "M4", "t": "The grammar from the classes helped, I suppose, but almost everything I can actually say, I picked up in that kitchen."}
+        ],
+        "answer": 2,
+        "explain": "Casi todo lo que sabe decir lo aprendió en la cocina del piso con sus compañeros valencianos, no en las clases. Dice que estuvo a punto de dejarlo («I nearly gave up») una sola vez, así que no lo ha abandonado varias veces."
+      },
+      {
+        "name": "Speaker 4",
+        "lines": [
+          {"v": "F2", "t": "When my company moved our team's work to the Paris office, I was told I'd need decent French within a year, or I'd have to find another position. I'd never have chosen it otherwise."},
+          {"v": "F2", "t": "People assume it's because my grandmother was French, but she never spoke a word of it to us. She wanted us to be completely English."},
+          {"v": "F2", "t": "So I'm learning from scratch, with a teacher the company pays for, two lunchtimes a week."}
+        ],
+        "answer": 1,
+        "explain": "Empezó porque su empresa trasladó el trabajo del equipo a París y le exigieron francés en un año. Su abuela era francesa, pero aclara que no es ese el motivo: nunca les habló en francés."
+      }
+    ]
+  },
+  "p3": {
+    "topic": "A man and a woman are discussing their council's plans to turn their town into a 'smart city'.",
+    "lines": [
+      {"v": "F1", "t": "Did you get that leaflet from the council about turning Millford into a smart city? Sensors in every streetlight, parking spaces that tell an app when they're free, and bins that report when they're full."},
+      {"v": "M3", "t": "I did, and I thought it sounded rather good, actually. If the traffic lights on the ring road adjusted themselves to the traffic, that alone could save everyone ten minutes a day, and the buses might finally run on time."},
+      {"v": "F1", "t": "Maybe. But have you walked down my road recently? The pavement's so broken that my neighbour fell over last winter, and I'd rather they fixed what we've already got before they start buying clever gadgets."},
+      {"v": "M3", "t": "I don't see it as one or the other, though. Those streetlights dim themselves when nobody's around, so they'll pay for themselves within a few years, and that's money that can go on pavements later."},
+      {"v": "F1", "t": "Later. It's always later with this council. Anyway, what annoyed me most was the leaflet itself: four pages of photos of smiling families and not a single word about what it'll cost or who'll be running it."},
+      {"v": "M3", "t": "No, you're right about that. I read it twice, and I still couldn't tell you what happens to all the information those sensors collect."},
+      {"v": "F1", "t": "And that's what bothers me most. Cameras counting cars this year, cameras recognising faces the next. Once the equipment's up, it's very easy to change what it's used for."},
+      {"v": "M3", "t": "Oh, come on. There are laws about that sort of thing, and your phone already knows far more about where you go than any lamp post ever will."},
+      {"v": "F1", "t": "That's different. I chose my phone. Nobody's asked me whether I want a lamp post watching my front door."},
+      {"v": "M3", "t": "I just think people are getting worked up over nothing. What actually worries me is something much more ordinary. My mum's eighty and hasn't got a smartphone, so if parking only works through an app, she'll simply stop driving into town."},
+      {"v": "F1", "t": "I wouldn't worry too much about that. My gran's eighty-five, and she pays for her parking on her phone every week. People are far more capable than we give them credit for."},
+      {"v": "M3", "t": "Your gran sounds unusual. My mum still pays for everything by cheque."},
+      {"v": "F1", "t": "Give her a few months. Once she sees how easy it is to pay without getting out of the car, she won't look back."},
+      {"v": "M3", "t": "You clearly haven't met my mum."}
+    ],
+    "items": [
+      {"statement": "The council should repair existing facilities before investing in new technology.", "answer": 1,
+       "explain": "Ella preferiría que arreglaran lo que ya hay, como su acera rota, antes de comprar aparatos. Él no lo ve como una cosa o la otra («I don't see it as one or the other»): las farolas se pagarán solas y las aceras pueden esperar. Solo la mujer."},
+      {"statement": "Residents haven't been given enough information about the plans.", "answer": 2,
+       "explain": "A ella le molesta que el folleto no diga ni cuánto cuesta ni quién lo gestiona, y él le da la razón («you're right about that»): lo leyó dos veces y no sabe qué pasa con los datos. Los dos."},
+      {"statement": "Fears that the data will be misused are exaggerated.", "answer": 0,
+       "explain": "Él cree que hay leyes para eso y que la gente se alarma por nada («getting worked up over nothing»). A ella es justo lo que más le preocupa: que las cámaras acaben usándose para otra cosa. Solo el hombre."},
+      {"statement": "Some elderly people may find the new systems hard to cope with.", "answer": 0,
+       "explain": "A él le preocupa que su madre, sin smartphone, deje de ir al centro si el aparcamiento solo funciona con una app. Ella no lo comparte («I wouldn't worry too much»): su abuela lo usa cada semana y la gente es más capaz de lo que creemos. Solo el hombre."}
+    ]
+  },
+  "p4": [
+    {
+      "context": "Listen to a librarian talking about how her job has changed.",
+      "lines": [
+        {"v": "F4", "t": "When I started at Ashgrove Library twenty years ago, the job was mainly about books: ordering them, stamping them, and asking people to keep their voices down."},
+        {"v": "F4", "t": "These days, I might spend a morning helping someone fill in a job application, showing a pensioner how to video-call her grandson, and sorting out a queue for the printer."},
+        {"v": "F4", "t": "Some of my older colleagues find that hard. They say we've turned into a community centre with a few shelves at the back. And it's true that book loans have fallen by about a third in ten years."},
+        {"v": "F4", "t": "But I don't read too much into that figure. People borrow e-books from us now, which don't show up in the same statistics, and the building is busier than it's ever been. On a cold day in January, every seat is taken by ten in the morning."},
+        {"v": "F4", "t": "What does concern me is that we're being asked to do more and more with fewer and fewer people. When the council closed the job centre down the road, nobody asked our opinion, but its customers started turning up here the following week."},
+        {"v": "F4", "t": "I'm happy to help someone write a CV. I'm not trained to advise people on benefits, though, and I worry about getting it wrong."},
+        {"v": "F4", "t": "Some people say the answer is volunteers. We've got some wonderful ones, but a library run entirely by volunteers opens when they're available, not when people need it."},
+        {"v": "F4", "t": "I suppose what I'd say is this. Libraries were never really about books. They were about giving everyone, whatever their income, access to information and a warm, safe place to use it."},
+        {"v": "F4", "t": "In that sense, we're doing exactly what we were built to do. We just need the money to do it properly."}
+      ],
+      "items": [
+        {"stem": "What is her view of the fall in book loans?",
+         "options": ["It gives a misleading picture of how the library is used.", "It shows the library has lost its main purpose.", "It's a result of the library having too few staff."],
+         "answer": 0,
+         "explain": "No le da mucha importancia a esa cifra («I don't read too much into that figure»): los libros electrónicos no cuentan y el edificio está más lleno que nunca. Que la biblioteca ha perdido su razón de ser lo dicen algunos compañeros, no ella, y la falta de personal la menciona como otro problema, sin relacionarla con los préstamos."},
+        {"stem": "What is her overall attitude to the changes in libraries?",
+         "options": ["They've taken libraries too far from their original role.", "They're welcome, but volunteers should be doing more of the work.", "They're true to what libraries are for, but need proper funding."],
+         "answer": 2,
+         "explain": "Para ella las bibliotecas nunca fueron solo libros, sino acceso a la información y un sitio cálido y seguro para todos, así que hacen «exactly what we were built to do»; lo que falta es dinero. Lo de que se han alejado de su papel lo dicen sus compañeros, y descarta que los voluntarios sean la solución."}
+      ]
+    },
+    {
+      "context": "Listen to a man talking about being a football supporter.",
+      "lines": [
+        {"v": "M1", "t": "I've had a season ticket at Bramley Town for thirty-one years. My dad took me to my first match when I was seven, and I've sat in the same seat, in the same corner of the ground, since I was eighteen."},
+        {"v": "M1", "t": "People who don't follow football assume it's all about results. It isn't, really. We've been relegated four times in my lifetime, and I've never once thought about giving up my seat because of a bad season."},
+        {"v": "M1", "t": "What's changed is everything around the game. Two years ago the club was bought by an investment group from abroad. To be fair, they've paid for a new stand, and the pitch has never looked better."},
+        {"v": "M1", "t": "I'm not one of those fans who thinks every foreign owner is a villain. But the first thing they did was put ticket prices up by a third."},
+        {"v": "M1", "t": "Then they moved half our home games to Friday nights or Sunday lunchtimes, to suit the television companies, and they changed the club badge without asking anyone. Families who've been coming for three generations can't afford it any more."},
+        {"v": "M1", "t": "The club says it listens to supporters. There's a fans' forum twice a year, and I went to the last one. They told us what they'd already decided, gave us a coffee, and sent us home."},
+        {"v": "M1", "t": "My son's twelve, and he's a fan too, but he mostly follows the club on his phone. I'd love to take him every week, but two tickets now cost more than our weekly food shop."},
+        {"v": "M1", "t": "I'll renew my ticket next summer, I expect, because I don't really know how to stop. But it doesn't feel like our club any more. It feels like a business that lets us in, as long as we keep paying."}
+      ],
+      "items": [
+        {"stem": "What does he say about the fans' forum?",
+         "options": ["It's useful, but it isn't held often enough.", "It's a meeting where nothing can really be changed.", "It gave fans a say over ticket prices."],
+         "answer": 1,
+         "explain": "En el foro les contaron lo que ya estaba decidido, les dieron un café y los mandaron a casa: es pura fachada. No se queja de que sea poco frecuente (solo dice que es dos veces al año), y los precios los subieron sin preguntar."},
+        {"stem": "What is his overall attitude to the club now?",
+         "options": ["He'll give up his seat because of the poor results.", "He disliked some changes, but the new owners have won him over.", "He feels fans are now treated as customers rather than part of the club."],
+         "answer": 2,
+         "explain": "Lo resume al final: ya no lo siente como su club, sino como un negocio que les deja entrar mientras sigan pagando. Los resultados nunca le han hecho pensar en dejar su asiento y renovará el abono. Reconoce que los dueños han mejorado el estadio, pero no lo han convencido."}
+      ]
+    }
+  ]
+}

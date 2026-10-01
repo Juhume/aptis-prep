@@ -1,0 +1,287 @@
+{
+  "id": "listening-07",
+  "title": "Listening 7",
+  "p1": [
+    {
+      "question": "What time does Rosie's party start?",
+      "options": ["4.20", "5.20", "4.40"],
+      "answer": 2,
+      "explain": "La invitación dice «twenty past four» (4.20), pero Simon lo corrige: la fiesta empieza a «twenty to five», las cinco menos veinte (4.40). Las 5.20 («twenty past five») no se mencionan.",
+      "lines": [
+        {"v": "M2", "t": "Hi Nadia, it's Simon, Rosie's dad. The invitation says the party starts at twenty past four, but that's wrong."},
+        {"v": "M2", "t": "Rosie's swimming lesson finishes late, so it starts at twenty to five. See you on Saturday!"}
+      ]
+    },
+    {
+      "question": "How much does a haircut cost?",
+      "options": ["£90", "£19", "£9"],
+      "answer": 1,
+      "explain": "En la peluquería nueva el corte cuesta «nineteen» (19 libras). Las 9 libras son el lavado, que va aparte y no piensan pedir; las 30 son las de su peluquería de siempre y ninety (90) no se dice.",
+      "lines": [
+        {"v": "F4", "t": "Hi Tasha, it's Gemma. I've found a new hairdresser. Our usual place charges thirty pounds, but a cut there is only nineteen."},
+        {"v": "F4", "t": "A wash is nine pounds extra, but we don't need that. Shall I book us in for Friday?"}
+      ]
+    },
+    {
+      "question": "Where has Dad parked the car?",
+      "options": ["next to the bank", "outside the hospital", "behind the cinema"],
+      "answer": 2,
+      "explain": "Papá quería aparcar al lado del banco, pero no había sitio, así que ha dejado el coche «behind the cinema», detrás del cine. El hospital no se menciona.",
+      "lines": [
+        {"v": "M3", "t": "Hi Lucy, it's Dad. I wanted to park next to the bank, but there weren't any spaces, so I've left the car behind the cinema."},
+        {"v": "M3", "t": "Meet me there when you've finished. Love you!"}
+      ]
+    },
+    {
+      "question": "When is Grandad's birthday lunch?",
+      "options": ["Sunday", "Saturday", "Monday"],
+      "answer": 0,
+      "explain": "El sábado el restaurante estaba lleno, así que la comida es el domingo («on Sunday instead»). El lunes es su cumpleaños de verdad, pero es día laborable y ese día no hay comida.",
+      "lines": [
+        {"v": "F1", "t": "Hi Kim, it's Mum. The Italian restaurant was full on Saturday, so Grandad's birthday lunch is on Sunday instead."},
+        {"v": "F1", "t": "His real birthday is on Monday, but that's a working day. Could you buy a card on your way?"}
+      ]
+    },
+    {
+      "question": "What has Leo left at Anna's flat?",
+      "options": ["his umbrella", "his glasses", "his wallet"],
+      "answer": 1,
+      "explain": "Leo creía que se había dejado la cartera, pero la tenía en el bolsillo del abrigo; lo que sí se dejó son las gafas («I did leave my glasses there»). El paraguas no se menciona.",
+      "lines": [
+        {"v": "M4", "t": "Hi Anna, it's Leo. I thought I'd left my wallet at your flat last night, but it was in my coat pocket all along."},
+        {"v": "M4", "t": "I did leave my glasses there, though. Could you have a look in the living room?"}
+      ]
+    },
+    {
+      "question": "What will they buy for Sam?",
+      "options": ["a plant", "a book voucher", "a bottle of wine"],
+      "answer": 0,
+      "explain": "Ella propone una planta para su nueva oficina y él acepta («he'd love that. I'll pick one up tomorrow»). El vino se descarta porque Sam no bebe, y el vale de la librería, que sale al final, también: ya le regalaron uno por su cumpleaños.",
+      "lines": [
+        {"v": "M1", "t": "What shall we get Sam for his leaving present? A nice bottle of wine?"},
+        {"v": "F2", "t": "He doesn't drink, remember? What about a plant for his new office? He's always saying ours is too grey."},
+        {"v": "M1", "t": "Oh, he'd love that. I'll pick one up from the market tomorrow."},
+        {"v": "F2", "t": "Or we could get him a voucher for the bookshop. Everyone likes books."},
+        {"v": "M1", "t": "We gave him one of those for his birthday, though. He'd think we'd run out of ideas."}
+      ]
+    },
+    {
+      "question": "What time will the pool close today?",
+      "options": ["8.00", "9.00", "7.00"],
+      "answer": 2,
+      "explain": "Hoy la piscina cierra antes, «at seven o'clock», para preparar la competición. Las ocho es la hora a la que empieza la competición de mañana, y las nueve, el cierre habitual del gimnasio y la cafetería.",
+      "lines": [
+        {"v": "F3", "t": "Good afternoon, everyone. Please note that the swimming pool will close early today, at seven o'clock, so that it can be prepared for tomorrow's schools competition."},
+        {"v": "F3", "t": "The competition starts at eight in the morning, and the pool will reopen to the public in the afternoon."},
+        {"v": "F3", "t": "The gym, the sauna and the café will all stay open until nine o'clock as usual. Thank you."}
+      ]
+    },
+    {
+      "question": "How much will the man pay each month?",
+      "options": ["£18", "£25", "£15"],
+      "answer": 0,
+      "explain": "Tras decir que se iba, le ofrecieron 18 libras y aceptó en el acto («I said yes straight away»). 25 era el precio de renovación y 15 lo que paga ella, pero descarta cambiarse a su compañía por la mala cobertura.",
+      "lines": [
+        {"v": "M2", "t": "My phone contract's ending, and they want twenty-five pounds a month to renew it."},
+        {"v": "F1", "t": "That's a lot. I only pay fifteen with my company."},
+        {"v": "M2", "t": "I know. So I rang them and said I was leaving, and suddenly they offered me eighteen. I said yes straight away."},
+        {"v": "F1", "t": "You could still switch to mine and save another three pounds."},
+        {"v": "M2", "t": "Not really. Your company's signal is terrible in my building, so I'd be paying fifteen pounds for nothing."}
+      ]
+    },
+    {
+      "question": "What will the woman do on Saturday?",
+      "options": ["go to a concert", "help her brother", "go to the cinema"],
+      "answer": 1,
+      "explain": "Como han cancelado el concierto por las tormentas, ayudará a su hermano con la mudanza («I'm going to help my brother move… instead»). Al cine la invitan después, pero lo rechaza: estará agotada.",
+      "lines": [
+        {"v": "M3", "t": "Are you still going to that concert in the park on Saturday?"},
+        {"v": "F4", "t": "No, it's been cancelled because of the storms. So I'm going to help my brother move into his new flat instead. He's hired a van for the whole day."},
+        {"v": "M3", "t": "That sounds like hard work. A few of us are going to the cinema in the evening, if you fancy it."},
+        {"v": "F4", "t": "Thanks, but after carrying boxes up four floors all day, I'll be asleep by eight!"}
+      ]
+    },
+    {
+      "question": "What colour will they paint the kitchen?",
+      "options": ["grey", "green", "yellow"],
+      "answer": 1,
+      "explain": "Él propone amarillo (a ella le parece demasiado chillón) y ella gris (a él le parece frío); al final eligen el verde de la cocina de la hermana («let's go for green»).",
+      "lines": [
+        {"v": "M4", "t": "I've been thinking about the kitchen. What about a bright yellow? It'd really cheer the place up."},
+        {"v": "F2", "t": "Too bright for me. I'd get a headache every morning. I was thinking of a pale grey."},
+        {"v": "M4", "t": "Grey's a bit cold, though, isn't it? What about that green your sister's got in her kitchen? It's quite soft."},
+        {"v": "F2", "t": "Oh, I love that colour. Okay, let's go for green, then."}
+      ]
+    },
+    {
+      "question": "Why is the food festival moving this year?",
+      "options": ["Local people complained about the noise.", "Work is being carried out in the square.", "The organisers needed more room."],
+      "answer": 1,
+      "explain": "El motivo real son las obras: el ayuntamiento cambia las tuberías bajo la plaza y estará vallada hasta septiembre. Niega que sea por las quejas por ruido («It isn't, actually»), y el espacio extra lo descubrieron después de reservar el parque: fue una ventaja, no la razón.",
+      "lines": [
+        {"v": "F1", "t": "This year's Lowbridge Food Festival will take place in Riverside Park instead of the market square. A lot of people have asked me whether that's because of last year's complaints about noise."},
+        {"v": "F1", "t": "It isn't, actually. We only had a handful of complaints, and we dealt with them by finishing an hour earlier. The real reason is that the council is replacing the water pipes under the square all summer, so it'll be fenced off until September."},
+        {"v": "F1", "t": "Once we'd booked the park, we realised there was room for nearly twice as many stalls. So if it goes well, we might even stay there next year."}
+      ]
+    },
+    {
+      "question": "What is the woman's main complaint about her manager?",
+      "options": ["She takes too long to make decisions.", "She's too strict about working hours.", "She doesn't listen to the team."],
+      "answer": 0,
+      "explain": "Lo que le molesta es que lo piensa todo durante semanas: llevan desde principios del mes pasado esperando a que decida el turno. No es estricta con el horario («She doesn't care what time we arrive») y sí escucha («she really listens… writes them all down»).",
+      "lines": [
+        {"v": "M2", "t": "So, what's the new manager like? Everyone was so worried after the last one."},
+        {"v": "F3", "t": "Well, she's nothing like him, thank goodness. She doesn't care what time we arrive, as long as the work gets done."},
+        {"v": "M2", "t": "That sounds like an improvement."},
+        {"v": "F3", "t": "It is. And she really listens: she asks for our ideas in every meeting and writes them all down. The trouble is, she wants to think about everything for weeks."},
+        {"v": "M2", "t": "What do you mean?"},
+        {"v": "F3", "t": "We talked about changing the rota at the start of last month, and we're still waiting to hear what she's decided. Meanwhile, nobody knows who's working at Christmas."}
+      ]
+    },
+    {
+      "question": "What does Clare want Tom to do?",
+      "options": ["cancel her hotel booking", "ask to change the conference date", "present the project instead of her"],
+      "answer": 2,
+      "explain": "Clare no puede ir y le pide que presente el proyecto en su lugar («they're happy for someone else to present our project… Would you mind doing it?»). El hotel ya lo ha cancelado ella, y dice que no tiene sentido pedir que cambien la fecha.",
+      "lines": [
+        {"v": "F2", "t": "Hi Tom, it's Clare. Bad news, I'm afraid: I can't go to the conference in Leeds next week after all. My daughter's school concert has been moved to the same day, and I promised her months ago."},
+        {"v": "F2", "t": "I've already cancelled my hotel room, so you don't need to worry about that. And there's no point asking the organisers to change the date, because it's been fixed for over a year."},
+        {"v": "F2", "t": "But they're happy for someone else to present our project, and nobody knows it better than you. The slides are all in the shared folder."},
+        {"v": "F2", "t": "Would you mind doing it? Ring me when you get this."}
+      ]
+    }
+  ],
+  "p2": {
+    "topic": "Four people are talking about growing plants and food in the city.",
+    "instr": "Four people are talking about growing plants and food in the city. Complete the sentences. Use each answer only once. You will not need two of them.",
+    "options": [
+      "picked up the hobby from a relative",
+      "now passes on what they've learnt",
+      "sees it mainly as a way to switch off",
+      "does it to spend less on food",
+      "has transformed a neglected public space",
+      "is frustrated by the people who run the site"
+    ],
+    "speakers": [
+      {
+        "name": "Speaker 1",
+        "lines": [
+          {"v": "F2", "t": "I've only got a tiny balcony, but it's packed with tomatoes, herbs and a few strawberries. People assume I do it to save money. Honestly, by the time you've paid for pots and compost, the supermarket's far cheaper."},
+          {"v": "F2", "t": "What I love is the half hour after work when I'm out there with the watering can. My phone stays inside, I stop going over the day's problems, and by the time I come in, I've completely forgotten about the office."}
+        ],
+        "answer": 2,
+        "explain": "Lo que valora es la media hora con la regadera: deja el móvil dentro y se olvida de la oficina, es decir, desconecta. Niega expresamente que lo haga por ahorrar: el supermercado sale más barato."
+      },
+      {
+        "name": "Speaker 2",
+        "lines": [
+          {"v": "M3", "t": "I waited four years for an allotment, and I was so excited when I finally got one. People say gardening is relaxing. Mine isn't, and it's not the digging that's the problem."},
+          {"v": "M3", "t": "The committee walks round every month with a clipboard, and if your grass is too long or you've put up the wrong kind of shed, you get a warning letter. Last summer I got two while I was away for work."},
+          {"v": "M3", "t": "I love growing things, but I'm seriously thinking of giving it up."}
+        ],
+        "answer": 5,
+        "explain": "Su problema es el comité que gestiona los huertos: inspecciones con portapapeles y cartas de advertencia. Menciona que la jardinería «relaja», pero dice que en su caso no («Mine isn't»), así que no es «switch off»."
+      },
+      {
+        "name": "Speaker 3",
+        "lines": [
+          {"v": "F4", "t": "Behind our block of flats there was a strip of council land that nobody looked after. It was full of broken bottles and old mattresses."},
+          {"v": "F4", "t": "Three years ago, a neighbour and I cleared it and planted wild flowers and a couple of apple trees, and now people actually sit out there in the evenings."},
+          {"v": "F4", "t": "My mum was always the gardener in our family, but I never paid her any attention as a child, so I've learnt everything by making mistakes."}
+        ],
+        "answer": 4,
+        "explain": "Convirtieron un terreno municipal abandonado, lleno de botellas y colchones, en un sitio con flores y manzanos donde la gente se sienta. Su madre era la jardinera de la familia, pero ella no le hacía caso y ha aprendido a base de errores: no lo aprendió de un familiar."
+      },
+      {
+        "name": "Speaker 4",
+        "lines": [
+          {"v": "M1", "t": "I started growing vegetables in my back garden a few years ago, mostly from videos online, because nobody in my family had ever grown anything."},
+          {"v": "M1", "t": "These days I run a gardening club at my son's primary school on Wednesday afternoons. We've got six raised beds, and the children plant everything themselves, from potatoes to sunflowers."},
+          {"v": "M1", "t": "Watching an eight-year-old pull up his very first carrot is easily the best part of my week."}
+        ],
+        "answer": 1,
+        "explain": "Ahora dirige un club de huerto en el colegio de su hijo y enseña a los niños a plantar: transmite lo que ha aprendido. Aprendió con vídeos porque nadie en su familia cultivaba nada, así que no fue un familiar."
+      }
+    ]
+  },
+  "p3": {
+    "topic": "A man and a woman are discussing the effects of tourism on the city where they live.",
+    "lines": [
+      {"v": "M2", "t": "Have you seen that the council's finally voted for a tourist tax? Two pounds per person, per night, from next spring."},
+      {"v": "F3", "t": "I have, and I think it's long overdue. Who do you think pays for cleaning up the old town every Sunday morning, or for the extra buses in August? We do, through our council tax."},
+      {"v": "M2", "t": "But visitors already spend a fortune here, on hotels, restaurants and museums, and plenty of that ends up with the council one way or another. Charging them again just for choosing to come here seems a bit mean, to be honest."},
+      {"v": "F3", "t": "Two pounds isn't going to stop anyone coming. It's less than a coffee."},
+      {"v": "M2", "t": "For a family of four staying a week, it soon adds up. And I doubt the money will ever reach the streets that need it."},
+      {"v": "F3", "t": "Well, we'll see. What really gets to me, though, is my street. Half the flats are holiday lets now, with a key box on every other door and suitcases rolling past at six in the morning."},
+      {"v": "M2", "t": "Oh, I'm with you there. When I moved into my building, I knew everybody in it. Now there are two families left, and the rest is a different set of strangers every weekend."},
+      {"v": "F3", "t": "Exactly. It doesn't feel like a neighbourhood any more. Even the baker's on the corner has turned into a shop selling fridge magnets."},
+      {"v": "M2", "t": "Mind you, I think people here forget how much they rely on tourists. Take them away and half the restaurants in the centre would close, and thousands of jobs would go with them."},
+      {"v": "F3", "t": "I'm not sure that's true. A lot of those jobs only last for the summer, they're badly paid, and most of the profits go to hotel chains that aren't even based here. Honestly, I think the city would manage perfectly well with fewer visitors."},
+      {"v": "M2", "t": "Fewer visitors? You'd really want that?"},
+      {"v": "F3", "t": "I would, yes. I'd start with the cruise ships. Five thousand people get off at nine in the morning, crowd into the same three streets, and they're gone by six without buying much more than an ice cream."},
+      {"v": "M2", "t": "I'd rather send people somewhere else than send them away. If the tourist office promoted the riverside or the old market, the crowds would spread out a bit."},
+      {"v": "F3", "t": "And then those neighbourhoods end up like mine. No, thanks."},
+      {"v": "M2", "t": "You can't win, can you?"}
+    ],
+    "items": [
+      {"statement": "Visitors ought to contribute to the cost of local services.", "answer": 1,
+       "explain": "Ella apoya la tasa porque la limpieza y los autobuses extra los pagan los vecinos con sus impuestos. Él la ve injusta («seems a bit mean»): los turistas ya gastan mucho y duda que el dinero llegue a las calles. Solo la mujer."},
+      {"statement": "Short-term holiday rentals have damaged the sense of community.", "answer": 2,
+       "explain": "Ella se queja de que la mitad de los pisos de su calle son turísticos y él lo confirma («I'm with you there»): en su edificio solo quedan dos familias. Ella remata que ya no parece un barrio. Los dos."},
+      {"statement": "The local economy would struggle without tourism.", "answer": 0,
+       "explain": "Él cree que sin turistas cerraría la mitad de los restaurantes y se perderían miles de empleos. Ella lo duda («I'm not sure that's true»): son empleos de temporada y mal pagados, y la ciudad se las arreglaría bien. Solo el hombre."},
+      {"statement": "The number of tourists coming to the city should be reduced.", "answer": 1,
+       "explain": "Ella quiere menos visitantes y empezaría por los cruceros. Él prefiere repartirlos por otros barrios antes que alejarlos («I'd rather send people somewhere else than send them away»). Solo la mujer."}
+    ]
+  },
+  "p4": [
+    {
+      "context": "Listen to a nurse talking about working night shifts.",
+      "lines": [
+        {"v": "F4", "t": "When I tell people I've worked nights on a children's ward for the last six years, they usually look at me with a mixture of pity and horror. And I understand why. The first few months were brutal."},
+        {"v": "F4", "t": "I'd get home at eight, lie in bed with my heart racing, and finally drop off just as the bin lorry arrived. Everyone had advice for me: blackout blinds, no coffee after midnight, a hot bath before bed."},
+        {"v": "F4", "t": "I tried the lot, and some of it helped a little. What really made the difference, though, was accepting that I'd never sleep the way day workers do. Once I stopped fighting it and settled for two shorter sleeps, I stopped lying there worrying about it."},
+        {"v": "F4", "t": "And nights have things that days simply don't. There are no managers, no meetings and no visiting hours, just you, two other nurses and a ward full of sleeping children."},
+        {"v": "F4", "t": "You get to know your colleagues in a way you never do on days. Some of my closest friends are people I've only ever seen at three in the morning."},
+        {"v": "F4", "t": "The extra pay is useful, I won't pretend otherwise, but it isn't why I stay."},
+        {"v": "F4", "t": "What does worry me is the long term. There's research suggesting that years of night work aren't good for your heart, and I'm forty-four now. I've told myself I'll carry on until I'm fifty and then go back to days, although, if I'm honest, I said exactly the same thing at forty."},
+        {"v": "F4", "t": "Would I recommend nights to a young nurse? Not to everyone. If your partner works days, or you've got small children who wake up at six, it'll wear you down sooner or later."},
+        {"v": "F4", "t": "But for the right person, it can be the best part of the job."}
+      ],
+      "items": [
+        {"stem": "What does she suggest about her plan to return to day shifts?",
+         "options": ["She may not actually go through with it.", "She has made a firm decision about it.", "Her health has already started to suffer."],
+         "answer": 0,
+         "explain": "Dice que volverá a los turnos de día a los cincuenta, pero añade «I said exactly the same thing at forty»: ya se lo prometió antes y no lo cumplió, así que no es una decisión firme. Su salud le preocupa a largo plazo («the long term»), pero no dice que ya se esté resintiendo."},
+        {"stem": "What is her overall view of working nights?",
+         "options": ["Whether it works depends largely on a person's situation.", "Only the extra pay makes it worth doing.", "It was hard at first, but it no longer has any real downsides."],
+         "answer": 0,
+         "explain": "No se lo recomendaría a todo el mundo: con una pareja que trabaja de día o con niños pequeños acaba agotando, pero para la persona adecuada es lo mejor del trabajo. El dinero no es lo que la retiene («it isn't why I stay») y sí le ve inconvenientes: le preocupa el corazón a largo plazo."}
+      ]
+    },
+    {
+      "context": "Listen to an art critic talking about immersive digital exhibitions on a radio programme.",
+      "lines": [
+        {"v": "F1", "t": "A lot of my fellow critics refuse to review these immersive exhibitions at all. You know the kind of thing: a huge warehouse, famous paintings projected across the walls and the floor, and music swelling as sunflowers open up all around you."},
+        {"v": "F1", "t": "They say it's a light show, not art, and they won't dignify it with a review. I went to the new one down at the docks last weekend half expecting to agree with them."},
+        {"v": "F1", "t": "And I have to say, it was spectacular. Standing inside a starry sky three storeys high is genuinely thrilling, and the children around me were completely silent, which, as any parent will tell you, is no small achievement."},
+        {"v": "F1", "t": "But here's the problem. What makes those paintings extraordinary is the surface: the thick paint, the marks of the brush, the sense that a real person once stood in front of that canvas."},
+        {"v": "F1", "t": "Blow it up to the size of a building and all of that disappears. You're not looking at a painting any more, you're looking at a very large photograph of one."},
+        {"v": "F1", "t": "Then there's the price: thirty-two pounds for an adult, when the originals hang in galleries that are free to enter."},
+        {"v": "F1", "t": "The organisers claim that four out of ten visitors go on to visit a traditional gallery within a year. I'd love that to be true, but they won't say how they measured it, and I suspect many of the people who filled in their survey were regular gallery-goers already."},
+        {"v": "F1", "t": "What worries me more is that museums, which are desperately short of money, will start copying the format just to pull in the crowds."},
+        {"v": "F1", "t": "So, should you go? If you treat it as a night out, like a concert or a firework display, you'll have a wonderful time. Just don't come out thinking you've seen the paintings."}
+      ],
+      "items": [
+        {"stem": "What does she think of the organisers' claim about visitors?",
+         "options": ["It shows the exhibition is worth the high price.", "It's mainly true of families with children.", "It may not be as reliable as it sounds."],
+         "answer": 2,
+         "explain": "Le gustaría creérselo («I'd love that to be true»), pero no explican cómo lo midieron y sospecha que muchos encuestados ya iban a galerías: duda de que sea fiable. Del precio se queja (32 libras frente a museos gratis) y los niños solo aparecen en silencio dentro de la exposición."},
+        {"stem": "What is her overall opinion of immersive exhibitions?",
+         "options": ["They're overpriced, but they bring new audiences into galleries.", "They're great fun, but they're no way to truly experience the art.", "They don't deserve the attention of serious critics."],
+         "answer": 1,
+         "explain": "Le pareció espectacular y la recomienda como plan («a night out»), pero ampliado a lo grande se pierde la pintura: «don't come out thinking you've seen the paintings». Sí la ve cara, pero duda precisamente de que atraiga público nuevo a los museos. Y ella sí la reseña, al contrario que sus colegas."}
+      ]
+    }
+  ]
+}

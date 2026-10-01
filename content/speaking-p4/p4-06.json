@@ -1,0 +1,35 @@
+{
+  "id": "p4-06",
+  "title": "Being on time",
+  "p4": {
+    "questions": [
+      "Tell me about a time when you were late for something important.",
+      "How do you feel when other people keep you waiting?",
+      "Why do you think attitudes to punctuality are different in different countries?"
+    ]
+  },
+  "plan": [
+    [
+      "job interview",
+      "Cercanías broke down",
+      "no signal, ran",
+      "25 min late → got the job"
+    ],
+    [
+      "friends: relaxed (9 = 9.15)",
+      "work calls: annoying",
+      "just send a message"
+    ],
+    [
+      "UK/Germany: respect for time",
+      "Spain: people first",
+      "transport, weather"
+    ]
+  ],
+  "model": "I was once late for a job interview, which is probably the worst thing you can be late for. I'd planned everything carefully and left home with forty minutes to spare, but my Cercanías train broke down between two stations and we were stuck there for almost half an hour. My phone had no signal, so I couldn't even let them know. When we finally got moving, I ran all the way to the office and arrived twenty-five minutes late, red in the face and sweating. Surprisingly, the interviewer was very understanding, and I actually got the job.\n\nAs for how I feel when other people are late, it depends on the situation. With friends I'm quite relaxed; in Spain, if someone says nine o'clock, everybody knows that means quarter past. Having said that, at work it really annoys me, especially when someone joins a video call ten minutes late and everyone has to wait. A quick message to warn people would make all the difference.\n\nMoving on to why attitudes vary around the world, I think it's mostly cultural. In countries like Germany or the UK, being on time shows respect for other people's time. In Spain, on the other hand, we tend to put relationships first: if you bump into a friend in the street, it would seem rude to cut the conversation short just to be punctual. Practical things like public transport play a part too.\n\nAll in all, there's no right or wrong, as long as you know the local rules.",
+  "tips_es": [
+    "Distingue «on time» (puntual, a la hora) de «in time» (con margen, a tiempo de algo). Y es «late for an interview», no «late to».",
+    "Para la Q2, «it depends on the situation» + dos casos opuestos (amigos frente a trabajo) te organiza la respuesta solo.",
+    "En la Q3 compara culturas con «whereas» / «on the other hand» y suaviza estereotipos con «tend to» o «generally speaking»."
+  ]
+}
