@@ -1,0 +1,41 @@
+{
+  "id": "writing-11",
+  "title": "Community garden",
+  "p1": {
+    "context": "You want to join a community garden association. You have 5 messages from a member of the association. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "Do you have a garden or a balcony?",
+      "Which vegetables do you like?",
+      "When are you free to do some gardening?",
+      "How far do you live from the garden?",
+      "What's the weather like today?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the community garden association. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us what you would like to grow in your plot and why."
+  },
+  "p3": {
+    "context": "You are a member of the community garden association. You are talking to three other members in the association's chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Harriet",
+        "text": "Have you ever grown your own food, even just a few herbs on a windowsill? How did it go?"
+      },
+      {
+        "who": "Sam",
+        "text": "The council wants to turn empty land into car parks instead of gardens. Which does a city need more, do you think? Why?"
+      },
+      {
+        "who": "Elena",
+        "text": "I'm visiting your city next spring. Is there a beautiful park or garden you'd recommend? What's special about it?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the association president",
+    "message": "Dear members,\nAs our waiting list now has more than 80 people, the committee has decided that from 1 March every plot will be divided in two. Current members will keep half of their plot, and the other half will go to a new member. The annual fee will stay at £40. Members who are unhappy with this decision can return their plot and receive a full refund.\nBest regards,\nMargaret Ellis, President",
+    "informal": "Write an email to your friend in the association. Write about your feelings and what you are going to do. Write 40-50 words.",
+    "formal": "Write an email to the president of the association. Write about your feelings about the decision and suggest other ways to help the people on the waiting list. Write 120-150 words."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "writing-02",
+  "title": "Photography club",
+  "p1": {
+    "context": "You want to join a photography club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "What do you take photos with?",
+      "What do you like taking photos of?",
+      "Where did you take your last photo?",
+      "When do you have free time?",
+      "Which season do you like best?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the photography club. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us what you would like to learn at the club and why."
+  },
+  "p3": {
+    "context": "You are a member of the photography club. You are talking to three other members in the club chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Lucy",
+        "text": "Quick question for everyone: are smartphones good enough now, or should serious photographers still use a proper camera? What do you think?"
+      },
+      {
+        "who": "Daniel",
+        "text": "Hi! Tell us about the best photo you've ever taken. Where were you, and what made it so special?"
+      },
+      {
+        "who": "Priya",
+        "text": "Some of us are thinking of a photo trip to your city next year. What's the most photogenic place there, and what time of day is best to go?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the club president",
+    "message": "Dear member,\nFrom 1 January, the monthly membership fee will rise from £8 to £15. The extra money will pay for a new studio room with professional lighting, which members will be able to book free of charge. We know this is a big increase, but our rent has also gone up. Members who do not wish to pay the new fee may leave the club before 31 December at no cost.\nKind regards,\nMartin Shaw, President",
+    "informal": "Write an email to your friend. Write about your feelings and what you are going to do. Write 40-50 words.",
+    "formal": "Write an email to the president of the club. Write about your feelings and suggest other ways the club could pay for the new studio. Write 120-150 words."
+  }
+}

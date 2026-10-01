@@ -1,0 +1,84 @@
+{
+  "id": "reading-07",
+  "title": "Reading 7",
+  "p1": {
+    "intro": "Read the email from Sara to her grandmother.",
+    "text": "Hi Grandma,\nI've just finished my first week at work. My office is on the fifth {0}. My new colleagues are very {1}. I {2} up at half past six. I have lunch in a {3} near the river. I'll {4} you all about it on Sunday!\nLove,\nSara",
+    "gaps": [
+      {"options": ["door", "table", "floor"], "answer": 2, "explain": "«On the fifth floor» = en la quinta planta. Con «on the fifth» se habla de la planta de un edificio; una oficina no está en una puerta («door») ni en una mesa («table»)."},
+      {"options": ["friendly", "empty", "expensive"], "answer": 0, "explain": "De los compañeros se dice que son «friendly» (simpáticos). «Empty» (vacío) y «expensive» (caro) describen cosas, no personas."},
+      {"options": ["make", "get", "put"], "answer": 1, "explain": "«Get up» = levantarse. «Make up» y «put up» son otros phrasal verbs (inventar, colgar…) que aquí no tienen sentido y además necesitarían complemento."},
+      {"options": ["week", "shoe", "park"], "answer": 2, "explain": "Se come en un «park» (parque) junto al río. Una semana («week») y un zapato («shoe») no son lugares donde comer."},
+      {"options": ["tell", "say", "speak"], "answer": 0, "explain": "«Tell + persona + about»: «I'll tell you all about it». «Say» y «speak» no llevan a la persona detrás sin «to» (say to you, speak to you), un error típico de hispanohablante."}
+    ]
+  },
+  "p2": [
+    {
+      "title": "Watching a meteor shower",
+      "first": "Every August, the Perseids fill the night sky with shooting stars.",
+      "sentences": [
+        "First, find a place far from street lights, such as a field or a beach.",
+        "When you get there, lie on a blanket and look at the darkest part of the sky.",
+        "While you lie there, keep your phone away: its bright screen stops your eyes getting used to the dark.",
+        "Without the phone, they usually need about twenty minutes to do this.",
+        "After those twenty minutes, you should see up to fifty meteors an hour."
+      ],
+      "explain": "«First» abre las instrucciones y «When you get there» remite al lugar elegido. «While you lie there» exige que ya te hayas tumbado en la manta. «Without the phone» retoma el móvil de la frase anterior, «they» son los ojos y «do this» sustituye a «getting used to the dark». «After those twenty minutes» solo puede ir detrás de la frase que menciona los veinte minutos."
+    },
+    {
+      "title": "Sending back an online order",
+      "first": "If you are not happy with something you bought online, you can usually send it back within fourteen days.",
+      "sentences": [
+        "To do this, log in to the shop's website and find your order.",
+        "Click on the 'Return' button next to this order and choose a reason from the list.",
+        "The website will then give you a label to print.",
+        "Stick this label on the box and take the parcel to a post office.",
+        "Once the shop receives it, you should get your money back within a few days."
+      ],
+      "explain": "«To do this» se refiere a devolver el artículo. «This order» retoma «your order», «then» indica que la etiqueta llega después de pulsar «Return» y «this label» retoma «a label». «Once the shop receives it» («it» = el paquete) solo puede ir al final."
+    }
+  ],
+  "p3": {
+    "topic": "Free entry to museums",
+    "instr": "Four people give their opinion about whether museums should be free. Read the texts and answer the questions.",
+    "people": [
+      {"name": "Bethany", "text": "I run the education programme at a regional gallery, and I saw what happened when we scrapped our entrance fee ten years ago. Within months, families who had never set foot inside were coming back every weekend, and local schools started booking visits. The downside is financial. Our donation boxes bring in only a fraction of what tickets used to, so every year we have to fight for funding just to keep the lights on."},
+      {"name": "Karim", "text": "I'm not against free entry as such, but in cities packed with tourists, it seems odd that people who live there get exactly the same deal as someone on a weekend break. Charging foreign visitors a modest fee would hardly put anyone off. I also suspect we take free things for granted. When I've paid twelve euros for an exhibition, I make the effort to read every label rather than just wandering through."},
+      {"name": "Sofia", "text": "As a painter, I'd love everyone to have access to art, so in principle I'm in favour of free museums. In practice, though, the big free galleries are so crowded that you can barely get near a picture, let alone spend time with it. Some now offer early-morning sessions with a limited number of tickets, and frankly I'd happily pay for that. Being able to stand quietly in front of a painting is worth every penny."},
+      {"name": "Alan", "text": "Museums are largely funded by the state, so charging people to enter them is, in effect, asking us to pay twice. That's why I support free admission. I must admit, however, that it hasn't achieved everything its supporters hoped. From what I've read, visitor numbers rose, but most of the extra visitors came from the same well-educated groups who were going anyway. Attracting new audiences clearly requires more than removing the fee."}
+    ],
+    "items": [
+      {"statement": "Who would be willing to part with money for a more peaceful visit?", "answer": 2, "explain": "Sofia pagaría con gusto por las sesiones a primera hora con pocas entradas, para ver los cuadros sin aglomeraciones. Karim también paga (doce euros por una exposición), pero no para evitar a la gente."},
+      {"statement": "Who argues that the public has effectively already contributed to museums?", "answer": 3, "explain": "Alan dice que los museos se financian con dinero público, así que cobrar entrada es «asking us to pay twice». Karim habla de los residentes, pero no dice que ya hayan pagado."},
+      {"statement": "Who has personally witnessed the effect of ending charges?", "answer": 0, "explain": "Bethany trabaja en una galería que quitó la entrada y vio con sus propios ojos cómo llegaban familias y colegios. Alan también habla del efecto de la entrada gratuita, pero lo sabe por lo que ha leído («From what I've read»)."},
+      {"statement": "Who thinks that people tend to undervalue what costs them nothing?", "answer": 1, "explain": "Karim sospecha que «we take free things for granted» y cuenta que, cuando paga, lee cada cartel. Sofia dice que pagar una sesión tranquila merece la pena, pero no que lo gratis se valore menos."},
+      {"statement": "Who is unconvinced that abolishing fees has brought in a broader public?", "answer": 3, "explain": "Alan reconoce que el público nuevo vino de los mismos grupos con estudios que ya iban antes. Bethany dice lo contrario: empezaron a ir familias que nunca habían entrado."},
+      {"statement": "Who supports a separate price for those who come from other countries?", "answer": 1, "explain": "Karim propone «charging foreign visitors a modest fee» mientras quienes viven en la ciudad entran gratis. Bethany y Alan hablan de la entrada gratuita para todos, sin distinguir entre turistas y residentes."},
+      {"statement": "Who describes an ongoing struggle to raise enough money?", "answer": 0, "explain": "Bethany explica que las donaciones no cubren lo que daban las entradas y que cada año tienen que luchar por la financiación. Alan menciona que los museos se pagan con dinero público, pero no habla de dificultades para conseguirlo."}
+    ]
+  },
+  "p4": {
+    "title": "Switching off: why so many people are avoiding the news",
+    "paragraphs": [
+      "Every morning for fifteen years, Claire, a nurse from Leeds, listened to the radio news while she made breakfast. Last year she stopped. 'After a week, I realised I didn't miss it at all,' she says. She is far from alone. Surveys carried out in dozens of countries suggest that roughly four in ten adults now sometimes or often steer clear of the news on purpose, a figure that has climbed noticeably over the past decade. For an industry that depends on attention, this is an uncomfortable trend, and it has prompted researchers to ask what lies behind it.",
+      "The most common explanation people give is emotional. Coverage of wars, pandemics, economic crises and extreme weather can leave audiences feeling low, and the sense that ordinary citizens can do nothing about such events makes it worse. Psychologists describe a kind of fatigue: after months of alarming headlines, many people reach a point where taking in any more simply hurts. Avoidance, in this light, is less a sign of indifference than a form of self-protection. Interestingly, those who avoid the news often say they care deeply about the issues; it is precisely because they care that they find the coverage so hard to bear.",
+      "A second set of reasons has to do with volume and trust. Many people say there is simply too much: rolling coverage, endless notifications and opinion dressed up as information leave them unsure what matters, or what is true. In several countries, confidence in journalists has fallen sharply, and some audiences suspect outlets of pushing a political agenda or exaggerating stories to win clicks. One survey respondent compared checking the headlines to 'drinking from a fire hose while someone shouts at you'. When people cannot tell reliable sources from unreliable ones, switching off can feel like the most sensible option.",
+      "Who turns away matters as much as how many. Avoidance is higher among younger adults and among those with less formal education, groups that already tend to vote less and that rely heavily on short videos shared on social platforms for whatever information they do receive. Researchers worry that this could widen the gap between citizens who follow public affairs closely and those who know little about the decisions being made in their name. A democracy works best when voters understand the choices in front of them, and a public that has largely stopped listening is far easier to mislead, whether by foreign governments or by home-grown conspiracy theories.",
+      "Not all avoidance, however, is harmful. Several studies suggest that people who limit how often they check the news, rather than abandoning it entirely, report better mood without becoming noticeably less informed. Some psychologists now recommend treating news like food: choosing a couple of trusted sources, reading them at set times, and turning off alerts that interrupt the day. The difference, they argue, is between running away from the world and deciding how much of it to let in. A weekly magazine read thoroughly may leave someone better informed than dozens of anxious glances at a phone.",
+      "News organisations have started to respond. Many now practise what is sometimes called constructive or solutions journalism, which reports not only on problems but also on serious attempts to tackle them, examining what works and what does not. Others produce explainers that give context instead of minute-by-minute updates, or daily newsletters that have a clear ending rather than an infinite scroll. This is not the same as printing cheerful stories about rescued kittens. The aim is to offer audiences a sense of agency, the feeling that problems can be understood and, at least sometimes, solved. Early results are encouraging: readers tend to spend longer on such pieces and are more likely to share them.",
+      "In the end, responsibility is shared. Journalists can do more to avoid sensationalism and to explain why a story matters, while platforms could stop rewarding outrage with visibility. Readers, in turn, can be more selective about what they consume, much as many already are about diet or exercise. Turning one's back on current affairs altogether may bring short-term relief, but it carries long-term costs, both for individuals and for the societies they belong to. The challenge is not to persuade people to consume more news, but to help them find a relationship with it that they can actually sustain."
+    ],
+    "headings": [
+      "Overwhelmed by quantity and doubtful about accuracy",
+      "Everyone involved has a part to play",
+      "Young audiences now prefer clips to newspapers",
+      "A growing habit of deliberately tuning out",
+      "Publishers experiment with a more hopeful approach",
+      "Stepping back to escape distress and helplessness",
+      "Rationing, not rejecting, may be the healthy middle way",
+      "A potential threat to how we govern ourselves"
+    ],
+    "answers": [3, 5, 0, 7, 6, 4, 1],
+    "explain": "1 «A growing habit of deliberately tuning out»: cada vez más gente (cuatro de cada diez) evita las noticias a propósito; lo de Claire es solo el ejemplo. 2 «Stepping back to escape distress and helplessness»: la razón emocional, sentirse mal y sin poder hacer nada. 3 «Overwhelmed by quantity and doubtful about accuracy»: demasiada información y poca confianza en los medios. 4 «A potential threat to how we govern ourselves»: quien se desconecta vota menos y es más fácil de engañar; es un riesgo para la democracia. 5 «Rationing, not rejecting, may be the healthy middle way»: limitar el consumo, sin abandonarlo, puede ser sano. 6 «Publishers experiment with a more hopeful approach»: periodismo de soluciones, contexto y boletines con final. 7 «Everyone involved has a part to play»: la responsabilidad es compartida entre periodistas, plataformas y lectores. Sobra «Young audiences now prefer clips to newspapers»: los vídeos cortos que consumen los jóvenes son solo un detalle del párrafo 4, cuya idea principal son las consecuencias para la democracia."
+  }
+}

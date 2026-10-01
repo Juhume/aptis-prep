@@ -1,0 +1,526 @@
+{
+ "id": "core-10",
+ "title": "Core 10",
+ "grammar": [
+  {
+   "stem": "My brother ___ thirty-five years old.",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": 2,
+   "explain": "La edad se dice con el verbo «be»: «He is 35 years old». «Has» es el calco de «tiene 35 años».",
+   "topic": "be (age)",
+   "level": "A1"
+  },
+  {
+   "stem": "She ___ speak three languages.",
+   "options": [
+    "can",
+    "cans",
+    "can to"
+   ],
+   "answer": 0,
+   "explain": "«Can» no añade -s en tercera persona y va seguido de infinitivo sin «to»: «She can speak».",
+   "topic": "can (ability)",
+   "level": "A1"
+  },
+  {
+   "stem": "We often go ___ holiday to the coast in August.",
+   "options": [
+    "in",
+    "on",
+    "of"
+   ],
+   "answer": 1,
+   "explain": "En inglés británico se dice «go on holiday». «Of holiday» es el calco de «de vacaciones».",
+   "topic": "prepositions: on holiday",
+   "level": "A1"
+  },
+  {
+   "stem": "___ book is this? Is it yours?",
+   "options": [
+    "Who's",
+    "Whose",
+    "Who"
+   ],
+   "answer": 1,
+   "explain": "Para preguntar de quién es algo se usa «Whose» + sustantivo. «Who's» es la contracción de «who is»: suena igual, pero no tiene sentido aquí.",
+   "topic": "whose (questions)",
+   "level": "A1"
+  },
+  {
+   "stem": "I've ___ finished my homework, so I can go out now.",
+   "options": [
+    "yet",
+    "ever",
+    "just"
+   ],
+   "answer": 2,
+   "explain": "«Just» va entre «have» y el participio y significa «acabar de». «Yet» va al final en negativas y preguntas, y «ever» se usa para experiencias.",
+   "topic": "present perfect: just",
+   "level": "A2"
+  },
+  {
+   "stem": "A: Thanks so much for your help.\nB: You're ___.",
+   "options": [
+    "right",
+    "welcome",
+    "nothing"
+   ],
+   "answer": 1,
+   "explain": "La respuesta habitual a «thank you» es «You're welcome». «You're nothing» es el calco de «de nada» y «You're right» significa «tienes razón».",
+   "topic": "functional language: thanking",
+   "level": "A2"
+  },
+  {
+   "stem": "It's the ___ day of the year so far.",
+   "options": [
+    "most hot",
+    "hotter",
+    "hottest"
+   ],
+   "answer": 2,
+   "explain": "Con «the» y «of the year» se usa el superlativo; en adjetivos cortos se forma con -est (doblando la consonante): «hottest».",
+   "topic": "superlatives",
+   "level": "A2"
+  },
+  {
+   "stem": "I'm going to the supermarket ___ some milk.",
+   "options": [
+    "for buy",
+    "for buying",
+    "to buy"
+   ],
+   "answer": 2,
+   "explain": "Para expresar finalidad con un verbo se usa «to» + infinitivo: «to buy». «For buy» y «for buying» son calcos de «para comprar».",
+   "topic": "infinitive of purpose",
+   "level": "A2"
+  },
+  {
+   "stem": "The bus will be here ___ ten minutes.",
+   "options": [
+    "in",
+    "after",
+    "on"
+   ],
+   "answer": 0,
+   "explain": "Para decir cuánto falta para algo se usa «in» (= dentro de): «in ten minutes». «After ten minutes» describe lo que ocurre cuando ha pasado un periodo, no cuánto falta.",
+   "topic": "in + time (future)",
+   "level": "A2"
+  },
+  {
+   "stem": "He's not old ___ to drive a car.",
+   "options": [
+    "enough",
+    "too",
+    "so"
+   ],
+   "answer": 0,
+   "explain": "«Enough» va detrás del adjetivo: «old enough to drive». «Too» iría delante («too young to drive») y «so» no forma esta estructura.",
+   "topic": "adjective + enough",
+   "level": "A2"
+  },
+  {
+   "stem": "When I got to the station, the train ___.",
+   "options": [
+    "already leaves",
+    "had already left",
+    "has already left"
+   ],
+   "answer": 1,
+   "explain": "Para una acción anterior a otra del pasado se usa past perfect: «had already left». El present perfect no encaja en una narración en pasado.",
+   "topic": "past perfect",
+   "level": "B1"
+  },
+  {
+   "stem": "The price of the trip depends ___ the season.",
+   "options": [
+    "from",
+    "of",
+    "on"
+   ],
+   "answer": 2,
+   "explain": "«Depend» siempre va con «on». «Depend of» es el calco de «depende de».",
+   "topic": "dependent prepositions: depend on",
+   "level": "B1"
+  },
+  {
+   "stem": "The museum ___ by millions of tourists every year.",
+   "options": [
+    "visits",
+    "is visited",
+    "is visiting"
+   ],
+   "answer": 1,
+   "explain": "El museo recibe la acción y es algo habitual, así que va pasiva en presente simple: «is visited». «Visits» e «is visiting» harían que el museo visitara a los turistas.",
+   "topic": "present simple passive",
+   "level": "B1"
+  },
+  {
+   "stem": "He told us ___ late for the meeting.",
+   "options": [
+    "don't be",
+    "not to be",
+    "not be"
+   ],
+   "answer": 1,
+   "explain": "Las órdenes en estilo indirecto se forman con «tell» + persona + «(not) to» + infinitivo: «told us not to be late». «Don't be» solo vale en estilo directo.",
+   "topic": "reported commands",
+   "level": "B1"
+  },
+  {
+   "stem": "A: Let's get a pizza tonight, ___?\nB: Great idea.",
+   "options": [
+    "don't we",
+    "will we",
+    "shall we"
+   ],
+   "answer": 2,
+   "explain": "La question tag de «Let's…» es siempre «shall we?». «Don't we» no corresponde a «let's», porque en la frase no hay auxiliar «do».",
+   "topic": "question tags: let's",
+   "level": "B1"
+  },
+  {
+   "stem": "___ is too short to worry about small things.",
+   "options": [
+    "The life",
+    "Life",
+    "A life"
+   ],
+   "answer": 1,
+   "explain": "Con sustantivos abstractos en sentido general no se usa artículo: «Life is too short». «The life» es el calco de «la vida es…».",
+   "topic": "articles: generic nouns",
+   "level": "B1"
+  },
+  {
+   "stem": "It was ___ a beautiful day that we had lunch outside.",
+   "options": [
+    "such",
+    "very",
+    "so"
+   ],
+   "answer": 0,
+   "explain": "Delante de «a + adjetivo + sustantivo» se usa «such»: «such a beautiful day». «So» va solo con el adjetivo («so beautiful») y «very» no admite «that» detrás.",
+   "topic": "such … that",
+   "level": "B1"
+  },
+  {
+   "stem": "___ you lost your job, what would you do?",
+   "options": [
+    "Supposing",
+    "Unless",
+    "Provided"
+   ],
+   "answer": 0,
+   "explain": "«Supposing» (= suponiendo que) introduce una situación hipotética para imaginar qué pasaría. «Unless» significa «a menos que» y «provided», «con la condición de que»: ninguna plantea una hipótesis.",
+   "topic": "supposing (hypothetical)",
+   "level": "B2"
+  },
+  {
+   "stem": "The report is believed ___ several serious errors.",
+   "options": [
+    "that contains",
+    "containing",
+    "to contain"
+   ],
+   "answer": 2,
+   "explain": "Tras la pasiva de opinión «is believed» va infinitivo: «is believed to contain». La forma con «that» exige empezar con «It»: «It is believed that the report contains…».",
+   "topic": "passive reporting verbs",
+   "level": "B2"
+  },
+  {
+   "stem": "She's perfectly capable ___ organising the event herself.",
+   "options": [
+    "of",
+    "to",
+    "for"
+   ],
+   "answer": 0,
+   "explain": "«Capable» va con «of» + -ing: «capable of organising». «Capable to» es un error frecuente por analogía con «able to».",
+   "topic": "dependent prepositions: capable of",
+   "level": "B2"
+  },
+  {
+   "stem": "A: I bought you some milk.\nB: Oh, you ___ have bothered. I got some earlier.",
+   "options": [
+    "mustn't",
+    "couldn't",
+    "needn't"
+   ],
+   "answer": 2,
+   "explain": "«Needn't have» + participio indica que alguien hizo algo que no era necesario. «Mustn't have» no se usa así y «couldn't have» expresa imposibilidad.",
+   "topic": "needn't have",
+   "level": "B2"
+  },
+  {
+   "stem": "Many residents object to ___ for parking in the town centre.",
+   "options": [
+    "paying",
+    "pay",
+    "be paid"
+   ],
+   "answer": 0,
+   "explain": "En «object to» el «to» es preposición, así que va seguido de -ing: «object to paying». «Object to pay» es un error frecuente.",
+   "topic": "object to + -ing",
+   "level": "B2"
+  },
+  {
+   "stem": "The hotel was expensive. ___, we had a great time.",
+   "options": [
+    "Nevertheless",
+    "Although",
+    "Despite"
+   ],
+   "answer": 0,
+   "explain": "«Nevertheless» (= aun así) une dos oraciones separadas y va seguido de coma. «Although» y «despite» introducen una subordinada dentro de la misma frase.",
+   "topic": "linkers: nevertheless",
+   "level": "B2"
+  },
+  {
+   "stem": "I'd rather you ___ me in advance next time.",
+   "options": [
+    "will tell",
+    "told",
+    "telling"
+   ],
+   "answer": 1,
+   "explain": "Cuando «would rather» va seguido de otro sujeto, el verbo va en pasado aunque se refiera al presente o al futuro: «I'd rather you told me».",
+   "topic": "would rather + past",
+   "level": "B2"
+  },
+  {
+   "stem": "So ___ that he forgot to lock the door.",
+   "options": [
+    "was he tired",
+    "tired was he",
+    "tired he was"
+   ],
+   "answer": 1,
+   "explain": "Con «So + adjetivo» al principio de la frase se invierten verbo y sujeto: «So tired was he that…». Es una estructura enfática y formal.",
+   "topic": "inversion: so … that",
+   "level": "C1"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+   "example": "big = large",
+   "bank": [
+    "disappear",
+    "build",
+    "watch",
+    "hear",
+    "forget",
+    "talk",
+    "appear",
+    "destroy",
+    "shout",
+    "remember"
+   ],
+   "items": [
+    {
+     "prompt": "construct",
+     "answer": "build",
+     "explain": "«Construct» = construir (registro formal): «build». «Destroy» (destruir) es lo contrario."
+    },
+    {
+     "prompt": "observe",
+     "answer": "watch",
+     "explain": "«Observe» = observar, mirar con atención: «watch». «Hear» es oír, otro sentido distinto."
+    },
+    {
+     "prompt": "recall",
+     "answer": "remember",
+     "explain": "«Recall» = recordar, acordarse de algo: «remember». «Forget» (olvidar) es lo contrario."
+    },
+    {
+     "prompt": "vanish",
+     "answer": "disappear",
+     "explain": "«Vanish» = desaparecer de repente: «disappear». Cuidado con «appear» (aparecer), que es justo lo contrario."
+    },
+    {
+     "prompt": "chat",
+     "answer": "talk",
+     "explain": "«Chat» = charlar, hablar de forma relajada: «talk». «Shout» es gritar, lo contrario de una charla tranquila."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Complete each definition using a word from the drop-down list.",
+   "bank": [
+    "estimate.",
+    "encourage.",
+    "elect.",
+    "extend.",
+    "exchange.",
+    "exaggerate.",
+    "escape.",
+    "expect.",
+    "examine.",
+    "explore."
+   ],
+   "items": [
+    {
+     "prompt": "To describe something as better or worse than the truth is to",
+     "answer": "exaggerate.",
+     "explain": "«Exaggerate» = exagerar. «Extend» (ampliar, prolongar) hace algo más largo de verdad, no lo describe mejor o peor de lo que es."
+    },
+    {
+     "prompt": "To guess the size, cost or amount of something is to",
+     "answer": "estimate.",
+     "explain": "«Estimate» = calcular aproximadamente, hacer una estimación. «Expect» es esperar que algo pase, no calcularlo."
+    },
+    {
+     "prompt": "To travel around a place in order to learn about it is to",
+     "answer": "explore.",
+     "explain": "«Explore» = explorar, recorrer un sitio para conocerlo. «Examine» es mirar algo con atención, sin viajar."
+    },
+    {
+     "prompt": "To give something to someone and receive something else from them is to",
+     "answer": "exchange.",
+     "explain": "«Exchange» = intercambiar. «Extend» (ampliar) y «escape» (escaparse) no tienen que ver con dar y recibir."
+    },
+    {
+     "prompt": "To choose someone for an official position by voting is to",
+     "answer": "elect.",
+     "explain": "«Elect» = elegir por votación (a un alcalde, a un presidente). «Encourage» (animar) no implica votar."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from each drop-down list.",
+   "bank": [
+    "reasonable",
+    "relevant",
+    "responsible",
+    "rude",
+    "relaxed",
+    "rapid",
+    "rare",
+    "remote",
+    "reluctant",
+    "rough"
+   ],
+   "items": [
+    {
+     "prompt": "The village is so ___ that the nearest shop is twenty miles away.",
+     "answer": "remote",
+     "explain": "«Remote» = remoto, aislado, lejos de todo. «Rare» (raro, poco frecuente) no describe la distancia."
+    },
+    {
+     "prompt": "Your answer isn't ___ to the question; you're talking about something else.",
+     "answer": "relevant",
+     "explain": "«Relevant to» = pertinente, que tiene que ver con algo. «Responsible» (responsable) no encaja con «to the question»."
+    },
+    {
+     "prompt": "He was ___ to lend me his car, but in the end he agreed.",
+     "answer": "reluctant",
+     "explain": "«Reluctant to do» = reacio a hacer algo; por eso «in the end he agreed». «Relaxed» (tranquilo) no explica que al final cediera."
+    },
+    {
+     "prompt": "The hotel was clean and comfortable, and the prices were very ___.",
+     "answer": "reasonable",
+     "explain": "«Reasonable prices» = precios razonables, asequibles. «Rapid» (rápido) no se usa con precios."
+    },
+    {
+     "prompt": "It was ___ of him to leave without saying thank you.",
+     "answer": "rude",
+     "explain": "«It was rude of him» = fue de mala educación. «Rough» (áspero, brusco) no se usa en esta estructura."
+    }
+   ]
+  },
+  {
+   "kind": "synonym",
+   "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+   "example": "big = large",
+   "bank": [
+    "prison",
+    "fall",
+    "liberty",
+    "elevator",
+    "tax",
+    "safety",
+    "pay",
+    "danger",
+    "escalator",
+    "increase"
+   ],
+   "items": [
+    {
+     "prompt": "lift",
+     "answer": "elevator",
+     "explain": "«Lift» (británico) y «elevator» (americano) son el ascensor. «Escalator» es la escalera mecánica."
+    },
+    {
+     "prompt": "freedom",
+     "answer": "liberty",
+     "explain": "«Freedom» y «liberty» significan «libertad». «Prison» (cárcel) es justo lo contrario."
+    },
+    {
+     "prompt": "hazard",
+     "answer": "danger",
+     "explain": "«Hazard» = peligro, riesgo («a fire hazard»): «danger». Ojo: no significa «azar»; y «safety» (seguridad) es lo contrario."
+    },
+    {
+     "prompt": "wages",
+     "answer": "pay",
+     "explain": "«Wages» y «pay» son el sueldo, lo que cobras por trabajar. «Tax» es el impuesto que te descuentan."
+    },
+    {
+     "prompt": "rise",
+     "answer": "increase",
+     "explain": "«Rise» (sustantivo) = subida, aumento: «increase» («a price rise»). «Fall» es una bajada, lo contrario."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+   "example": "big + house",
+   "bank": [
+    "button",
+    "throat",
+    "fever",
+    "spoon",
+    "pill",
+    "candle",
+    "cushion",
+    "return",
+    "kettle",
+    "model"
+   ],
+   "items": [
+    {
+     "prompt": "sore",
+     "answer": "throat",
+     "explain": "«Sore throat» = dolor de garganta. «Sore» no forma combinación natural con ninguna otra palabra de la lista."
+    },
+    {
+     "prompt": "hay",
+     "answer": "fever",
+     "explain": "«Hay fever» = alergia al polen (literalmente, «fiebre del heno»). Ninguna otra palabra de la lista se combina con «hay»."
+    },
+    {
+     "prompt": "sleeping",
+     "answer": "pill",
+     "explain": "«Sleeping pill» = pastilla para dormir, somnífero. Ninguna otra palabra de la lista se combina con «sleeping»."
+    },
+    {
+     "prompt": "role",
+     "answer": "model",
+     "explain": "«Role model» = modelo a seguir, referente. Ninguna otra palabra de la lista se combina con «role»."
+    },
+    {
+     "prompt": "tax",
+     "answer": "return",
+     "explain": "«Tax return» = la declaración de la renta. Ninguna otra palabra de la lista forma compuesto con «tax»."
+    }
+   ]
+  }
+ ]
+}

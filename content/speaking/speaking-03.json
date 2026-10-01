@@ -1,0 +1,54 @@
+{
+  "id": "speaking-03",
+  "title": "Speaking 3",
+  "p1": {
+    "questions": [
+      "How do you usually spend your weekends?",
+      "What's your favourite place in your home town, and why?",
+      "What did you study, and why did you choose it?"
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s03-p2.jpg",
+      "alt": "A large family eating a holiday meal around a long table",
+      "desc": "A large family is having a meal together around a long table with a white tablecloth in a bright dining room with big windows and white wooden chairs. About nine adults of different ages are sitting at the table: middle-aged men and women, a younger man and woman and, in the foreground with her back to the camera, an elderly woman with white curly hair. Their plates are full of food such as meat, vegetables and red cranberry sauce; there are drinks in plastic cups, and autumn leaves and small decorations in the middle of the table. Some people are eating and others are chatting. It looks like a family celebration, such as Thanksgiving or a big Sunday lunch."
+    },
+    "questions": [
+      "Describe this picture.",
+      "Tell me about a special meal you had with your family.",
+      "Why do you think families eat together less often than in the past?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s03-p3a.jpg",
+        "alt": "Colleagues having a lively discussion in a modern office",
+        "desc": "A team meeting in a modern office with large glass windows and plants. Five colleagues are gathered around a white table with two laptops, a tablet and glasses of water. A man in a dark sweater vest and beige shirt is sitting on the edge of the table and explaining something with his hand. On the right, a man in a blue suit and a woman with short blond hair are gesturing as they reply, and two women on the left are listening and joining in. The discussion looks lively and everybody is involved."
+      },
+      {
+        "src": "img/speaking/s03-p3b.jpg",
+        "alt": "A woman working on a laptop at her kitchen table",
+        "desc": "A young woman with long, dark curly hair is working alone at a long wooden table in a kitchen at home. She is wearing a white shirt, checked trousers and a watch, and she is writing notes on a notepad next to an open laptop. On the table there are a glass of water and a plate with a loaf of bread. Behind her there are glass doors to the garden, two black lamps hanging from the ceiling, a wood-burning stove and some kitchen cupboards. The light is soft and the room is quiet."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "What are the main differences between working in an office and working from home?",
+      "Do you think most people will work from home in the future? Why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s03-p4.jpg",
+      "alt": "A group of smiling volunteers in high-visibility vests after collecting litter",
+      "desc": "A group of eight volunteers, mostly older men and women, are posing for a photo in front of a thick green forest. Most of them are wearing bright orange or yellow high-visibility safety vests, caps or hats and outdoor clothes. Two people at the front are kneeling: one is holding a long litter picker and another is wearing yellow rubber gloves. They are smiling and look proud and friendly. They have been picking up rubbish along a road next to a national park."
+    },
+    "questions": [
+      "Tell me about a time when you helped someone you didn't know.",
+      "How did you feel afterwards, and would you do it again?",
+      "Should schools and companies encourage people to do volunteer work? Why or why not?"
+    ]
+  }
+}

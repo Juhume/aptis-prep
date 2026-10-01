@@ -1,0 +1,523 @@
+{
+ "id": "core-02",
+ "title": "Core 2",
+ "grammar": [
+  {
+   "stem": "My grandfather can ___ the guitar very well.",
+   "options": [
+    "play",
+    "plays",
+    "to play"
+   ],
+   "answer": 0,
+   "explain": "Después de un modal como «can» va el infinitivo sin «to» y sin -s: «can play». «Can to play» y «can plays» son errores típicos.",
+   "topic": "modals: can",
+   "level": "A1"
+  },
+  {
+   "stem": "We ___ at my grandmother's house last weekend.",
+   "options": [
+    "was",
+    "are",
+    "were"
+   ],
+   "answer": 2,
+   "explain": "Con «we» el pasado de «be» es «were». «Was» es para I/he/she/it y «are» es presente, que no encaja con «last weekend».",
+   "topic": "past simple: be",
+   "level": "A1"
+  },
+  {
+   "stem": "A: Is this your jacket?\nB: No, it's not ___. It's Tom's.",
+   "options": [
+    "mine",
+    "my",
+    "me"
+   ],
+   "answer": 0,
+   "explain": "Sin sustantivo detrás se usa el pronombre posesivo «mine» («la mía»). «My» necesita un sustantivo («my jacket») y «me» es pronombre de objeto.",
+   "topic": "possessive pronouns (spoken)",
+   "level": "A1"
+  },
+  {
+   "stem": "I love this song. I listen to ___ every day.",
+   "options": [
+    "them",
+    "its",
+    "it"
+   ],
+   "answer": 2,
+   "explain": "«This song» es singular, así que el pronombre de objeto es «it». «Its» es un posesivo («su») y «them» sería para varias canciones.",
+   "topic": "object pronouns",
+   "level": "A1"
+  },
+  {
+   "stem": "My flat is ___ than my brother's.",
+   "options": [
+    "bigger",
+    "more big",
+    "big"
+   ],
+   "answer": 0,
+   "explain": "Los adjetivos cortos forman el comparativo con -er: «bigger than». «More big» es incorrecto: «more» se usa con adjetivos largos («more expensive»).",
+   "topic": "comparatives",
+   "level": "A1"
+  },
+  {
+   "stem": "What ___ you doing when the phone rang?",
+   "options": [
+    "did",
+    "were",
+    "are"
+   ],
+   "answer": 1,
+   "explain": "Una acción en curso que otra interrumpe va en pasado continuo: «What were you doing…?». «Did you doing» mezcla dos tiempos y «are» es presente.",
+   "topic": "past continuous",
+   "level": "A2"
+  },
+  {
+   "stem": "How long ___ you known Marta?",
+   "options": [
+    "do",
+    "are",
+    "have"
+   ],
+   "answer": 2,
+   "explain": "Para la duración hasta ahora se usa el presente perfecto: «How long have you known…?». «How long do you know…?» es el calco de «¿desde cuándo conoces…?».",
+   "topic": "present perfect: how long",
+   "level": "A2"
+  },
+  {
+   "stem": "We haven't got ___ bread for breakfast. I'll go to the shop.",
+   "options": [
+    "no",
+    "any",
+    "some"
+   ],
+   "answer": 1,
+   "explain": "En frases negativas se usa «any»: «we haven't got any bread». «Haven't got no» sería una doble negación y «some» se usa en afirmativas.",
+   "topic": "quantifiers: some / any",
+   "level": "A2"
+  },
+  {
+   "stem": "When I was a child, I ___ play football every day.",
+   "options": [
+    "used to",
+    "use to",
+    "was used to"
+   ],
+   "answer": 0,
+   "explain": "«Used to + infinitivo» expresa hábitos del pasado («solía jugar»). «Use to» sin -d solo va tras «did/didn't» y «was used to» significa «estaba acostumbrado a» (y llevaría -ing).",
+   "topic": "used to",
+   "level": "A2"
+  },
+  {
+   "stem": "I usually go to ___ by bike.",
+   "options": [
+    "work",
+    "the work",
+    "a work"
+   ],
+   "answer": 0,
+   "explain": "«Go to work» va sin artículo cuando hablamos de ir a trabajar. «Go to the work» es el calco de «ir al trabajo».",
+   "topic": "articles (zero article)",
+   "level": "A2"
+  },
+  {
+   "stem": "Could you ___ me the way to the museum?",
+   "options": [
+    "say",
+    "explain",
+    "tell"
+   ],
+   "answer": 2,
+   "explain": "«Tell» lleva a la persona detrás: «tell me the way». «Say» no admite la persona directamente y «explain» necesita «to»: «explain to me», nunca «explain me».",
+   "topic": "say / tell / explain",
+   "level": "A2"
+  },
+  {
+   "stem": "If I ___ you, I'd speak to the manager about it.",
+   "options": [
+    "am",
+    "were",
+    "would be"
+   ],
+   "answer": 1,
+   "explain": "Para dar consejos se usa el segundo condicional «If I were you…». «Am» plantea una condición real (imposible aquí) y «would» no va en la parte de «if».",
+   "topic": "second conditional",
+   "level": "B1"
+  },
+  {
+   "stem": "The bridge ___ at the moment, so drivers must use the ferry.",
+   "options": [
+    "is rebuilt",
+    "rebuilds",
+    "is being rebuilt"
+   ],
+   "answer": 2,
+   "explain": "Una acción pasiva que está ocurriendo ahora pide la pasiva continua: «is being rebuilt». «Is rebuilt» es una pasiva habitual y «rebuilds» diría que el puente reconstruye algo.",
+   "topic": "passive (present continuous)",
+   "level": "B1"
+  },
+  {
+   "stem": "Julia ___ that she would call me after the meeting.",
+   "options": [
+    "told",
+    "spoke",
+    "said"
+   ],
+   "answer": 2,
+   "explain": "«Say» no necesita persona: «Julia said that…». «Tell» exige un objeto («told me that») y «speak» no puede ir seguido de «that».",
+   "topic": "reported speech: say / tell",
+   "level": "B1"
+  },
+  {
+   "stem": "That's the man ___ dog bit my son last week.",
+   "options": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "answer": 0,
+   "explain": "«Whose» expresa posesión en una oración de relativo («cuyo perro»). «Who» y «which» no pueden ir directamente delante del sustantivo poseído.",
+   "topic": "relative clauses: whose",
+   "level": "B1"
+  },
+  {
+   "stem": "You ___ pay to visit the museum on Sundays – it's free.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "can't"
+   ],
+   "answer": 1,
+   "explain": "«Don't have to» significa «no es necesario»: el domingo es gratis. «Mustn't» significa «está prohibido» (error típico al traducir «no tienes que») y «can't» tampoco tiene sentido.",
+   "topic": "modals: obligation / lack of obligation",
+   "level": "B1"
+  },
+  {
+   "stem": "Can you ___ me to call my mum tonight?",
+   "options": [
+    "remember",
+    "remind",
+    "recall"
+   ],
+   "answer": 1,
+   "explain": "«Remind somebody to do something» es «recordarle a alguien que haga algo». «Remember» y «recall» son acordarse uno mismo y no llevan a otra persona detrás con este sentido.",
+   "topic": "remember / remind",
+   "level": "B1"
+  },
+  {
+   "stem": "A: So nobody told them about the change?\nB: ___. That's why they're so angry.",
+   "options": [
+    "Anyway",
+    "Exactly",
+    "Actually"
+   ],
+   "answer": 1,
+   "explain": "«Exactly» confirma con énfasis lo que dice el otro («eso es»). «Actually» corregiría lo dicho y «Anyway» sirve para cambiar de tema.",
+   "topic": "discourse markers (spoken)",
+   "level": "B1"
+  },
+  {
+   "stem": "If she ___ harder at university, she'd have a better job now.",
+   "options": [
+    "studied",
+    "would study",
+    "had studied"
+   ],
+   "answer": 2,
+   "explain": "Condicional mixto: condición pasada que no ocurrió («If she had studied») con resultado en el presente («she'd have a better job now»). «Studied» hablaría del presente y «would» no va tras «if».",
+   "topic": "mixed conditional",
+   "level": "B2"
+  },
+  {
+   "stem": "The new director is said ___ very strict about deadlines.",
+   "options": [
+    "to be",
+    "being",
+    "that is"
+   ],
+   "answer": 0,
+   "explain": "La estructura impersonal «be said + to + infinitivo» («se dice que es») exige «to be». «Being» no encaja y «that is» necesitaría empezar con «It is said that he is…».",
+   "topic": "passive reporting structures",
+   "level": "B2"
+  },
+  {
+   "stem": "She denied ___ the money from the office.",
+   "options": [
+    "to take",
+    "taking",
+    "that took"
+   ],
+   "answer": 1,
+   "explain": "«Deny» va seguido de -ing: «denied taking». «Denied to take» es un error típico y «that took» no tiene sujeto.",
+   "topic": "reporting verbs + -ing",
+   "level": "B2"
+  },
+  {
+   "stem": "Hardly ___ down when the phone started ringing again.",
+   "options": [
+    "I had sat",
+    "I sat",
+    "had I sat"
+   ],
+   "answer": 2,
+   "explain": "Con «Hardly» al principio de la frase hay inversión como en una pregunta: «Hardly had I sat down…». Sin inversión («I had sat», «I sat») es incorrecto.",
+   "topic": "inversion",
+   "level": "B2"
+  },
+  {
+   "stem": "It was such ___ weather that we stayed in all weekend.",
+   "options": [
+    "bad",
+    "a bad",
+    "so bad"
+   ],
+   "answer": 0,
+   "explain": "«Weather» es incontable, así que con «such» no lleva artículo: «such bad weather». «Such a bad weather» es un error muy típico y «such so» no existe.",
+   "topic": "so / such",
+   "level": "B2"
+  },
+  {
+   "stem": "The ___ you practise, the more confident you'll feel.",
+   "options": [
+    "most",
+    "more",
+    "much"
+   ],
+   "answer": 1,
+   "explain": "La estructura es «the + comparativo…, the + comparativo» («cuanto más…, más…»): «The more you practise, the more confident…». «Most» es superlativo y «much» no forma esta estructura.",
+   "topic": "the… the… comparatives",
+   "level": "B2"
+  },
+  {
+   "stem": "A: Nobody called while I was out, ___?\nB: No, it's been very quiet.",
+   "options": [
+    "didn't they",
+    "did he",
+    "did they"
+   ],
+   "answer": 2,
+   "explain": "«Nobody» es negativo, así que la question tag va en afirmativo, y para «nobody» se usa «they»: «did they?». «Didn't they» sería doble negación y «he» no se usa con «nobody».",
+   "topic": "question tags (spoken)",
+   "level": "B2"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from the list that has the most similar meaning to the word on the left.",
+   "bank": [
+    "teacher",
+    "mistake",
+    "enjoy",
+    "ugly",
+    "child",
+    "price",
+    "student",
+    "hate",
+    "pretty",
+    "adult"
+   ],
+   "items": [
+    {
+     "prompt": "error",
+     "answer": "mistake",
+     "explain": "«Error» y «mistake» significan «error», aunque «mistake» es mucho más frecuente. «Price» es «precio»."
+    },
+    {
+     "prompt": "kid",
+     "answer": "child",
+     "explain": "«Kid» es la forma informal de «child» (niño). «Adult» es lo contrario."
+    },
+    {
+     "prompt": "like",
+     "answer": "enjoy",
+     "explain": "«Like» y «enjoy» indican que algo te gusta o lo disfrutas. «Hate» es «odiar»."
+    },
+    {
+     "prompt": "pupil",
+     "answer": "student",
+     "explain": "«Pupil» y «student» significan «alumno». «Teacher» es quien enseña."
+    },
+    {
+     "prompt": "beautiful",
+     "answer": "pretty",
+     "explain": "«Beautiful» y «pretty» significan «bonito, guapo». «Ugly» es «feo», lo contrario."
+    }
+   ]
+  },
+  {
+   "kind": "context-a2",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "sympathetic",
+    "wait",
+    "lose",
+    "earns",
+    "expensive",
+    "friendly",
+    "wins",
+    "hope",
+    "tell",
+    "embarrassed"
+   ],
+   "items": [
+    {
+     "prompt": "My new neighbour is really ___. She always smiles and says hello.",
+     "answer": "friendly",
+     "explain": "«Friendly» es «simpático, amable». «Sympathetic» es un falso amigo: significa «comprensivo, que muestra compasión»."
+    },
+    {
+     "prompt": "I felt really ___ when I fell over in front of everyone.",
+     "answer": "embarrassed",
+     "explain": "«Embarrassed» es «avergonzado», cuando haces el ridículo. No tiene nada que ver con «embarazada», que se dice «pregnant»."
+    },
+    {
+     "prompt": "Could you ___ here a minute? I'll be right back.",
+     "answer": "wait",
+     "explain": "«Wait» es «esperar» a alguien o algo, quedarse aguardando. «Hope» es «esperar» en el sentido de desear."
+    },
+    {
+     "prompt": "I ___ my sister passes her driving test tomorrow.",
+     "answer": "hope",
+     "explain": "Aquí «esperar» es desear que algo pase: «I hope…». «Wait» es esperar físicamente y no puede ir seguido de una oración así."
+    },
+    {
+     "prompt": "He ___ a lot of money in his job, but he works very long hours.",
+     "answer": "earns",
+     "explain": "El dinero que ganas trabajando se dice con «earn». «Win» es ganar un premio, la lotería o un partido."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "fabric",
+    "plot",
+    "news",
+    "argue",
+    "lecture",
+    "eventually",
+    "argument",
+    "factory",
+    "discuss",
+    "article"
+   ],
+   "items": [
+    {
+     "prompt": "The film has a very clever ___, with a surprise ending.",
+     "answer": "plot",
+     "explain": "El argumento de una película o novela es el «plot». «Argument» es un falso amigo: significa «discusión» o «razonamiento»."
+    },
+    {
+     "prompt": "My parents often ___ about money, but they're never angry for long.",
+     "answer": "argue",
+     "explain": "«Argue» es «discutir» en el sentido de pelearse. «Discuss» es «hablar de un tema» y además no lleva «about» («discuss money»)."
+    },
+    {
+     "prompt": "After months of searching, she ___ found a job she loved.",
+     "answer": "eventually",
+     "explain": "«Eventually» significa «finalmente, al final» (tras mucho tiempo o esfuerzo). No significa «eventualmente»."
+    },
+    {
+     "prompt": "Her uncle works in a car ___ near Valencia.",
+     "answer": "factory",
+     "explain": "Una fábrica es una «factory». «Fabric» es un falso amigo: significa «tela, tejido»."
+    },
+    {
+     "prompt": "I read an interesting ___ in the newspaper about electric cars.",
+     "answer": "article",
+     "explain": "Un texto del periódico es un «article». «News» es incontable y no puede ir con «an» («an interesting news» es incorrecto)."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Select a word from the list that matches each definition.",
+   "bank": [
+    "student",
+    "term",
+    "headteacher",
+    "essay",
+    "fail",
+    "scholarship",
+    "uniform",
+    "revise",
+    "homework",
+    "lecturer"
+   ],
+   "items": [
+    {
+     "prompt": "a person who teaches at a university or college",
+     "answer": "lecturer",
+     "explain": "«Lecturer» es el profesor de universidad. «Headteacher» es el director de un colegio."
+    },
+    {
+     "prompt": "one of the periods of time that the school or university year is divided into",
+     "answer": "term",
+     "explain": "«Term» es cada trimestre (o cuatrimestre) del curso. «Uniform» es el uniforme."
+    },
+    {
+     "prompt": "money given to a student, often for good results, to help pay for their studies",
+     "answer": "scholarship",
+     "explain": "«Scholarship» es una beca. «Student» es quien la recibe, no el dinero."
+    },
+    {
+     "prompt": "a short piece of writing on a particular subject, done by a student",
+     "answer": "essay",
+     "explain": "«Essay» es una redacción o trabajo escrito. «Homework» son los deberes en general y es incontable."
+    },
+    {
+     "prompt": "to study again something you have learnt, before an exam",
+     "answer": "revise",
+     "explain": "En inglés británico «revise» es repasar para un examen (no «revisar»). «Fail» es suspender."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from the list that is most often used with the word on the left.",
+   "bank": [
+    "homework",
+    "promise",
+    "weather",
+    "food",
+    "kitchen",
+    "accident",
+    "holiday",
+    "threat",
+    "jacket",
+    "advice"
+   ],
+   "items": [
+    {
+     "prompt": "fast",
+     "answer": "food",
+     "explain": "«Fast food» es la comida rápida (hamburguesas, pizzas…). Es una combinación fija: «quick food» no se usa."
+    },
+    {
+     "prompt": "break",
+     "answer": "promise",
+     "explain": "«Break a promise» es «romper una promesa», no cumplirla. Lo contrario es «keep a promise»."
+    },
+    {
+     "prompt": "fatal",
+     "answer": "accident",
+     "explain": "«Fatal accident» es un accidente mortal: «fatal» en inglés significa «mortal», no «muy malo»."
+    },
+    {
+     "prompt": "pose",
+     "answer": "threat",
+     "explain": "«Pose a threat» es «suponer una amenaza»; es muy frecuente en noticias de salud, seguridad o medio ambiente."
+    },
+    {
+     "prompt": "sound",
+     "answer": "advice",
+     "explain": "«Sound advice» es un consejo sensato y fiable: aquí «sound» es un adjetivo («sólido, sensato»), no «sonido»."
+    }
+   ]
+  }
+ ]
+}

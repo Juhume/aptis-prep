@@ -1,0 +1,523 @@
+{
+ "id": "core-05",
+ "title": "Core 5",
+ "grammar": [
+  {
+   "stem": "The film starts ___ eight o'clock.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": 1,
+   "explain": "Con las horas se usa «at»: «at eight o'clock». «In» es para meses o partes del día y «on» para días.",
+   "topic": "prepositions of time",
+   "level": "A1"
+  },
+  {
+   "stem": "Did you ___ the match last night?",
+   "options": [
+    "see",
+    "saw",
+    "seen"
+   ],
+   "answer": 0,
+   "explain": "Después de «did» va el infinitivo sin «to»: «Did you see…?». El pasado ya lo marca «did», así que «saw» es un error, y «seen» es el participio.",
+   "topic": "past simple: questions",
+   "level": "A1"
+  },
+  {
+   "stem": "___ you open the window, please? It's very hot.",
+   "options": [
+    "Do",
+    "Are",
+    "Can"
+   ],
+   "answer": 2,
+   "explain": "Para pedir algo con educación se usa «Can you…?» (o «Could you…?»). «Do you open» pregunta por un hábito y «Are you open» no tiene sentido aquí.",
+   "topic": "modals: requests",
+   "level": "A1"
+  },
+  {
+   "stem": "That's my ___ car. He bought it last year.",
+   "options": [
+    "father",
+    "fathers",
+    "father's"
+   ],
+   "answer": 2,
+   "explain": "La posesión de una persona se expresa con 's: «my father's car». «My father car» y «my fathers car» son incorrectos; el calco «the car of my father» suena muy forzado.",
+   "topic": "possessive 's",
+   "level": "A1"
+  },
+  {
+   "stem": "A: Does your sister work here?\nB: No, she ___. She works in a bank.",
+   "options": [
+    "doesn't",
+    "isn't",
+    "don't"
+   ],
+   "answer": 0,
+   "explain": "La respuesta corta repite el auxiliar de la pregunta: «Does…? – No, she doesn't». «Isn't» no corresponde a «does» y «don't» no va con «she».",
+   "topic": "short answers (spoken)",
+   "level": "A1"
+  },
+  {
+   "stem": "I moved to Madrid three years ___.",
+   "options": [
+    "since",
+    "ago",
+    "for"
+   ],
+   "answer": 1,
+   "explain": "«Ago» va detrás de la cantidad de tiempo y con pasado simple: «three years ago» (hace tres años). «Since» y «for» no se usan en esa posición.",
+   "topic": "past simple + ago",
+   "level": "A2"
+  },
+  {
+   "stem": "Can you look ___ my cat while I'm on holiday?",
+   "options": [
+    "for",
+    "at",
+    "after"
+   ],
+   "answer": 2,
+   "explain": "«Look after» significa cuidar. «Look for» es buscar y «look at», mirar: ninguno encaja con cuidar del gato mientras estás de viaje.",
+   "topic": "phrasal verbs",
+   "level": "A2"
+  },
+  {
+   "stem": "This soup is too hot ___ eat right now.",
+   "options": [
+    "for",
+    "to",
+    "that"
+   ],
+   "answer": 1,
+   "explain": "La estructura es «too + adjetivo + to + infinitivo»: «too hot to eat». «Too hot for eat» es el calco de «para comer» y «that» necesitaría una oración completa.",
+   "topic": "too / enough + infinitive",
+   "level": "A2"
+  },
+  {
+   "stem": "I'll call you when I ___ at the hotel.",
+   "options": [
+    "arrive",
+    "will arrive",
+    "arrived"
+   ],
+   "answer": 0,
+   "explain": "Tras «when» con sentido futuro se usa el presente: «when I arrive». «When I will arrive» es incorrecto (en español tampoco va en futuro: «cuando llegue»).",
+   "topic": "future time clauses",
+   "level": "A2"
+  },
+  {
+   "stem": "I ___ like vegetables as a child, but now I love them.",
+   "options": [
+    "don't use to",
+    "wasn't used to",
+    "didn't use to"
+   ],
+   "answer": 2,
+   "explain": "La negativa de «used to» es «didn't use to» (sin -d). «Don't use to» no existe con este sentido y «wasn't used to» significa «no estaba acostumbrado a» y llevaría -ing.",
+   "topic": "used to (negative)",
+   "level": "A2"
+  },
+  {
+   "stem": "A: Sorry I'm late!\nB: Don't worry. The meeting hasn't started ___.",
+   "options": [
+    "yet",
+    "already",
+    "still"
+   ],
+   "answer": 0,
+   "explain": "«Yet» va al final de frases negativas en presente perfecto: «hasn't started yet» (todavía no). «Still» iría delante del verbo («still hasn't started») y «already» se usa en afirmativas.",
+   "topic": "present perfect: yet / already (spoken)",
+   "level": "A2"
+  },
+  {
+   "stem": "You can stay with us ___ you don't mind sleeping on the sofa.",
+   "options": [
+    "unless",
+    "as long as",
+    "in case"
+   ],
+   "answer": 1,
+   "explain": "«As long as» significa «siempre que, con tal de que». «Unless» crearía una doble negación sin sentido e «in case» significa «por si acaso».",
+   "topic": "as long as / unless",
+   "level": "B1"
+  },
+  {
+   "stem": "The exam was ___ difficult that nobody finished it on time.",
+   "options": [
+    "such",
+    "too",
+    "so"
+   ],
+   "answer": 2,
+   "explain": "Delante de un adjetivo solo (sin sustantivo) se usa «so»: «so difficult that…». «Such» necesita sustantivo («such a difficult exam») y «too» no admite «that» detrás.",
+   "topic": "so / such",
+   "level": "B1"
+  },
+  {
+   "stem": "Ana said she ___ come to the party, but she never arrived.",
+   "options": [
+    "will",
+    "would",
+    "can"
+   ],
+   "answer": 1,
+   "explain": "En estilo indirecto «will» pasa a «would»: «she said she would come». Como al final no vino, mantener «will» o «can» no tiene sentido.",
+   "topic": "reported speech",
+   "level": "B1"
+  },
+  {
+   "stem": "Julia is looking forward to ___ her new job in May.",
+   "options": [
+    "starting",
+    "start",
+    "have started"
+   ],
+   "answer": 0,
+   "explain": "En «look forward to», «to» es una preposición, así que va seguida de -ing: «looking forward to starting». «To start» es el error más típico con esta expresión.",
+   "topic": "verb + preposition + -ing",
+   "level": "B1"
+  },
+  {
+   "stem": "Paula isn't answering her phone. She ___ be in a meeting.",
+   "options": [
+    "must to",
+    "might",
+    "can't"
+   ],
+   "answer": 1,
+   "explain": "«Might» expresa una posibilidad: puede que esté en una reunión. «Can't» diría que es imposible, cuando no contestar apunta justo a lo contrario, y «must to» es incorrecto (los modales no llevan «to»).",
+   "topic": "modals: deduction (present)",
+   "level": "B1"
+  },
+  {
+   "stem": "There's ___ time left, so we'd better hurry.",
+   "options": [
+    "a few",
+    "few",
+    "little"
+   ],
+   "answer": 2,
+   "explain": "«Time» es incontable, así que se usa «little» (poco). «Few» y «a few» van con sustantivos contables en plural.",
+   "topic": "quantifiers: few / little",
+   "level": "B1"
+  },
+  {
+   "stem": "A: Sorry, I've been talking about work for ages.\nB: That's fine. ___, how was your holiday?",
+   "options": [
+    "Anyway",
+    "Exactly",
+    "Although"
+   ],
+   "answer": 0,
+   "explain": "«Anyway» sirve para cambiar de tema o volver a lo importante («bueno, en fin…»). «Exactly» da la razón y «although» une dos oraciones; no puede abrir una pregunta así.",
+   "topic": "discourse markers (spoken)",
+   "level": "B1"
+  },
+  {
+   "stem": "I ___ my eyes tested last week, and I need glasses.",
+   "options": [
+    "made",
+    "had",
+    "did"
+   ],
+   "answer": 1,
+   "explain": "«Have something done» indica que otra persona lo hace por ti: «I had my eyes tested» (me revisaron la vista). «Made» y «did» son calcos de «me hice una revisión».",
+   "topic": "have something done",
+   "level": "B2"
+  },
+  {
+   "stem": "My trainer advised me ___ more slowly at the start.",
+   "options": [
+    "running",
+    "run",
+    "to run"
+   ],
+   "answer": 2,
+   "explain": "La estructura es «advise somebody to do something»: «advised me to run». Detrás del objeto no puede ir -ing ni el infinitivo sin «to».",
+   "topic": "reporting verbs: advise",
+   "level": "B2"
+  },
+  {
+   "stem": "She insisted ___ paying for everyone's dinner.",
+   "options": [
+    "on",
+    "in",
+    "to"
+   ],
+   "answer": 0,
+   "explain": "El verbo es «insist on + -ing»: «insisted on paying». «Insist in» es el calco de «insistir en».",
+   "topic": "dependent prepositions",
+   "level": "B2"
+  },
+  {
+   "stem": "This time next Sunday, I ___ my first half marathon.",
+   "options": [
+    "will run",
+    "will be running",
+    "run"
+   ],
+   "answer": 1,
+   "explain": "Para una acción en curso en un momento concreto del futuro se usa el futuro continuo: «will be running» (a esa hora estaré corriendo). «Will run» no expresa una acción en curso y «run» es presente.",
+   "topic": "future continuous",
+   "level": "B2"
+  },
+  {
+   "stem": "___ the train was delayed, we arrived on time.",
+   "options": [
+    "Despite",
+    "In spite of",
+    "Even though"
+   ],
+   "answer": 2,
+   "explain": "«Even though» va seguido de una oración completa (sujeto + verbo): «Even though the train was delayed». «Despite» e «in spite of» necesitan sustantivo o -ing.",
+   "topic": "linkers: even though / despite",
+   "level": "B2"
+  },
+  {
+   "stem": "Our flight was cancelled, ___ meant we had to stay another night.",
+   "options": [
+    "which",
+    "what",
+    "that"
+   ],
+   "answer": 0,
+   "explain": "Cuando el relativo se refiere a toda la frase anterior se usa «, which» («lo cual»). «What» es el calco de «lo que» y «that» no puede ir detrás de una coma.",
+   "topic": "relative clauses: which (whole clause)",
+   "level": "B2"
+  },
+  {
+   "stem": "A: I'm on the guest list, ___?\nB: Yes, you're the third name.",
+   "options": [
+    "am not I",
+    "aren't I",
+    "isn't it"
+   ],
+   "answer": 1,
+   "explain": "La question tag de «I am» es «aren't I?». «Am not I» no se usa e «isn't it» es el calco del «¿no?» español, que no concuerda con «I».",
+   "topic": "question tags (spoken)",
+   "level": "B2"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from the list that has the most similar meaning to the word on the left.",
+   "bank": [
+    "terrible",
+    "relax",
+    "camera",
+    "incorrect",
+    "journey",
+    "tired",
+    "fantastic",
+    "luggage",
+    "correct",
+    "picture"
+   ],
+   "items": [
+    {
+     "prompt": "rest",
+     "answer": "relax",
+     "explain": "«Rest» y «relax» significan «descansar». «Tired» es «cansado»."
+    },
+    {
+     "prompt": "photo",
+     "answer": "picture",
+     "explain": "«Photo» y «picture» significan «foto». «Camera» es la cámara con la que se hace."
+    },
+    {
+     "prompt": "trip",
+     "answer": "journey",
+     "explain": "«Trip» y «journey» significan «viaje». «Luggage» es el equipaje."
+    },
+    {
+     "prompt": "wrong",
+     "answer": "incorrect",
+     "explain": "«Wrong» e «incorrect» significan «incorrecto, equivocado». «Correct» es justo lo contrario."
+    },
+    {
+     "prompt": "great",
+     "answer": "fantastic",
+     "explain": "«Great» y «fantastic» significan «estupendo, genial». «Terrible» es lo contrario."
+    }
+   ]
+  },
+  {
+   "kind": "context-a2",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "bench",
+    "take",
+    "robbed",
+    "hear",
+    "watched",
+    "bank",
+    "stole",
+    "listen",
+    "looked",
+    "bring"
+   ],
+   "items": [
+    {
+     "prompt": "Two men ___ a post office and escaped with £5,000.",
+     "answer": "robbed",
+     "explain": "Un lugar o una persona se roban con «rob»: «rob a post office». «Steal» se usa con lo robado: «steal money»."
+    },
+    {
+     "prompt": "Can you ___ some wine when you come to dinner tonight?",
+     "answer": "bring",
+     "explain": "«Bring» es traer hacia donde está quien habla. «Take» es llevar a otro sitio, y aquí la cena es con quien habla."
+    },
+    {
+     "prompt": "Shh! I'm trying to ___ to the news on the radio.",
+     "answer": "listen",
+     "explain": "Escuchar con atención es «listen to». «Hear» es oír, sin intención, y no lleva «to»."
+    },
+    {
+     "prompt": "We ___ a great film on TV last night.",
+     "answer": "watched",
+     "explain": "Ver la tele o una película es «watch». «Look» significa «mirar» y necesitaría «at»."
+    },
+    {
+     "prompt": "Is there a ___ near here? I need to get some money out.",
+     "answer": "bank",
+     "explain": "Para sacar dinero vas a un «bank». «Bench» es el otro «banco», el de sentarse."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "rare",
+    "custom",
+    "resume",
+    "lack",
+    "support",
+    "summarise",
+    "fault",
+    "strange",
+    "costume",
+    "stand"
+   ],
+   "items": [
+    {
+     "prompt": "In Spain it's a ___ to eat twelve grapes at midnight on New Year's Eve.",
+     "answer": "custom",
+     "explain": "Una costumbre o tradición es un «custom». «Costume» es un falso amigo: significa «disfraz» o «traje típico»."
+    },
+    {
+     "prompt": "I can't ___ people who talk during films. It drives me mad.",
+     "answer": "stand",
+     "explain": "«Can't stand» es «no soportar». «Support» es un falso amigo: significa «apoyar»."
+    },
+    {
+     "prompt": "Could you ___ the main points of the report in one paragraph?",
+     "answer": "summarise",
+     "explain": "«Summarise» es «resumir». «Resume» es un falso amigo: significa «reanudar, continuar»."
+    },
+    {
+     "prompt": "It's ___ – I'm sure I left my keys on this table.",
+     "answer": "strange",
+     "explain": "«Strange» es «raro, extraño». «Rare» significa «poco frecuente», no «extraño»."
+    },
+    {
+     "prompt": "The project failed because of a ___ of money.",
+     "answer": "lack",
+     "explain": "«A lack of» es «una falta de», una carencia. «Fault» significa «culpa» o «defecto»."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Select a word from the list that matches each definition.",
+   "bank": [
+    "traffic",
+    "forest",
+    "village",
+    "flood",
+    "tourist",
+    "wildlife",
+    "desert",
+    "litter",
+    "storm",
+    "neighbourhood"
+   ],
+   "items": [
+    {
+     "prompt": "a large area of land covered with trees",
+     "answer": "forest",
+     "explain": "«Forest» es un bosque. «Desert» es un desierto."
+    },
+    {
+     "prompt": "rubbish that people drop in streets and other public places",
+     "answer": "litter",
+     "explain": "«Litter» es la basura tirada en la calle o en el campo. «Traffic» es el tráfico."
+    },
+    {
+     "prompt": "a large amount of water covering an area that is usually dry",
+     "answer": "flood",
+     "explain": "«Flood» es una inundación. «Storm» es una tormenta, que puede causarla pero no es lo mismo."
+    },
+    {
+     "prompt": "the area of a town around your home and the people who live there",
+     "answer": "neighbourhood",
+     "explain": "«Neighbourhood» es el barrio y su gente. «Village» es un pueblo pequeño, no una zona de una ciudad."
+    },
+    {
+     "prompt": "animals and plants that live in natural conditions",
+     "answer": "wildlife",
+     "explain": "«Wildlife» es la fauna y la flora salvajes. «Tourist» es el turista."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from the list that is most often used with the word on the left.",
+   "bank": [
+    "umbrella",
+    "weight",
+    "lazy",
+    "meeting",
+    "recommended",
+    "postcard",
+    "competition",
+    "tired",
+    "lesson",
+    "pencil"
+   ],
+   "items": [
+    {
+     "prompt": "chair",
+     "answer": "meeting",
+     "explain": "«Chair a meeting» es «presidir una reunión»: aquí «chair» es un verbo, no la silla."
+    },
+    {
+     "prompt": "gain",
+     "answer": "weight",
+     "explain": "«Gain weight» es «ganar peso, engordar»; lo contrario es «lose weight»."
+    },
+    {
+     "prompt": "stiff",
+     "answer": "competition",
+     "explain": "«Stiff competition» es una competencia dura o muy reñida."
+    },
+    {
+     "prompt": "learn",
+     "answer": "lesson",
+     "explain": "«Learn a lesson» es «aprender la lección» de una mala experiencia."
+    },
+    {
+     "prompt": "highly",
+     "answer": "recommended",
+     "explain": "«Highly recommended» es «muy recomendable». «Highly» intensifica palabras como recommended, unlikely o qualified."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "writing-09",
+  "title": "Fitness centre",
+  "p1": {
+    "context": "You want to join a fitness centre. You have 5 messages from a member of staff. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "What sports do you enjoy?",
+      "When do you prefer to exercise?",
+      "How often do you exercise?",
+      "How will you get to the gym?",
+      "What do you usually eat for lunch?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the fitness centre. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us about your fitness goals for the next six months."
+  },
+  "p3": {
+    "context": "You are a member of the fitness centre. You are talking to three other members in the centre's online chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Jack",
+        "text": "I'm on holiday in your country next month and I want to keep fit. What outdoor sport or activity would you recommend there?"
+      },
+      {
+        "who": "Zoe",
+        "text": "Hi! Have you ever taken part in a race or a sports event? How did you prepare, and how did it go?"
+      },
+      {
+        "who": "Callum",
+        "text": "Personal trainers cost a fortune here. Do you think they're worth the money, or can people get fit on their own?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the fitness centre manager",
+    "message": "Dear member,\nFrom 1 December, the monthly membership fee will increase from £32 to £39. In addition, the swimming pool will be closed from 1 December to 28 February while we repair the pool and replace the changing rooms. The gym, fitness classes and sauna will stay open as usual. We apologise for any inconvenience.\nYours sincerely,\nPaul Fletcher, Centre Manager",
+    "informal": "Write an email to your friend who is also a member. Write about your feelings and what you are going to do. Write 40-50 words.",
+    "formal": "Write an email to customer services. Write about your feelings and ask for a refund or a lower fee while the pool is closed. Write 120-150 words."
+  }
+}

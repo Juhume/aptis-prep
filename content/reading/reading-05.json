@@ -1,0 +1,172 @@
+{
+ "id": "reading-05",
+ "title": "Reading 5",
+ "p1": {
+  "intro": "Read the email from Sofía to her friend Tom.",
+  "text": "Hi Tom,\nI'm in Bilbao with my cousin. Yesterday we went to an art {0}. The building is very {1} and modern. Inside, we saw {2} by famous artists. After that, we were {3}, so we had lunch. Tomorrow we're going to {4} a boat trip.\nLove,\nSofía",
+  "gaps": [
+   {
+    "options": [
+     "museum",
+     "kitchen",
+     "station"
+    ],
+    "answer": 0,
+    "explain": "«An art museum» es un museo de arte, y luego habla del edificio y de cuadros. «Kitchen» (cocina) y «station» (estación) no forman nada con «art» ni son sitios donde se va a ver arte."
+   },
+   {
+    "options": [
+     "tired",
+     "big",
+     "sad"
+    ],
+    "answer": 1,
+    "explain": "Un edificio puede ser «big and modern» (grande y moderno). «Tired» (cansado) y «sad» (triste) describen personas, no edificios."
+   },
+   {
+    "options": [
+     "weather",
+     "holidays",
+     "paintings"
+    ],
+    "answer": 2,
+    "explain": "Dentro de un museo de arte se ven «paintings» (cuadros) de artistas famosos. «Weather» (el tiempo) y «holidays» (vacaciones) no son cosas que hagan los artistas."
+   },
+   {
+    "options": [
+     "blue",
+     "hungry",
+     "tall"
+    ],
+    "answer": 1,
+    "explain": "La consecuencia es «so we had lunch»: fueron a comer porque tenían hambre («hungry»). «Blue» (azul) y «tall» (alto) no explican por qué comieron."
+   },
+   {
+    "options": [
+     "eat",
+     "sleep",
+     "take"
+    ],
+    "answer": 2,
+    "explain": "Se dice «take a boat trip» (hacer una excursión en barco). «Eat» y «sleep» no pueden llevar «a boat trip» como complemento."
+   }
+  ]
+ },
+ "p2": [
+  {
+   "title": "Two-step verification",
+   "first": "Two-step verification makes your online accounts much safer, and it is easy to set up.",
+   "sentences": [
+    "First, open the security settings of the account you want to protect.",
+    "In that menu, find the option called 'two-step verification' and turn it on.",
+    "The website will then send a six-digit code to your mobile phone.",
+    "Type this code into the box on the screen and press the 'Confirm' button.",
+    "Once you have confirmed it, you will receive a new code like this every time you log in."
+   ],
+   "explain": "«First» abre la serie de pasos. «In that menu» remite a los «security settings» de la frase anterior. «Then» sitúa el envío del código después de activar la opción, y «this code» retoma «a six-digit code». «Once you have confirmed it» exige que antes se haya pulsado «Confirm», y «a new code like this» remite al código ya mencionado."
+  },
+  {
+   "title": "A café with a difference",
+   "first": "Last month, a group of volunteers opened a repair café in the old library in their town.",
+   "sentences": [
+    "Their idea is simple: people bring broken things, and the volunteers fix them for free.",
+    "On the first Saturday morning, more than forty people tried it, bringing lamps, toasters, bikes and coats.",
+    "Most of these were repaired in less than an hour.",
+    "The rest went to the recycling centre, not the rubbish bin.",
+    "After this good start, the group now plans to open a second café next year."
+   ],
+   "explain": "«Their idea» se refiere a los voluntarios de la primera frase, y «tried it» necesita que la idea ya se haya explicado. «Most of these» retoma la lista de objetos (lamps, toasters…), y «The rest» solo tiene sentido después de «Most». «This good start» resume el primer sábado y «the group» remite a «a group of volunteers»."
+  }
+ ],
+ "p3": {
+  "topic": "Studying as an adult",
+  "instr": "Four people give their opinion about going back to studying as an adult. Read the texts and answer the questions.",
+  "people": [
+   {
+    "name": "Clara",
+    "text": "When I signed up for an evening accounting course at forty-five, I assumed my age would hold me back. In fact, the real problem was my belief that I had to get everything right first time; once I let that go, things improved enormously. I'm still not convinced that online courses suit everyone, but I'll admit that they made it possible for me, since I could study after putting the children to bed."
+   },
+   {
+    "name": "Martin",
+    "text": "Companies talk a lot about lifelong learning, yet they rarely give staff the time to do it. I paid for my own data course and studied at weekends, which nearly finished me off. If a business benefits from new skills, it seems only fair that it should contribute something, whether that's money or a few hours a week. Still, I don't regret it at all. I just wish I'd done it in my twenties, before the mortgage and the kids."
+   },
+   {
+    "name": "Priya",
+    "text": "I've taken a pottery class, a beginners' Italian course and, most recently, astronomy. None of them has helped my career, and that's precisely the point. People seem to think learning only counts if it leads to a promotion, whereas for me it's about staying curious. I do agree that online courses can feel lonely, though. I gave up on two of them before I found a group that met in person every week."
+   },
+   {
+    "name": "Owen",
+    "text": "Going back to college at sixty, I was worried I'd feel out of place among classmates who could be my grandchildren. As it turned out, they helped me with the technology, and I could offer them a bit of perspective from forty years at work. I'd be lying if I said the exams were easy, as I'm slower at memorising than I used to be, but I never once felt I'd started too late."
+   }
+  ],
+  "items": [
+   {
+    "statement": "Who believes employers ought to help pay for their workers' development?",
+    "answer": 1,
+    "explain": "Martin dice que si una empresa se beneficia de las nuevas habilidades, «it should contribute something, whether that's money or a few hours». Clara y Priya también estudian por su cuenta, pero no reclaman nada a las empresas."
+   },
+   {
+    "statement": "Who discovered that their own attitude was the main obstacle?",
+    "answer": 0,
+    "explain": "Clara creía que su edad sería el obstáculo, pero «the real problem was my belief that I had to get everything right first time»: su propia actitud. Owen temía sentirse fuera de lugar, pero lo que le costó de verdad fue memorizar, no su actitud."
+   },
+   {
+    "statement": "Who has not always finished what they signed up for?",
+    "answer": 2,
+    "explain": "Priya «gave up on two of them» (dos cursos online) antes de encontrar un grupo presencial. Martin dice que el esfuerzo casi pudo con él («nearly finished me off»), pero terminó su curso y no se arrepiente."
+   },
+   {
+    "statement": "Who describes a relationship with much younger learners that benefited both sides?",
+    "answer": 3,
+    "explain": "Owen cuenta que sus compañeros jóvenes le ayudaban con la tecnología y él les aportaba la perspectiva de cuarenta años de trabajo: ayuda en las dos direcciones. Clara menciona a sus hijos, pero no estudia con ellos."
+   },
+   {
+    "statement": "Who would have preferred to study at a less busy stage of life?",
+    "answer": 1,
+    "explain": "Martin dice «I just wish I'd done it in my twenties, before the mortgage and the kids», cuando tenía menos obligaciones. Owen dice justo lo contrario («I never once felt I'd started too late») y Clara habla de su edad sin lamentarse."
+   },
+   {
+    "statement": "Who values studying for its own sake rather than for professional reasons?",
+    "answer": 2,
+    "explain": "Para Priya, que sus cursos no le sirvan en el trabajo es «precisely the point»: aprende por curiosidad. Martin y Clara hablan de cursos relacionados con una profesión (datos, contabilidad)."
+   },
+   {
+    "statement": "Who accepts that a way of studying they have doubts about worked well for them?",
+    "answer": 0,
+    "explain": "Clara no está convencida de que los cursos online sirvan a todo el mundo, pero reconoce que a ella le funcionaron porque podía estudiar de noche. Priya también duda del formato online, pero en su caso no funcionó: abandonó dos cursos."
+   }
+  ]
+ },
+ "p4": {
+  "title": "The four-day week: an idea whose time has come?",
+  "paragraphs": [
+   "Not long ago, the suggestion that people might work four days and still be paid for five sounded like something from a utopian novel. Today it is being tried out in offices, factories and even a few local councils across Europe, North America and beyond. In one of the best-known trials, held in Britain in 2022, around sixty organisations reduced their employees' hours for six months without touching their salaries. When the period ended, the vast majority chose to carry on. Supporters say this shows the model works; sceptics reply that firms which volunteer for such schemes are hardly a typical sample.",
+   "It is worth remembering that the arrangement most of us follow is not a law of nature. For much of the nineteenth century, factory labourers worked six days out of seven, often for twelve hours at a stretch. The free Saturday spread only gradually, pushed by trade unions and by a handful of industrialists who calculated that well-rested staff made fewer costly mistakes. Henry Ford famously adopted a five-day, forty-hour pattern at his car plants in 1926, partly so that his workers would have the leisure to buy and use the very vehicles they were building. What looks fixed today was once a radical experiment.",
+   "So how can an organisation give up a fifth of its working time without falling behind? The answer, according to companies that have made the switch, lies less in working faster than in wasting less. Meetings are shortened or scrapped altogether, long internal emails give way to quick conversations, and teams agree on periods of the day when nobody may interrupt anyone else. One software company, for example, banned all meetings on Wednesday mornings. Several managers admit they had no idea how much of the old week had disappeared into activities that produced nothing, until they were forced to go looking for it.",
+   "For employees, the most obvious gains concern health. In surveys carried out during trials, staff typically report lower levels of stress and burnout, better sleep and more time for exercise, and sick days tend to fall as well. How people spend the extra day varies enormously: some catch up on household chores and medical appointments, others look after children or elderly parents, and one participant told researchers she had finally started the cello lessons she had been putting off for twenty years. Crucially, many say they return on Monday feeling truly refreshed rather than merely recovered, and some report calmer relationships at home.",
+   "Employers, meanwhile, have discovered an unexpected advantage. In sectors where skilled staff are scarce, such as software development and engineering, a shorter week can be more persuasive than a higher salary. Firms that have adopted it report receiving far more applications for vacancies, and fewer of their existing employees leave to join competitors. Recruiters say candidates increasingly raise the subject at interviews. Since replacing an experienced worker can cost tens of thousands of pounds in recruitment and training, loyalty is a serious financial matter. For smaller businesses that cannot match the pay offered by large corporations, the extra day off has become perhaps their strongest card.",
+   "None of this means the model can be applied everywhere. A hospital ward, a primary school or a busy restaurant cannot simply close for a day, so such organisations have to arrange staff on rotating schedules, which is both costly and complicated. There is also a danger that a shorter week turns into a compressed one, in which employees squeeze forty hours into four long days and end up more exhausted than before. A handful of companies have quietly abandoned their trials for exactly this reason, and critics warn that the benefits reported so far may fade once the novelty wears off.",
+   "Where does this leave the rest of us? A few governments, including Spain's, have offered funding to help small firms pilot the scheme, and politicians in several countries now discuss it openly. Advances in automation and artificial intelligence could strengthen the case further if machines take over repetitive tasks. Yet the change is unlikely to arrive through legislation alone. As with the weekend a century ago, it will probably spread sector by sector, driven by competition for staff and by evidence from early adopters. The question, increasingly, is not whether working time will shrink, but how quickly and for whom."
+  ],
+  "headings": [
+   "A powerful way to win and hold on to talent",
+   "From wishful thinking to genuine workplace tests",
+   "A businessman's clever plan to sell more of his products",
+   "Efficiency comes from trimming what adds no value",
+   "Practical limits and some unwelcome side effects",
+   "Our familiar routine is younger than it seems",
+   "A clear boost to physical and mental wellbeing",
+   "Expect slow, uneven progress rather than sudden reform"
+  ],
+  "answers": [
+   1,
+   5,
+   3,
+   6,
+   0,
+   4,
+   7
+  ],
+  "explain": "1 «From wishful thinking to genuine workplace tests»: la idea pasó de parecer una utopía a probarse en empresas reales. 2 «Our familiar routine is younger than it seems»: la semana de cinco días solo tiene un siglo; antes se trabajaban seis. 3 «Efficiency comes from trimming what adds no value»: se rinde igual eliminando reuniones y tiempo perdido, no trabajando más rápido. 4 «A clear boost to physical and mental wellbeing»: menos estrés, mejor sueño y menos bajas. 5 «A powerful way to win and hold on to talent»: atrae candidatos y evita que la plantilla se vaya. 6 «Practical limits and some unwelcome side effects»: no sirve en hospitales o colegios y puede acabar en jornadas agotadoras. 7 «Expect slow, uneven progress rather than sudden reform»: llegará sector a sector, no por ley de golpe. Sobra «A businessman's clever plan to sell more of his products»: que Henry Ford quisiera que sus obreros compraran coches es solo un detalle del párrafo 2, cuya idea principal es que la semana actual es reciente."
+ }
+}

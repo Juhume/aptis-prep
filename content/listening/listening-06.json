@@ -1,0 +1,293 @@
+{
+  "id": "listening-06",
+  "title": "Listening 6",
+  "p1": [
+    {
+      "question": "What number is Laura's new flat?",
+      "options": ["13", "30", "33"],
+      "answer": 1,
+      "explain": "Laura dice «number thirty» (30). Thirty se acentúa en la primera sílaba; thirteen (13) en la última y termina en /n/.",
+      "lines": [
+        {"v": "F2", "t": "Hi Mike, it's Laura. Guess what? I've moved into my new flat!"},
+        {"v": "F2", "t": "The address is Park Street, number thirty. It's the blue door next to the bakery."},
+        {"v": "F2", "t": "Come and see it on Saturday!"}
+      ]
+    },
+    {
+      "question": "What does Tom want for his birthday?",
+      "options": ["a watch", "a bike", "a book"],
+      "answer": 2,
+      "explain": "Tom pide «a book about space and the planets». La «bookshop» es la librería donde lo venden; no menciona ni un reloj ni una bici.",
+      "lines": [
+        {"v": "M4", "t": "Hi Granny, it's Tom. Thanks for asking about my birthday present."},
+        {"v": "M4", "t": "I'd really like a book about space and the planets. There's a good one at the bookshop in town."},
+        {"v": "M4", "t": "See you on Sunday. Love you!"}
+      ]
+    },
+    {
+      "question": "How much did Helen's coat cost?",
+      "options": ["£35", "£25", "£45"],
+      "answer": 0,
+      "explain": "Helen dice «It was only thirty-five pounds»: 35 libras. «The sales» son las rebajas; no se dice ningún otro precio.",
+      "lines": [
+        {"v": "F3", "t": "Hi Jo, it's Helen. I went to the sales today and bought a lovely winter coat."},
+        {"v": "F3", "t": "It was only thirty-five pounds! I'll show it to you tomorrow at work. Bye!"}
+      ]
+    },
+    {
+      "question": "Where will Adam meet Clare?",
+      "options": ["at the station", "in a café", "in the park"],
+      "answer": 1,
+      "explain": "Adam propone quedar «in the café on Market Street» porque va a llover. No se nombran ni la estación ni el parque.",
+      "lines": [
+        {"v": "M1", "t": "Hi Clare, it's Adam. About tonight, let's meet in the café on Market Street, because it's going to rain."},
+        {"v": "M1", "t": "I'll get there a bit early and order you a hot chocolate. See you later!"}
+      ]
+    },
+    {
+      "question": "When is Sophie's job interview?",
+      "options": ["Wednesday", "Monday", "Friday"],
+      "answer": 0,
+      "explain": "Sophie dice «It's on Wednesday morning». Ojo a la pronunciación: Wednesday suena /ˈwenzdeɪ/, sin la primera «d».",
+      "lines": [
+        {"v": "F4", "t": "Hi Mum, it's Sophie. Great news! The bank has invited me to an interview for that job."},
+        {"v": "F4", "t": "It's on Wednesday morning, at their office in the city centre. Can I borrow your blue jacket?"},
+        {"v": "F4", "t": "Talk later!"}
+      ]
+    },
+    {
+      "question": "What is wrong with the woman's laptop?",
+      "options": ["the battery", "the screen", "the keyboard"],
+      "answer": 2,
+      "explain": "Ella dice «It's the keyboard»: la mitad de las letras no funcionan desde que le cayó té. La batería ya la cambió y funciona, y la pantalla está bien.",
+      "lines": [
+        {"v": "F1", "t": "Can you help me? My laptop's being really strange."},
+        {"v": "M3", "t": "Sure. What's the problem? Is it the battery again?"},
+        {"v": "F1", "t": "No, I bought a new battery last month, and it lasts all day now. It's the keyboard. Half the letters haven't worked since I spilled some tea on it."},
+        {"v": "M3", "t": "Oh dear. Well, at least the screen's still fine. You could plug in another keyboard for now."},
+        {"v": "F1", "t": "Good idea. I think there's an old one in the cupboard."}
+      ]
+    },
+    {
+      "question": "What must volunteers do first?",
+      "options": ["sign a list", "get some gloves", "weigh their bags"],
+      "answer": 0,
+      "explain": "Lo primero es apuntarse en la lista de la carpa azul («Before you pick up any rubbish… write your name on the list»). Los guantes se recogen después y las bolsas se pesan al final.",
+      "lines": [
+        {"v": "M2", "t": "Hello, and welcome to everyone joining today's beach clean-up. Thanks very much for coming."},
+        {"v": "M2", "t": "Before you pick up any rubbish, please come to the blue tent and write your name on the list. That's the most important thing."},
+        {"v": "M2", "t": "After that, you can collect gloves and a bag. And at the end, please bring your bags back to the tent so we can weigh them."}
+      ]
+    },
+    {
+      "question": "How much will the woman's rent be?",
+      "options": ["£750", "£775", "£800"],
+      "answer": 1,
+      "explain": "Ahora paga 750 y el casero pedía 800, pero al final acordaron 775 («we agreed on seven hundred and seventy-five»).",
+      "lines": [
+        {"v": "M4", "t": "Is it true your landlord's putting your rent up?"},
+        {"v": "F2", "t": "He wanted to. I pay seven hundred and fifty a month at the moment, and he asked for eight hundred."},
+        {"v": "M4", "t": "That's a big jump."},
+        {"v": "F2", "t": "That's what I told him. So in the end we agreed on seven hundred and seventy-five, and he's going to paint the kitchen as well."},
+        {"v": "M4", "t": "Not bad. When does that start?"},
+        {"v": "F2", "t": "From January."}
+      ]
+    },
+    {
+      "question": "Which film are they going to see?",
+      "options": ["the horror film", "the comedy", "the documentary"],
+      "answer": 2,
+      "explain": "Ella rechaza la de terror y él ya vio la comedia y no le gustó; al final eligen el documental sobre el océano («Let's go to that one»).",
+      "lines": [
+        {"v": "M1", "t": "There's a new horror film on at the cinema tonight. Do you fancy it?"},
+        {"v": "F4", "t": "No way, I'd never sleep again! What about that comedy about two old friends travelling round Italy?"},
+        {"v": "M1", "t": "I saw it last week with my brother. It wasn't great, to be honest. There's a documentary about the ocean, though, and everyone says the photography's amazing."},
+        {"v": "F4", "t": "Oh, I'd love that. Let's go to that one."}
+      ]
+    },
+    {
+      "question": "What should students bring tomorrow?",
+      "options": ["a dictionary", "a calculator", "their homework"],
+      "answer": 1,
+      "explain": "Necesitarán calculadora para la segunda parte del examen. Los diccionarios no están permitidos y los deberes los devuelve la profesora el viernes, no hay que traerlos.",
+      "lines": [
+        {"v": "F3", "t": "Okay, everyone, just before you go. Tomorrow's exam is in the main hall, not in this room, so please don't come here."},
+        {"v": "F3", "t": "You don't need to bring your dictionaries, because you won't be allowed to use them. But you will need a calculator for the second part, so please don't forget it."},
+        {"v": "F3", "t": "Oh, and I'll give your homework back on Friday, not tomorrow."}
+      ]
+    },
+    {
+      "question": "Why did the man give up his car?",
+      "options": ["It cost too much to run.", "He wanted to cut pollution.", "He moved nearer to his office."],
+      "answer": 0,
+      "explain": "El motivo real es económico: seguro, aparcamiento y reparaciones se llevaban casi una quinta parte de su sueldo. El aire más limpio es solo «a nice extra» y sigue viviendo en el mismo piso.",
+      "lines": [
+        {"v": "M3", "t": "My friends all think I got rid of my car to save the planet, and I'm happy to let them believe it. It makes me sound like a much better person!"},
+        {"v": "M3", "t": "The truth's less impressive. I still live in the same flat, eight miles from the office. But last year I added up what I'd spent on insurance, parking and repairs, and it came to almost a fifth of my salary."},
+        {"v": "M3", "t": "That's when I bought a decent bike and an annual train pass. I'll admit the cleaner air is a nice extra, though."}
+      ]
+    },
+    {
+      "question": "What is the woman going to do first?",
+      "options": ["take some tablets", "see a physiotherapist", "change her work equipment"],
+      "answer": 2,
+      "explain": "Primero va a cambiar su puesto de trabajo: ha pedido un soporte para subir la pantalla. Las pastillas no la convencen y el fisioterapeuta tiene una lista de espera de cuatro meses.",
+      "lines": [
+        {"v": "M4", "t": "Are you still getting that pain in your back?"},
+        {"v": "F1", "t": "Every afternoon, yes. The doctor offered me some tablets, but I'm not keen on taking pills every day for months."},
+        {"v": "M4", "t": "Could you see a physiotherapist?"},
+        {"v": "F1", "t": "I could, but there's a waiting list of about four months. Actually, the doctor thinks it's probably the way I sit at work. My chair's fine, but the screen's far too low, so I'm always looking down."},
+        {"v": "M4", "t": "So it might be an easy fix."},
+        {"v": "F1", "t": "Exactly. I've asked our technical support team for a stand to raise my monitor, and if that doesn't help in a few weeks, I'll go back to the doctor."}
+      ]
+    },
+    {
+      "question": "What did the delivery robot trial show?",
+      "options": ["Older customers used it most.", "Deliveries took longer than expected.", "Robots could replace delivery drivers."],
+      "answer": 1,
+      "explain": "Muchos clientes se quejaron de que los pedidos tardaban mucho más de lo prometido. Quienes más lo usaron fueron los jóvenes y la empresa dice que no piensa sustituir a sus repartidores.",
+      "lines": [
+        {"v": "AM", "t": "A supermarket chain has just finished a six-month trial of small delivery robots in two towns in the north of England."},
+        {"v": "AM", "t": "The robots, which travel along the pavement at walking speed, delivered more than ten thousand orders in that time. According to the company, customers liked the idea, although many complained that deliveries took far longer than promised."},
+        {"v": "AM", "t": "Interestingly, it was younger shoppers who used the service most. The company says it has no plans to replace its drivers, and the robots will only be used for small orders in town centres."}
+      ]
+    }
+  ],
+  "p2": {
+    "topic": "Four people are talking about saving money.",
+    "instr": "Four people are talking about saving money. Complete the sentences. Use each answer only once. You will not need two of them.",
+    "options": [
+      "learnt good habits from a relative",
+      "saves without having to think about it",
+      "is saving up for something specific",
+      "changed their habits after a difficult experience",
+      "would rather spend on experiences than on possessions",
+      "finds it hard to save because of their social life"
+    ],
+    "speakers": [
+      {
+        "name": "Speaker 1",
+        "lines": [
+          {"v": "F2", "t": "I'm terrible at budgeting, I really am. If I had to decide every month how much to put aside, I'd never get round to it."},
+          {"v": "F2", "t": "So a few years ago I set up an automatic transfer: on the day my salary arrives, a hundred pounds goes straight into a separate account. I never see it, so I never miss it."},
+          {"v": "F2", "t": "I'm not saving for anything in particular. It's just there in case something goes wrong."}
+        ],
+        "answer": 1,
+        "explain": "Una transferencia automática aparta el dinero sin que ella tenga que decidir nada («I never see it, so I never miss it»). Aclara que no ahorra para nada concreto."
+      },
+      {
+        "name": "Speaker 2",
+        "lines": [
+          {"v": "M1", "t": "Money was never discussed when I was growing up. My parents just didn't talk about it, so I picked up some bad habits and put almost everything on credit cards."},
+          {"v": "M1", "t": "Then, three years ago, the company I worked for closed down overnight, and I had almost nothing in the bank. Those few months were frightening."},
+          {"v": "M1", "t": "Since then, I've written down everything I spend, and I always keep at least three months' salary saved."}
+        ],
+        "answer": 3,
+        "explain": "Cambió tras quedarse sin trabajo y casi sin ahorros («Since then…»). En su familia no se hablaba de dinero, así que no aprendió de un familiar."
+      },
+      {
+        "name": "Speaker 3",
+        "lines": [
+          {"v": "F4", "t": "I earn a reasonable salary, so on paper I should be able to save. The problem is my friends."},
+          {"v": "F4", "t": "Every weekend there's a birthday dinner, or someone's organising a trip away, and if you say you can't afford it, people look at you as if you've said something rude."},
+          {"v": "F4", "t": "I don't want to be the one who always stays at home, so I go, and by the end of the month there's nothing left."}
+        ],
+        "answer": 5,
+        "explain": "No ahorra por la presión de sus amigos: cenas y viajes a los que no quiere decir que no. No expresa preferencia por las experiencias; va para no quedarse sola en casa."
+      },
+      {
+        "name": "Speaker 4",
+        "lines": [
+          {"v": "M4", "t": "When I was six, my grandfather gave me a money box, and every Saturday he'd put a coin in if I'd put one in too. He always said it's not what you earn that matters, it's what you keep."},
+          {"v": "M4", "t": "I still hear his voice whenever I'm about to buy something silly."},
+          {"v": "M4", "t": "My friends spend everything on holidays and concerts, and good luck to them, but I feel much calmer with something put aside."}
+        ],
+        "answer": 0,
+        "explain": "Su abuelo le enseñó a ahorrar con la hucha y todavía oye sus consejos. Los que gastan en viajes y conciertos son sus amigos, no él."
+      }
+    ]
+  },
+  "p3": {
+    "topic": "A man and a woman are discussing the way science news is reported.",
+    "lines": [
+      {"v": "M3", "t": "Did you see that headline yesterday, saying chocolate could protect you from heart disease? I nearly bought a box on the way home."},
+      {"v": "F1", "t": "Oh, I saw that. Then I read the actual article, and it turned out the study was on forty people and was paid for by a sweet manufacturer."},
+      {"v": "M3", "t": "That's exactly my problem with science news. One small study comes out and it's reported as if the question's been settled for ever, and then next month there's another one saying the opposite."},
+      {"v": "F1", "t": "Exactly, and people end up deciding that scientists don't know what they're talking about. Which is understandable, really, if all you ever read are the headlines."},
+      {"v": "M3", "t": "I tend to blame the journalists, though. They're under pressure to get clicks, so they grab the most exciting angle they can find."},
+      {"v": "F1", "t": "Partly, yes. But I've worked with university press offices, and honestly, they're often the ones who write the exaggerated press release in the first place. The journalist just copies it."},
+      {"v": "M3", "t": "Really? I'd always assumed scientists hated that kind of coverage. They're always complaining about being misquoted."},
+      {"v": "F1", "t": "Some do. But funding depends on attention these days, and plenty of researchers approve those press releases without complaining, because a big headline helps them get their next grant. So they're not entirely innocent either."},
+      {"v": "M3", "t": "I'm not convinced. Scientists can't control what newspapers do with their work. So should reporters just stop covering early research?"},
+      {"v": "F1", "t": "I think they should be far more careful with it, at least. Maybe wait until the results have been repeated by another team. And if they can't wait, they could put the warnings at the top of the article, not in the last paragraph."},
+      {"v": "M3", "t": "I'm not sure I'd go that far. If a journalist says, this is an early result, and here's what we still don't know, most readers can cope with that perfectly well. It's assuming they can't handle doubt that causes the problem."},
+      {"v": "F1", "t": "I'd like to believe that. But in my experience, the part about what we don't know is the first thing people forget."},
+      {"v": "M3", "t": "Maybe. Although, to be fair, I think things have got better. After all the health news of the last few years, a lot of ordinary people learnt what a clinical trial actually is."},
+      {"v": "F1", "t": "Actually, I'd agree with you there. My mum now asks me how big a study was before she believes anything, and five years ago she'd never have thought of it."},
+      {"v": "M3", "t": "There you go. Progress, of a sort. Now I just need to stop believing everything I read about chocolate."}
+    ],
+    "items": [
+      {"statement": "The media often treat a single study as if it were the final word.", "answer": 2,
+       "explain": "Él se queja de que un estudio pequeño se presenta como si zanjara la cuestión, y ella está de acuerdo («Exactly») tras descubrir que el del chocolate era de solo cuarenta personas: los dos."},
+      {"statement": "Researchers are partly to blame for exaggerated coverage.", "answer": 1,
+       "explain": "Ella cuenta que las notas de prensa exageradas salen de las propias universidades y que muchos investigadores las aprueban sin quejarse porque un buen titular les ayuda a conseguir financiación: «they're not entirely innocent either». Él no lo ve así: «Scientists can't control what newspapers do with their work»; para él la culpa es de los periodistas. Solo la mujer."},
+      {"statement": "Readers are able to deal with findings that are still uncertain.", "answer": 0,
+       "explain": "Él cree que la mayoría de lectores asumen bien un resultado provisional si se explica. Ella lo duda («I'd like to believe that. But…»): solo el hombre."},
+      {"statement": "The public has become more critical of scientific claims.", "answer": 2,
+       "explain": "Él dice que la gente ha aprendido qué es un ensayo clínico y ella le da la razón («I'd agree with you there») con el ejemplo de su madre: los dos."}
+    ]
+  },
+  "p4": [
+    {
+      "context": "Listen to a manager talking about her company's trial of a four-day working week.",
+      "lines": [
+        {"v": "F3", "t": "When our directors first suggested trying a four-day week, I was probably the most sceptical person in the room."},
+        {"v": "F3", "t": "I run a customer support team, and our customers don't stop having problems on a Friday just because we've decided to have a long weekend."},
+        {"v": "F3", "t": "We agreed to try it for six months, on the same pay, with one simple rule: customers shouldn't notice any difference. In my team, that meant splitting people into two groups, so half of us had Mondays off and the other half had Fridays."},
+        {"v": "F3", "t": "I'll be honest, the first month was messy. We had a couple of days when we were badly short of people, and I ended up answering the phones myself, although, as far as I know, no customer actually complained."},
+        {"v": "F3", "t": "But then something interesting happened. Meetings got shorter, because nobody wanted to waste the four days they had. People stopped answering emails at ten o'clock at night."},
+        {"v": "F3", "t": "And sick days went down by almost half, which I really hadn't expected."},
+        {"v": "F3", "t": "Did we get more done? Well, on the numbers, we handled roughly the same number of calls as before, perhaps slightly fewer. So I wouldn't claim it makes people work harder."},
+        {"v": "F3", "t": "But doing the same amount in less time, with a team that's clearly happier, is not a bad result."},
+        {"v": "F3", "t": "Where I'm less convinced is whether it would work everywhere. We're a fairly large team, so we can cover for each other. A team of three or four would really struggle, I think."},
+        {"v": "F3", "t": "So, would I recommend it? For us, yes. We've decided to keep it, with a few changes to the way we plan the rota."},
+        {"v": "F3", "t": "But I'd tell anyone thinking about it not to expect miracles, and to give it a lot longer than a month before deciding."}
+      ],
+      "items": [
+        {"stem": "What does she say about the results of the trial?",
+         "options": ["Output stayed about the same, but staff wellbeing improved.", "Her team handled far more calls, though it took a while to adjust.", "Staff were happier, but customers complained about the service."],
+         "answer": 0,
+         "explain": "Atendieron más o menos las mismas llamadas, quizá menos («roughly the same number of calls»), pero el equipo está «clearly happier» y las bajas por enfermedad bajaron casi a la mitad. Al principio costó adaptarse, sí, pero no hicieron muchas más llamadas; y aunque hubo días con poca gente, ningún cliente se quejó («no customer actually complained»)."},
+        {"stem": "What is her overall view of the four-day week?",
+         "options": ["It's something every company ought to introduce.", "It was a failure, despite some benefits.", "It works for her team, but not necessarily for all."],
+         "answer": 2,
+         "explain": "Lo mantienen en su equipo («For us, yes»), pero duda de que funcione en equipos pequeños y pide no esperar milagros. Por eso no lo recomendaría a todas las empresas, y tampoco fue un fracaso."}
+      ]
+    },
+    {
+      "context": "Listen to a man talking about his family's attempt to stop buying single-use plastic.",
+      "lines": [
+        {"v": "M2", "t": "Last January, my wife and I decided our family would try to go a whole year without buying any single-use plastic. We'd watched one of those documentaries about the ocean, the kids were upset, and it seemed like the right thing to do."},
+        {"v": "M2", "t": "I'd love to tell you we managed it. We didn't. By March we'd already given in on a few things."},
+        {"v": "M2", "t": "Medicine, for a start: you can't exactly ask the chemist to put your children's tablets in a paper bag. And cheese! I'd go to three shops in our town and come home with nothing."},
+        {"v": "M2", "t": "There were moments when I thought the whole thing was pointless. You spend forty minutes hunting for a shampoo bar, and then you read that one container ship produces more pollution in a day than your family will in a lifetime."},
+        {"v": "M2", "t": "But I've come round to a different way of seeing it. The point was never that our family, on its own, was going to save the oceans. It was about what we started to notice."},
+        {"v": "M2", "t": "We cook from scratch far more now, because most ready meals come wrapped in plastic. We go to the market on Saturdays, and the kids actually know the man who sells us our vegetables."},
+        {"v": "M2", "t": "It certainly didn't save us any money, by the way. The market's dearer than the supermarket."},
+        {"v": "M2", "t": "Would I recommend it to other families? Not in the form we did it. Trying to be perfect just made us miserable, and a bit annoying to be around, if I'm honest."},
+        {"v": "M2", "t": "Choose two or three things you can actually change, and stick to them."},
+        {"v": "M2", "t": "And I don't think it should all be left to families, either. Supermarkets could change their packaging tomorrow if they wanted to, and until someone makes them, the rest of us are fighting with one hand tied behind our backs."}
+      ],
+      "items": [
+        {"stem": "What does he say was the main benefit of the experiment?",
+         "options": ["It reduced the family's spending.", "It changed the family's daily routines.", "It made a real difference to the oceans."],
+         "answer": 1,
+         "explain": "Lo valioso fue lo que empezaron a notar: cocinan más en casa y van al mercado los sábados. Dice expresamente que no ahorraron dinero y que nunca pensaron salvar los océanos ellos solos."},
+        {"stem": "What is his overall attitude to the family's challenge?",
+         "options": ["It was worthwhile, but their rules were too strict.", "It was a waste of effort he wouldn't repeat.", "They achieved their aim, although it was harder than expected."],
+         "answer": 0,
+         "explain": "Hubo momentos en que le pareció inútil, pero ha cambiado de idea y valora lo que empezaron a notar; eso sí, no lo recomendaría tal cual porque buscar la perfección los amargó. Y el objetivo no lo cumplieron: «I'd love to tell you we managed it. We didn't»."}
+      ]
+    }
+  ]
+}

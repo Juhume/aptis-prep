@@ -1,0 +1,292 @@
+{
+  "id": "listening-05",
+  "title": "Listening 5",
+  "p1": [
+    {
+      "question": "What time is the plumber coming?",
+      "options": ["8.00", "9.30", "8.30"],
+      "answer": 2,
+      "explain": "Papá dice «half past eight»: las ocho y media (8.30). Cuidado: «half past» va con la hora que se nombra, no con la siguiente; no se menciona ni las 8.00 ni las 9.30.",
+      "lines": [
+        {"v": "M1", "t": "Hi Jenny, it's Dad. Just to let you know, the plumber's coming tomorrow to fix the kitchen tap."},
+        {"v": "M1", "t": "He says he'll be here at half past eight, so can you be up and dressed by then? I'll already be at work."},
+        {"v": "M1", "t": "Thanks, love. See you tonight."}
+      ]
+    },
+    {
+      "question": "How much is the yoga class?",
+      "options": ["£8", "£6", "£10"],
+      "answer": 0,
+      "explain": "Amy dice «It's eight pounds a class»: 8 libras cada clase. «A class» significa «por clase»; no se mencionan otras cantidades.",
+      "lines": [
+        {"v": "F1", "t": "Hi Rachel, it's Amy. I've found a yoga class near the office, on Wednesday evenings."},
+        {"v": "F1", "t": "It's eight pounds a class, and you don't need to book. Do you want to come with me next week?"},
+        {"v": "F1", "t": "Text me back!"}
+      ]
+    },
+    {
+      "question": "Where are Sam's keys?",
+      "options": ["in his jacket pocket", "on the kitchen table", "in the car"],
+      "answer": 1,
+      "explain": "Sam cree que están «on the kitchen table, next to the fruit bowl», en la mesa de la cocina. No menciona ni el bolsillo de la chaqueta ni el coche.",
+      "lines": [
+        {"v": "M3", "t": "Hi Lisa, it's Sam. I think I left my house keys at your place last night. Could you have a look?"},
+        {"v": "M3", "t": "I'm almost sure they're on the kitchen table, next to the fruit bowl."},
+        {"v": "M3", "t": "I'll come and get them after work. Thanks!"}
+      ]
+    },
+    {
+      "question": "Which bus should Paul take?",
+      "options": ["number 17", "number 7", "number 70"],
+      "answer": 0,
+      "explain": "Mamá dice «the number seventeen bus». Seventeen (17) lleva el acento al final y termina en /n/; seventy (70) se acentúa al principio.",
+      "lines": [
+        {"v": "F4", "t": "Hi Paul, it's Mum. When you come to Grandma's on Sunday, take the number seventeen bus from the station."},
+        {"v": "F4", "t": "It stops right outside her house. Don't be late, she's making lunch for everyone!"}
+      ]
+    },
+    {
+      "question": "What will Chris bring to the party?",
+      "options": ["some drinks", "some music", "a cake"],
+      "answer": 2,
+      "explain": "Chris dice «I'll bring a cake», una tarta de chocolate como la de la semana pasada. No habla de bebidas ni de música.",
+      "lines": [
+        {"v": "M2", "t": "Hi Hannah, it's Chris. Thanks for inviting me to your party. I'd love to come!"},
+        {"v": "M2", "t": "I'll bring a cake. I made a chocolate one last week and everybody loved it."},
+        {"v": "M2", "t": "See you on Saturday!"}
+      ]
+    },
+    {
+      "question": "When will the man's course finish?",
+      "options": ["late November", "mid-December", "February"],
+      "answer": 1,
+      "explain": "Iba a acabar a finales de noviembre, pero añadieron las clases que se perdieron y ahora termina «in the middle of December». Febrero es cuando quizá empiece el siguiente nivel.",
+      "lines": [
+        {"v": "F3", "t": "How's your Spanish course going? Isn't it nearly over?"},
+        {"v": "M4", "t": "I thought so too. It was supposed to finish at the end of November."},
+        {"v": "F3", "t": "So you've only got a few weeks left?"},
+        {"v": "M4", "t": "Not quite. The teacher was ill for two weeks in October, so they've added the missing classes at the end. Now it finishes in the middle of December."},
+        {"v": "F3", "t": "Just before Christmas, then. Are you going to do the next level in January?"},
+        {"v": "M4", "t": "Maybe in February. I need a break!"}
+      ]
+    },
+    {
+      "question": "What is new at the health centre?",
+      "options": ["Saturday opening", "online booking", "a lunchtime closure"],
+      "answer": 0,
+      "explain": "La novedad es que desde el 1 de marzo abrirán también los sábados por la mañana. El cierre a mediodía y las citas online ya existían («still», «as before»).",
+      "lines": [
+        {"v": "F2", "t": "Hello, you've called Riverside Health Centre. Please note that from the first of March, the centre will also be open on Saturday mornings, from nine until twelve."},
+        {"v": "F2", "t": "Our opening hours during the week stay the same, and we're still closed for lunch between one and two."},
+        {"v": "F2", "t": "As before, you can book appointments online or by phone. Thank you for calling."}
+      ]
+    },
+    {
+      "question": "How will the woman pay for the sofa?",
+      "options": ["in cash", "by card", "by bank transfer"],
+      "answer": 2,
+      "explain": "No puede pagar con tarjeta (límite de 300 libras al día) y la tienda no acepta efectivo por encima de 200; al final hará una transferencia desde el móvil («I'll do it on my phone right now»).",
+      "lines": [
+        {"v": "M1", "t": "That's four hundred and twenty pounds for the sofa, please. Are you paying by card?"},
+        {"v": "F1", "t": "I was going to, but my card has a limit of three hundred pounds a day. Could I pay in cash instead?"},
+        {"v": "M1", "t": "I'm afraid we can't accept cash for anything over two hundred. But you could do a bank transfer, if that helps."},
+        {"v": "F1", "t": "Oh, okay. I'll do it on my phone right now, then."}
+      ]
+    },
+    {
+      "question": "What time will the concert start?",
+      "options": ["7.30", "8.15", "10.00"],
+      "answer": 1,
+      "explain": "Iba a empezar a las 7.30, pero por el retraso del tren del director ahora empezará «at a quarter past eight» (8.15). Las 10 es la hora a la que terminará.",
+      "lines": [
+        {"v": "M3", "t": "Good evening, ladies and gentlemen. We're sorry to announce that tonight's concert will start later than planned."},
+        {"v": "M3", "t": "The orchestra was due to begin at half past seven, but the conductor's train has been delayed. We now expect to start at a quarter past eight."},
+        {"v": "M3", "t": "The interval will be shorter than usual, so the concert should still finish at around ten."}
+      ]
+    },
+    {
+      "question": "How are they going to travel to the festival?",
+      "options": ["by car", "by bike", "by train"],
+      "answer": 2,
+      "explain": "Descartan el coche (aparcar cuesta 20 libras y habrá atascos) y la bici (25 millas cada trayecto); él acepta el tren («Fine, you win… I'll book the tickets»).",
+      "lines": [
+        {"v": "M2", "t": "Shall we drive to the festival on Saturday? It's only an hour away."},
+        {"v": "F4", "t": "I'd rather not. Parking there costs twenty pounds, and the roads will be packed."},
+        {"v": "M2", "t": "What about cycling, then? It'd be good for us."},
+        {"v": "F4", "t": "Twenty-five miles each way? No thanks! There's a train every half hour, and it stops right by the entrance."},
+        {"v": "M2", "t": "Fine, you win. I'll book the tickets tonight."}
+      ]
+    },
+    {
+      "question": "What is the problem with the new battery?",
+      "options": ["It costs too much to produce.", "It takes too long to charge.", "It failed some early tests."],
+      "answer": 0,
+      "explain": "El problema es el precio: los materiales son «far too expensive» para coches normales. Se carga en menos de diez minutos y las primeras pruebas salieron bien, así que las otras dos opciones contradicen la noticia.",
+      "lines": [
+        {"v": "F3", "t": "Scientists at a university in Scotland say they've developed a new type of battery for electric cars that can be fully charged in under ten minutes."},
+        {"v": "F3", "t": "That certainly sounds exciting, and the early tests have gone very well. However, the team admits that the materials are still far too expensive for ordinary cars."},
+        {"v": "F3", "t": "They believe it'll be at least another eight years before ordinary drivers could buy one. For now, the battery will be tested on buses in two Scottish cities, where it can be recharged at the end of each route."}
+      ]
+    },
+    {
+      "question": "Why is the woman unhappy in her new job?",
+      "options": ["The office is too far away.", "She hasn't got enough to do.", "Her colleagues are unfriendly."],
+      "answer": 1,
+      "explain": "Se pasa media mañana esperando a que le den algo que hacer y relee los mismos documentos: le falta trabajo. La oficina está a diez minutos andando y los compañeros son simpáticos (la invitaron a comer).",
+      "lines": [
+        {"v": "M4", "t": "So, how's the new job? You must be glad to be out of that awful office."},
+        {"v": "F1", "t": "Well, the building's lovely, and it's only ten minutes from home, so I can walk."},
+        {"v": "M4", "t": "And the people?"},
+        {"v": "F1", "t": "They're nice, actually. They took me out for lunch on my first day. It's just that I spend half the morning waiting for someone to give me something to do."},
+        {"v": "M4", "t": "Really? Even after your training?"},
+        {"v": "F1", "t": "I finished the training in two days, and since then I've been reading the same documents again and again. I don't want to complain in my first week, though."}
+      ]
+    },
+    {
+      "question": "Why is the woman leaving the book club?",
+      "options": ["She has less free time now.", "She doesn't like the books chosen.", "They rarely discuss the books."],
+      "answer": 2,
+      "explain": "Se va porque en las reuniones se habla de todo menos del libro («a chat about everything except the book»). Niega que sea por el trabajo (ahora tiene mejor horario) o por los libros («that's half the fun»).",
+      "lines": [
+        {"v": "AF", "t": "I've been in the book club for nearly five years, and I'll really miss everyone there."},
+        {"v": "AF", "t": "People think it's because of my new job, but actually my hours are better now than before. And it isn't the books, either. A few haven't really been my thing, but that's half the fun."},
+        {"v": "AF", "t": "The problem is that since the group got bigger, the meetings have turned into a chat about everything except the book. I go to talk about what I've read, and I come home having discussed someone's new kitchen for an hour."}
+      ]
+    }
+  ],
+  "p2": {
+    "topic": "Four people are talking about doing a course online.",
+    "instr": "Four people are talking about doing a course online. Complete the sentences. Use each answer only once. You will not need two of them.",
+    "options": [
+      "found it hard to make themselves work regularly",
+      "chose the course mainly because it was cheap",
+      "feels it would have been better face to face",
+      "liked being able to study at their own pace",
+      "got a promotion thanks to the course",
+      "found their classmates more useful than the materials"
+    ],
+    "speakers": [
+      {
+        "name": "Speaker 1",
+        "lines": [
+          {"v": "M3", "t": "I did an online accounting course last year. It actually cost a bit more than the evening class at the local college, so it wasn't about saving money."},
+          {"v": "M3", "t": "The thing is, I work shifts, so some weeks I had ten hours free and other weeks nothing at all. With the online course, nobody minded."},
+          {"v": "M3", "t": "I could go over the difficult parts three or four times and rush through the bits I already knew."}
+        ],
+        "answer": 3,
+        "explain": "Valora poder ir a su ritmo: repetir lo difícil y pasar rápido por lo que ya sabía, según sus turnos. Niega que fuera por el precio («it wasn't about saving money»)."
+      },
+      {
+        "name": "Speaker 2",
+        "lines": [
+          {"v": "F2", "t": "I signed up for a course in web design, and the materials were excellent, really clear. But with nobody checking whether I'd done the work, I kept putting it off."},
+          {"v": "F2", "t": "There was a forum for students, but hardly anyone used it. I'd promise myself I'd do two modules at the weekend, and then I'd find something else to do instead."},
+          {"v": "F2", "t": "In the end, it took me nine months to finish a course that's meant to take three."}
+        ],
+        "answer": 0,
+        "explain": "Sin nadie que la controlara lo iba dejando y tardó nueve meses en vez de tres: le costó la autodisciplina. El foro casi no se usaba, así que no fueron los compañeros."
+      },
+      {
+        "name": "Speaker 3",
+        "lines": [
+          {"v": "M4", "t": "Honestly, the videos on my photography course were pretty basic, nothing you couldn't find for free online. What made it worth paying for was the student group."},
+          {"v": "M4", "t": "Every week we'd post our photos and comment on each other's work, and those comments taught me far more than the lessons did."},
+          {"v": "M4", "t": "A few of us still meet up at weekends to take pictures together, which I never expected from an online course."}
+        ],
+        "answer": 5,
+        "explain": "Los vídeos eran flojos y lo que de verdad le enseñó fueron los comentarios del grupo de alumnos. Menciona lo gratis solo para criticar los vídeos, no como motivo para elegir el curso."
+      },
+      {
+        "name": "Speaker 4",
+        "lines": [
+          {"v": "F3", "t": "My company paid for me to do a management course online, which was very generous of them. The content was fine, but looking back, I should have asked to do the version in the city, with real people in the room."},
+          {"v": "F3", "t": "So much of managing is about dealing with people, and practising difficult conversations through a webcam just isn't the same."},
+          {"v": "F3", "t": "I'm hoping it'll help me get promoted at some point, but I'm not sure it taught me what I really needed."}
+        ],
+        "answer": 2,
+        "explain": "Se arrepiente de no haberlo hecho en persona («I should have asked to do the version in the city»). El ascenso es solo una esperanza («I'm hoping… at some point»), no algo que haya conseguido."
+      }
+    ]
+  },
+  "p3": {
+    "topic": "A man and a woman are discussing whether we will stop using cash.",
+    "lines": [
+      {"v": "F4", "t": "I went to pay for a coffee this morning with a five-pound note, and the girl behind the counter looked at it as if it belonged in a museum."},
+      {"v": "M2", "t": "Well, I haven't carried cash for about three years. I honestly couldn't tell you where my wallet is."},
+      {"v": "F4", "t": "That's the thing, though. I've started using cash again on purpose, for food shopping and nights out, because when I paid for everything with my phone, I'd get to the end of the month with no idea where the money had gone."},
+      {"v": "M2", "t": "Surely that's what banking apps are for? Mine tells me exactly what I've spent, down to the last penny."},
+      {"v": "F4", "t": "It tells you afterwards. Handing over actual notes hurts a little at the moment you do it, and that little moment is what stops me buying things I don't need."},
+      {"v": "M2", "t": "Fair enough, but I think that says more about you than about cash. Where I do agree with you is small businesses. My barber's always complaining that the card fees take a real bite out of what he earns."},
+      {"v": "F4", "t": "Yes, the café near my office has a sign asking people to pay cash for anything under five pounds. For places like that, losing cash altogether would be a real blow."},
+      {"v": "M2", "t": "Mind you, what worries me more is something else. Every time I tap my card, someone, somewhere, has a record of where I was and what I bought."},
+      {"v": "F4", "t": "Does that really bother you? You've just told me you don't even carry a wallet."},
+      {"v": "M2", "t": "I know, I'm a hypocrite. But using something because it's convenient isn't the same as approving of it. I just think there ought to be a way of paying for things without leaving a trail behind you."},
+      {"v": "F4", "t": "I can't say I lose much sleep over it. If someone wants to know how many coffees I drink, they're welcome to the information."},
+      {"v": "M2", "t": "So where does that leave us? Should the government step in and make shops accept cash?"},
+      {"v": "F4", "t": "I'd say yes, actually, at least for basics like food and medicine. Not everyone has a bank account or a smartphone, and they shouldn't be shut out of the shops."},
+      {"v": "M2", "t": "I'm less sure. Forcing a business to handle cash costs them money too, and we've just agreed they're struggling. I'd rather let it fade out gradually and help the people who need it in other ways."},
+      {"v": "F4", "t": "Well, that sounds nice, but in my experience, other ways usually means nothing at all."}
+    ],
+    "items": [
+      {"statement": "Paying with notes and coins makes it easier to avoid unnecessary purchases.", "answer": 1,
+       "explain": "Ella ha vuelto al efectivo porque «duele» al entregarlo y eso la frena. Él responde que para eso están las apps del banco y que es cosa de ella, no del efectivo: solo la mujer."},
+      {"statement": "A cashless society would cause problems for small traders.", "answer": 2,
+       "explain": "Él lo dice con su barbero y las comisiones de las tarjetas («Where I do agree with you») y ella lo confirma con el café de su oficina («a real blow»): los dos."},
+      {"statement": "It should be possible to pay for things anonymously.", "answer": 0,
+       "explain": "A él le preocupa que cada pago deje rastro y quiere poder pagar «without leaving a trail». A ella no le quita el sueño: solo el hombre."},
+      {"statement": "Shops should be legally required to accept cash for essentials.", "answer": 1,
+       "explain": "Ella apoya que el gobierno obligue a aceptar efectivo al menos para comida y medicinas. Él prefiere dejar que desaparezca poco a poco y ayudar de otras formas: solo la mujer."}
+    ]
+  },
+  "p4": [
+    {
+      "context": "Listen to a doctor talking about patients who look up their symptoms online.",
+      "lines": [
+        {"v": "F1", "t": "When I first started as a GP, about fifteen years ago, a patient who came in clutching a pile of printouts from the internet would make my heart sink a little."},
+        {"v": "F1", "t": "I'd think, here we go, they've decided they've got something terrible, and now I've got to spend half the appointment talking them out of it."},
+        {"v": "F1", "t": "And that still happens, of course. Last month a young man was absolutely convinced he had a rare heart condition, because he'd read about it on a forum at two in the morning. It turned out to be too much coffee."},
+        {"v": "F1", "t": "But I've had to admit that my attitude was a bit unfair. These days, more often than not, the people who've done some reading come in with sharper questions."},
+        {"v": "F1", "t": "They want to know about side effects, about alternatives to the treatment I'm suggesting, about what the evidence actually says. The appointment becomes more of a conversation, which, honestly, is how it should be."},
+        {"v": "F1", "t": "Where I do worry is with the people who never come in at all. Someone reads that their symptoms are probably nothing, decides to wait and see, and by the time we meet, the problem's harder to treat."},
+        {"v": "F1", "t": "Some colleagues say we should simply tell patients to stay off the internet. I can see why, but I think that ship has sailed. People are going to look things up whatever we say."},
+        {"v": "F1", "t": "So what I'd rather do is point them in the right direction. I now keep a list of reliable websites, mostly from the health service and the big medical charities, and I hand it out quite happily."},
+        {"v": "F1", "t": "If you're going to read about your health, you might as well read something written by people who know what they're talking about."}
+      ],
+      "items": [
+        {"stem": "How has her view of patients who research online changed?",
+         "options": ["She now thinks they worry more than other patients.", "She now finds their questions more useful.", "She now believes they should be told to stop."],
+         "answer": 1,
+         "explain": "Antes se le caía el alma a los pies, pero admite que era injusta: ahora suelen traer mejores preguntas y la consulta se vuelve una conversación. Lo de decirles que no busquen lo proponen algunos colegas, no ella."},
+        {"stem": "What is her overall attitude to patients using the internet?",
+         "options": ["It does more harm than good.", "It sometimes causes panic, but it's basically harmless.", "It's inevitable, so doctors should guide it."],
+         "answer": 2,
+         "explain": "Cree que la gente va a buscar igualmente («that ship has sailed») y por eso reparte una lista de webs fiables. Que a veces provoque sustos sin motivo es cierto (el chico que resultó ser café), pero no lo ve inofensivo: le preocupan quienes no van al médico y llegan cuando el problema es más difícil de tratar. Tampoco lo ve negativo en conjunto."}
+      ]
+    },
+    {
+      "context": "Listen to a musician talking about how streaming has changed the music industry.",
+      "lines": [
+        {"v": "M1", "t": "People often expect me to be completely against streaming, because, let's face it, the amount musicians get paid per play is tiny."},
+        {"v": "M1", "t": "The last album my band released has been played nearly two million times, and that paid for, well, roughly one month's rent for each of us."},
+        {"v": "M1", "t": "So yes, I've got complaints. But I'd be lying if I said streaming had only been bad for us."},
+        {"v": "M1", "t": "When I was starting out, getting your music heard meant persuading a record company to take a chance on you, and they hardly ever did. Now a teenager in her bedroom can put a song online on a Monday and have listeners in Japan by Friday."},
+        {"v": "M1", "t": "Our biggest audience, oddly enough, is in Brazil, and we'd never have found those fans without it."},
+        {"v": "M1", "t": "What I find harder to accept is what it's done to the way people listen. Albums used to be something you sat down with, from the first track to the last."},
+        {"v": "M1", "t": "Now so much listening happens through playlists chosen by a computer, and plenty of people couldn't tell you the name of the band they've just heard."},
+        {"v": "M1", "t": "Some people in the industry think the answer is to go back to selling physical records. I love vinyl as much as anyone, but that's a niche, not a business model."},
+        {"v": "M1", "t": "What I'd like to see is a fairer split. The platforms aren't going away, and I wouldn't want them to. But when the people who actually make the music get the smallest share of the money, something's clearly gone wrong."},
+        {"v": "M1", "t": "In the meantime, we earn our living on tour, like most bands do now. Streaming is how people find us, and the concerts are how we pay the bills."}
+      ],
+      "items": [
+        {"stem": "What does he say about the way people listen to music now?",
+         "options": ["Many listeners barely notice who the artist is.", "More people are listening to whole albums.", "Listeners increasingly prefer physical records."],
+         "answer": 0,
+         "explain": "Con las listas que elige un ordenador, mucha gente no sabría decir qué grupo acaba de oír. Los discos enteros son cosa del pasado («used to be») y el vinilo, según él, es un nicho."},
+        {"stem": "What is his overall attitude to streaming?",
+         "options": ["It has helped his band, but it should be replaced.", "He believes it needs to pay musicians more fairly.", "It's the best thing that's happened to musicians."],
+         "answer": 1,
+         "explain": "Lo que pide es «a fairer split»: que quienes hacen la música no se lleven la parte más pequeña del dinero. Es verdad que le ha dado fans en Brasil, pero no quiere sustituirlo («The platforms aren't going away, and I wouldn't want them to»; el vinilo es «a niche, not a business model»). Y tiene quejas, así que no es «lo mejor que ha pasado»."}
+      ]
+    }
+  ]
+}

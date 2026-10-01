@@ -1,0 +1,523 @@
+{
+ "id": "core-03",
+ "title": "Core 3",
+ "grammar": [
+  {
+   "stem": "Yesterday we ___ to a new Italian restaurant.",
+   "options": [
+    "go",
+    "went",
+    "gone"
+   ],
+   "answer": 1,
+   "explain": "«Yesterday» pide pasado simple, y el pasado de «go» es irregular: «went». «Gone» es el participio y necesita «have».",
+   "topic": "past simple (irregular verbs)",
+   "level": "A1"
+  },
+  {
+   "stem": "How ___ brothers and sisters have you got?",
+   "options": [
+    "many",
+    "much",
+    "any"
+   ],
+   "answer": 0,
+   "explain": "«How many» va con sustantivos contables en plural («brothers and sisters»). «How much» es para incontables (money, time).",
+   "topic": "quantifiers: much / many",
+   "level": "A1"
+  },
+  {
+   "stem": "I was born ___ 1992, in a small town near Valencia.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": 2,
+   "explain": "Con años, meses y siglos se usa «in»: «in 1992». «On» es para días y fechas concretas y «at» para horas.",
+   "topic": "prepositions of time",
+   "level": "A1"
+  },
+  {
+   "stem": "What ___ beautiful day! Let's go to the beach.",
+   "options": [
+    "the",
+    "a",
+    "so"
+   ],
+   "answer": 1,
+   "explain": "En exclamaciones con un sustantivo contable singular se usa «What a…!»: «What a beautiful day!». En español no hay artículo («¡Qué día más bonito!»), por eso se suele olvidar.",
+   "topic": "articles (exclamations)",
+   "level": "A1"
+  },
+  {
+   "stem": "A: Can you swim?\nB: No, I ___. I never learnt as a child.",
+   "options": [
+    "don't",
+    "am not",
+    "can't"
+   ],
+   "answer": 2,
+   "explain": "La respuesta corta repite el modal de la pregunta: «Can you…? – No, I can't». «Don't» y «am not» no corresponden a una pregunta con «can».",
+   "topic": "short answers (spoken)",
+   "level": "A1"
+  },
+  {
+   "stem": "Look at those black clouds! It ___ rain.",
+   "options": [
+    "goes to",
+    "is going to",
+    "will to"
+   ],
+   "answer": 1,
+   "explain": "Para predecir algo con pruebas que se ven (las nubes) se usa «be going to»: «It's going to rain». «Goes to rain» es el calco de «va a llover» y «will to» no existe.",
+   "topic": "future: going to",
+   "level": "A2"
+  },
+  {
+   "stem": "The lights went out while I ___ a shower.",
+   "options": [
+    "was having",
+    "have had",
+    "am having"
+   ],
+   "answer": 0,
+   "explain": "La acción larga que se ve interrumpida va en pasado continuo: «while I was having a shower». «Have had» es presente perfecto y «am having», presente; ninguno encaja con «went out».",
+   "topic": "past continuous",
+   "level": "A2"
+  },
+  {
+   "stem": "That was the ___ interesting talk of the whole conference.",
+   "options": [
+    "more",
+    "much",
+    "most"
+   ],
+   "answer": 2,
+   "explain": "Con adjetivos largos el superlativo es «the most + adjetivo», y «of the whole conference» pide superlativo: «the most interesting». «More» es comparativo y «much» no forma superlativos.",
+   "topic": "superlatives",
+   "level": "A2"
+  },
+  {
+   "stem": "You ___ smoke anywhere in the hospital. It's not allowed.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "needn't"
+   ],
+   "answer": 1,
+   "explain": "«Mustn't» significa «está prohibido», que es justo lo que dice «It's not allowed». «Don't have to» y «needn't» solo indican que algo no es necesario.",
+   "topic": "modals: prohibition",
+   "level": "A2"
+  },
+  {
+   "stem": "I enjoy ___ in the mountains at the weekend.",
+   "options": [
+    "walk",
+    "to walk",
+    "walking"
+   ],
+   "answer": 2,
+   "explain": "«Enjoy» va siempre seguido de -ing: «enjoy walking». «Enjoy to walk» es un error muy frecuente.",
+   "topic": "verb + gerund",
+   "level": "A2"
+  },
+  {
+   "stem": "It was raining, ___ we stayed at home and watched a film.",
+   "options": [
+    "so",
+    "but",
+    "because"
+   ],
+   "answer": 0,
+   "explain": "«So» introduce una consecuencia: llovía, así que nos quedamos en casa. «But» indicaría contraste y «because» una causa; ninguna tiene sentido aquí.",
+   "topic": "linkers: so / but / because",
+   "level": "A2"
+  },
+  {
+   "stem": "A: I really enjoyed the film.\nB: So ___ I. The ending was brilliant.",
+   "options": [
+    "was",
+    "do",
+    "did"
+   ],
+   "answer": 2,
+   "explain": "Para decir «yo también» se repite el auxiliar del tiempo de la frase: «enjoyed» es pasado simple, así que «So did I». «So do I» sería presente y «was» no sustituye a un verbo como «enjoy».",
+   "topic": "so / neither (spoken)",
+   "level": "A2"
+  },
+  {
+   "stem": "You won't pass the exam ___ you study harder.",
+   "options": [
+    "if",
+    "unless",
+    "in case"
+   ],
+   "answer": 1,
+   "explain": "«Unless» significa «a menos que, si no»: no aprobarás si no estudias más. Con «if» la frase diría lo contrario de lo lógico e «in case» significa «por si acaso».",
+   "topic": "unless",
+   "level": "B1"
+  },
+  {
+   "stem": "I ___ in this city for ten years, and I still love it.",
+   "options": [
+    "have been living",
+    "live",
+    "had been living"
+   ],
+   "answer": 0,
+   "explain": "Una situación que empezó en el pasado y sigue ahora, con «for», pide presente perfecto (aquí continuo): «I have been living…». «I live… for ten years» es un calco del español y «had been living» exigiría un momento pasado de referencia, que no encaja con «I still love it».",
+   "topic": "present perfect continuous",
+   "level": "B1"
+  },
+  {
+   "stem": "The museum, ___ opened in 2005, gets thousands of visitors a year.",
+   "options": [
+    "that",
+    "what",
+    "which"
+   ],
+   "answer": 2,
+   "explain": "En las relativas explicativas (entre comas) se usa «which» para cosas; «that» no puede ir en ellas. «What» significa «lo que» y no lleva antecedente.",
+   "topic": "relative clauses: non-defining",
+   "level": "B1"
+  },
+  {
+   "stem": "I stopped ___ coffee in the evening because I couldn't sleep.",
+   "options": [
+    "drinking",
+    "to drink",
+    "drink"
+   ],
+   "answer": 0,
+   "explain": "«Stop + -ing» es dejar de hacer algo: dejé de tomar café. «Stop to drink» significaría pararse para tomarlo, que no tiene sentido con «no podía dormir».",
+   "topic": "verb + gerund / infinitive (stop)",
+   "level": "B1"
+  },
+  {
+   "stem": "These photos ___ by my grandfather in the 1960s.",
+   "options": [
+    "were made",
+    "had taken",
+    "were taken"
+   ],
+   "answer": 2,
+   "explain": "Las fotos se sacan con «take», y aquí en pasiva: «were taken». «Were made» es el calco de «hacer fotos» y «had taken» es activa: las fotos no hacen la acción.",
+   "topic": "passive (past simple)",
+   "level": "B1"
+  },
+  {
+   "stem": "The new version is ___ faster than the old one.",
+   "options": [
+    "very",
+    "much",
+    "more"
+   ],
+   "answer": 1,
+   "explain": "Para intensificar un comparativo se usa «much» (o «far»): «much faster». «Very faster» y «more faster» son incorrectos.",
+   "topic": "much / far + comparative",
+   "level": "B1"
+  },
+  {
+   "stem": "You can borrow my car ___ you bring it back by six.",
+   "options": [
+    "unless",
+    "as soon as",
+    "provided"
+   ],
+   "answer": 2,
+   "explain": "«Provided (that)» significa «siempre que, con la condición de que». «Unless» diría lo contrario y «as soon as» («en cuanto») no tiene sentido: no puedes devolver el coche antes de cogerlo.",
+   "topic": "provided / as long as",
+   "level": "B2"
+  },
+  {
+   "stem": "He ___ at the meeting – he knew nothing about the decision.",
+   "options": [
+    "can't have been",
+    "mustn't have been",
+    "can't be"
+   ],
+   "answer": 0,
+   "explain": "Deducción negativa sobre el pasado: «can't have + participio» («es imposible que estuviera»). «Mustn't have» no se usa para deducir y «can't be» habla del presente.",
+   "topic": "modals: deduction (past)",
+   "level": "B2"
+  },
+  {
+   "stem": "She accused her colleague ___ lying to the manager.",
+   "options": [
+    "for",
+    "about",
+    "of"
+   ],
+   "answer": 2,
+   "explain": "El verbo es «accuse somebody of doing something». «Accuse for» es un error por influencia de «acusar por» y «about» no se usa con este verbo.",
+   "topic": "reporting verbs + preposition",
+   "level": "B2"
+  },
+  {
+   "stem": "It took me months to ___ driving on the left.",
+   "options": [
+    "get used to",
+    "be used to",
+    "use to"
+   ],
+   "answer": 0,
+   "explain": "«Get used to» describe el proceso de acostumbrarse (me costó meses). «Be used to» es el estado de estar ya acostumbrado y «use to» no tiene sentido aquí.",
+   "topic": "be used to / get used to",
+   "level": "B2"
+  },
+  {
+   "stem": "By the time you arrive, we ___ dinner.",
+   "options": [
+    "will finish",
+    "will have finished",
+    "have finished"
+   ],
+   "answer": 1,
+   "explain": "«By the time…» exige que la acción esté terminada antes de ese momento: futuro perfecto, «will have finished». «Will finish» no indica que ya esté acabada.",
+   "topic": "future perfect",
+   "level": "B2"
+  },
+  {
+   "stem": "My brother loves big cities, ___ I prefer the countryside.",
+   "options": [
+    "despite",
+    "whereas",
+    "in spite of"
+   ],
+   "answer": 1,
+   "explain": "«Whereas» contrasta dos hechos dentro de la misma frase («mientras que»). «Despite» e «in spite of» van con sustantivo o -ing, nunca con una oración completa.",
+   "topic": "linkers: whereas / despite",
+   "level": "B2"
+  },
+  {
+   "stem": "A: Let's take a taxi, ___?\nB: Good idea. It's too far to walk.",
+   "options": [
+    "shall we",
+    "don't we",
+    "will you"
+   ],
+   "answer": 0,
+   "explain": "La question tag de «Let's…» es siempre «shall we?». «Don't we» y «will you» no corresponden a una sugerencia con «let's».",
+   "topic": "question tags (spoken)",
+   "level": "B2"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from the list that has the most similar meaning to the word on the left.",
+   "bank": [
+    "worker",
+    "certain",
+    "heavy",
+    "drop",
+    "odd",
+    "possible",
+    "manager",
+    "climb",
+    "slim",
+    "normal"
+   ],
+   "items": [
+    {
+     "prompt": "sure",
+     "answer": "certain",
+     "explain": "«Sure» y «certain» significan «seguro». «Possible» es «posible», que no indica seguridad."
+    },
+    {
+     "prompt": "thin",
+     "answer": "slim",
+     "explain": "«Thin» y «slim» significan «delgado» («slim» suena más positivo). «Heavy» es «pesado», lo contrario."
+    },
+    {
+     "prompt": "boss",
+     "answer": "manager",
+     "explain": "«Boss» es la forma informal de referirse al «manager» (jefe). «Worker» es el trabajador."
+    },
+    {
+     "prompt": "fall",
+     "answer": "drop",
+     "explain": "«Fall» y «drop» significan «caer» (también «bajar»: prices fell / dropped). «Climb» es «subir, trepar»."
+    },
+    {
+     "prompt": "strange",
+     "answer": "odd",
+     "explain": "«Strange» y «odd» significan «raro, extraño». «Normal» es lo contrario."
+    }
+   ]
+  },
+  {
+   "kind": "context-a2",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "college",
+    "spend",
+    "cooker",
+    "relatives",
+    "travel",
+    "flight",
+    "pass",
+    "school",
+    "parents",
+    "cooking"
+   ],
+   "items": [
+    {
+     "prompt": "We have lots of ___ – aunts, uncles and cousins – in Argentina.",
+     "answer": "relatives",
+     "explain": "«Relatives» son los parientes o familiares. «Parents» es un falso amigo: significa solo «padres» (madre y padre)."
+    },
+    {
+     "prompt": "My son goes to a ___ near our house. He's eight.",
+     "answer": "school",
+     "explain": "Un niño de ocho años va a un «school» (colegio). «College» es un centro de estudios para mayores de 16 o la universidad."
+    },
+    {
+     "prompt": "I ___ a lot of time on my phone – about four hours a day.",
+     "answer": "spend",
+     "explain": "El tiempo se «gasta» con «spend»: «spend time». «Pass» es el calco de «pasar tiempo» y no se usa así."
+    },
+    {
+     "prompt": "I'm not very good at ___ – I always burn the food.",
+     "answer": "cooking",
+     "explain": "«Cooking» es la actividad de cocinar. «Cooker» es un falso amigo: es el aparato (los fogones y el horno), no la persona ni la actividad."
+    },
+    {
+     "prompt": "We booked a cheap ___ to London for next weekend.",
+     "answer": "flight",
+     "explain": "Un vuelo concreto es un «flight». «Travel» es incontable y se refiere a viajar en general: «a cheap travel» es incorrecto."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "commitment",
+    "facilities",
+    "recipe",
+    "insert",
+    "date",
+    "compromise",
+    "installations",
+    "prescription",
+    "introduce",
+    "appointment"
+   ],
+   "items": [
+    {
+     "prompt": "The doctor gave me a ___ for some antibiotics.",
+     "answer": "prescription",
+     "explain": "La receta del médico es una «prescription». «Recipe» es un falso amigo: es la receta de cocina."
+    },
+    {
+     "prompt": "Please ___ your card and enter your PIN.",
+     "answer": "insert",
+     "explain": "Meter una tarjeta en una ranura es «insert». «Introduce» es un falso amigo: significa «presentar» (a una persona) o «implantar» algo nuevo, no meter un objeto."
+    },
+    {
+     "prompt": "After hours of talks, the two sides finally reached a ___.",
+     "answer": "compromise",
+     "explain": "«Compromise» es un acuerdo en el que ambas partes ceden. «Commitment» es «compromiso» en el sentido de obligación o dedicación."
+    },
+    {
+     "prompt": "The hotel has excellent ___, including a gym and two pools.",
+     "answer": "facilities",
+     "explain": "Las instalaciones de un hotel o centro deportivo son «facilities». «Installations» es un falso amigo: es la acción de instalar algo o una obra de arte."
+    },
+    {
+     "prompt": "I need to cancel my ___ at the dentist's – I'm ill.",
+     "answer": "appointment",
+     "explain": "Una cita con el médico o el dentista es una «appointment». «Date» es una cita romántica (o una fecha)."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Select a word from the list that matches each definition.",
+   "bank": [
+    "bandage",
+    "symptom",
+    "nurse",
+    "pill",
+    "injury",
+    "surgeon",
+    "ambulance",
+    "patient",
+    "cure",
+    "headache"
+   ],
+   "items": [
+    {
+     "prompt": "a doctor who performs operations in a hospital",
+     "answer": "surgeon",
+     "explain": "«Surgeon» es el cirujano. «Nurse» es enfermero o enfermera."
+    },
+    {
+     "prompt": "a pain in your head",
+     "answer": "headache",
+     "explain": "«Headache» es el dolor de cabeza. «Injury» es una lesión o herida."
+    },
+    {
+     "prompt": "a small round piece of medicine that you swallow",
+     "answer": "pill",
+     "explain": "«Pill» es una pastilla. «Bandage» es una venda."
+    },
+    {
+     "prompt": "a person who is receiving medical treatment, especially in a hospital",
+     "answer": "patient",
+     "explain": "«Patient» es el paciente. «Nurse» es quien lo cuida, no quien recibe el tratamiento."
+    },
+    {
+     "prompt": "a sign of an illness, for example a cough or a high temperature",
+     "answer": "symptom",
+     "explain": "«Symptom» es un síntoma, una señal de que estás enfermo. «Injury» es una lesión o herida y «cure», la cura."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from the list that is most often used with the word on the left.",
+   "bank": [
+    "advice",
+    "smoker",
+    "postcard",
+    "debate",
+    "window",
+    "lie",
+    "patience",
+    "battery",
+    "kindness",
+    "living"
+   ],
+   "items": [
+    {
+     "prompt": "heavy",
+     "answer": "smoker",
+     "explain": "«Heavy smoker» es un fumador empedernido, que fuma mucho. En inglés se dice «heavy», no «big» ni «strong»."
+    },
+    {
+     "prompt": "tell",
+     "answer": "lie",
+     "explain": "«Tell a lie» es «decir una mentira». Con mentiras y verdades se usa «tell», no «say»."
+    },
+    {
+     "prompt": "heated",
+     "answer": "debate",
+     "explain": "«Heated debate» es un debate acalorado: «heated» aquí no significa «calentado», sino «muy intenso»."
+    },
+    {
+     "prompt": "flat",
+     "answer": "battery",
+     "explain": "«Flat battery» es una batería o pila descargada (inglés británico). Con ruedas, «flat» es «pinchada»: «a flat tyre»."
+    },
+    {
+     "prompt": "earn",
+     "answer": "living",
+     "explain": "«Earn a living» es «ganarse la vida». Con dinero y trabajo se usa «earn», no «win»."
+    }
+   ]
+  }
+ ]
+}

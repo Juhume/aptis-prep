@@ -1,0 +1,172 @@
+{
+ "id": "reading-04",
+ "title": "Reading 4",
+ "p1": {
+  "intro": "Read the email from Irene to her friend Carla.",
+  "text": "Hi Carla,\nI've started swimming lessons! The pool is near my {0}, so I go after work. The teacher is very {1}, so I'm not afraid. Each lesson is one {2} long. Afterwards I'm always very {3} and eat a lot. Do you want to {4} with me?\nIrene",
+  "gaps": [
+   {
+    "options": [
+     "morning",
+     "lunch",
+     "office"
+    ],
+    "answer": 2,
+    "explain": "Va a la piscina «after work» porque está cerca de su oficina (office). «Morning» y «lunch» no son lugares: no se puede estar «near my morning»."
+   },
+   {
+    "options": [
+     "nice",
+     "angry",
+     "busy"
+    ],
+    "answer": 0,
+    "explain": "No tiene miedo porque el profesor es «nice» (simpático, agradable). Un profesor «angry» (enfadado) daría más miedo, y «busy» (ocupado) no explica por qué no tiene miedo."
+   },
+   {
+    "options": [
+     "metre",
+     "hour",
+     "week"
+    ],
+    "answer": 1,
+    "explain": "Una clase dura «one hour» (una hora). «Metre» mide distancia, no tiempo, y una clase después del trabajo no puede durar una semana (week)."
+   },
+   {
+    "options": [
+     "short",
+     "dark",
+     "hungry"
+    ],
+    "answer": 2,
+    "explain": "Después de nadar tiene hambre (hungry) y por eso come mucho. «Short» (bajo de estatura) y «dark» (oscuro) no cambian después de una clase ni explican que coma mucho."
+   },
+   {
+    "options": [
+     "come",
+     "know",
+     "say"
+    ],
+    "answer": 0,
+    "explain": "«Do you want to come with me?» = ¿quieres venir conmigo? «Know» (saber/conocer) y «say» (decir) no tienen sentido con «with me» en una invitación."
+   }
+  ]
+ },
+ "p2": [
+  {
+   "title": "The man who invented cat's eyes",
+   "first": "Percy Shaw was born in Halifax, in the north of England, in 1890.",
+   "sentences": [
+    "He left school at thirteen and later started his own road-repair business.",
+    "According to a famous story, one foggy night in 1933 he was driving home along a dark road.",
+    "Suddenly, his headlights shone on a cat, and its eyes reflected the light back at him.",
+    "This gave him the idea of putting small glass reflectors into the road to guide drivers.",
+    "He called his invention 'cat's eyes', and today they are used all over the world."
+   ],
+   "explain": "Es una biografía en orden cronológico: nacimiento (1890), colegio y negocio, y la noche de 1933. «Suddenly» (4.ª) interrumpe el viaje en coche de la 3.ª. «This gave him the idea» (5.ª) se refiere al reflejo de los ojos del gato, y «his invention» (6.ª) a los reflectores de la 5.ª."
+  },
+  {
+   "title": "A new use for an old phone box",
+   "first": "Dear residents, we have exciting news about the old phone box on Elm Road.",
+   "sentences": [
+    "Last month, the phone company sold it to our association for just one pound.",
+    "Since then, we have been planning to turn it into a small library where neighbours can swap books.",
+    "To do this, we need help painting the box and putting up shelves inside it.",
+    "If you can lend a hand, please come along this Saturday at ten o'clock.",
+    "On the day, please also bring any books you have finished with."
+   ],
+   "explain": "«It» (2.ª) es la cabina de la frase inicial. «Since then» (3.ª) remite a «last month». «To do this» (4.ª) se refiere a convertirla en biblioteca. La 5.ª invita a ayudar con esa tarea y da la fecha, y «On the day» (6.ª) solo tiene sentido cuando ya se ha dicho qué día es."
+  }
+ ],
+ "p3": {
+  "topic": "Buying food",
+  "instr": "Four people give their opinions about where they buy their food. Read the texts and answer the questions.",
+  "people": [
+   {
+    "name": "Ruth",
+    "text": "Every Saturday morning I do all my food shopping at the market in the square. I've been going for so long that the stallholders know my name and always ask after my family. Some things are dearer than in the supermarket, I admit, but fruit and vegetables are often cheaper when they're in season. And the quality is far better. I'd much rather pay a little more and know exactly where my food comes from."
+   },
+   {
+    "name": "Owen",
+    "text": "With two small children and a full-time job, I simply don't have time to walk round a supermarket, so I order everything online and it arrives on Thursday evening. It's not perfect. Every few weeks something is missing, or they send a replacement I'd never have chosen – once I got oat milk instead of ordinary milk. But I don't miss the queues one bit, and I can see exactly what I'm spending as I go."
+   },
+   {
+    "name": "Nadia",
+    "text": "I go to the supermarket for basics, because it's on my way home from work and it's open late. But I'm very careful there. Those 'buy one, get one free' deals and the sweets next to the tills are there for a reason: to make you spend more than you planned. I always take a list and stick to it. For fish, though, I go to the market, because it's fresher and usually cheaper."
+   },
+   {
+    "name": "George",
+    "text": "I've had an allotment for twelve years, so from June to October I hardly buy any vegetables at all. There's nothing like a tomato you've grown yourself – the ones in the shops taste of nothing. In August I always have far more courgettes and beans than I can eat, so I leave bags of them on my neighbours' doorsteps. In winter, of course, I'm back in the supermarket like everyone else."
+   }
+  ],
+  "items": [
+   {
+    "statement": "Who produces some of their own food?",
+    "answer": 3,
+    "explain": "George tiene un huerto (allotment) y de junio a octubre casi no compra verdura. Ruth y Nadia compran en el mercado, pero no cultivan nada."
+   },
+   {
+    "statement": "Who is sometimes sent items that they did not ask for?",
+    "answer": 1,
+    "explain": "A Owen, que compra online, a veces le mandan un sustituto que nunca habría elegido (leche de avena en vez de leche normal). Nadie más recibe la compra en casa."
+   },
+   {
+    "statement": "Who is on friendly terms with the people they buy from?",
+    "answer": 0,
+    "explain": "Los vendedores del mercado conocen a Ruth por su nombre y le preguntan por su familia. Nadia también compra en el mercado, pero solo dice que el pescado es más fresco y barato."
+   },
+   {
+    "statement": "Who distrusts some of the methods shops use to influence customers?",
+    "answer": 2,
+    "explain": "Nadia cree que las ofertas «2x1» y los dulces junto a las cajas están ahí para que gastes más de lo previsto. Owen habla de controlar lo que gasta, pero no acusa a las tiendas de nada."
+   },
+   {
+    "statement": "Who gives away food that they cannot use?",
+    "answer": 3,
+    "explain": "En agosto George tiene más calabacines y judías de los que puede comer y deja bolsas en la puerta de sus vecinos. Nadie más habla de regalar comida."
+   },
+   {
+    "statement": "Who mentions that the time of year affects the price of some products?",
+    "answer": 0,
+    "explain": "Ruth explica que la fruta y la verdura del mercado suelen ser más baratas en temporada. George habla de estaciones (verano/invierno), pero de lo que cultiva, no de precios."
+   },
+   {
+    "statement": "Who shops the way they do because they are too busy to do otherwise?",
+    "answer": 1,
+    "explain": "Owen tiene dos hijos pequeños y trabaja a jornada completa, así que no tiene tiempo de ir al súper y pide online. Nadia va al súper porque le pilla de camino y abre tarde, no por falta de tiempo."
+   }
+  ]
+ },
+ "p4": {
+  "title": "The surprising truth about holiday happiness",
+  "paragraphs": [
+   "Each January, millions of people sit down with a laptop and start planning their summer holiday. We work long hours, save carefully and count the weeks, convinced that a fortnight on a beach or in a foreign city will leave us happier. Travel companies, of course, are happy to encourage this belief. It seems obvious that time off should improve our well-being. But does it? Over the last twenty years, psychologists have started to examine this assumption more closely, and their findings are rather unexpected. A break from work certainly does us good, but not always in the way, or at the moment, that we expect.",
+   "In one of the best-known studies, researchers in the Netherlands followed more than a thousand adults, some of whom were planning a holiday and some of whom were not. The difference between the two groups was clear even before anyone had packed a suitcase. Those with a holiday on the horizon were noticeably happier in the weeks leading up to it, and the effect lasted for as long as two months before departure. Simply having something to look forward to, it seemed, was enough to lift people's spirits long before the plane took off.",
+   "What happened afterwards was less encouraging. Once the travellers had returned to their desks, their happiness quickly fell to the same level as that of the people who had stayed at home. Within days, the holiday glow had disappeared for most of them. The only exception was a small group who described their trip as 'very relaxing'; they remained happier for a little longer, but even for them the benefit had faded after about two weeks. For the majority, it was as if they had never been anywhere at all. Perhaps the pile of emails waiting on their return had something to do with it.",
+   "The holiday itself is often less enjoyable than we imagine it will be. When we picture a trip in advance, we focus on the highlights: the sunset, the long lunch, the swim in clear water. We tend to leave out the delayed flights, the sunburn, the noisy hotel room and the arguments about where to eat. Once we arrive, all of these small annoyances are impossible to ignore, and they can easily spoil the experience. Psychologists point out that imagination works like a skilled editor, quietly cutting the boring and stressful scenes from the film we play in our heads.",
+   "Fortunately, memory performs a similar trick in the opposite direction. In one American study, people taking part in a three-week cycling tour of California were asked how they felt before, during and after the trip. Many were disappointed while it was happening, complaining about the weather, the hills and their aching legs. A few weeks later, however, they remembered the tour with great enthusiasm, and the problems had almost completely disappeared from their accounts. Psychologists call this tendency 'rosy retrospection': over time, the unpleasant details fade and only the best moments remain. This may explain why we keep booking holidays even after disappointing ones.",
+   "So how can we make the most of our time off? The evidence points to a few simple strategies. Booking well in advance gives us longer to enjoy the pleasure of anticipation, so it is worth arranging trips months ahead rather than at the last minute. Several short breaks spread across the year may also do more for our happiness than one long holiday, because each one brings its own period of looking forward. Even planning a weekend away can give a small lift. Finally, keeping the final day free before returning to the office can make the transition back to work less painful.",
+   "None of this means that holidays are a waste of money. Happiness scores are only one way of measuring what a trip gives us. Time away can strengthen relationships, introduce us to new foods, languages and ideas, and give us stories we tell for decades. Many people come back with a fresh perspective on their work or their lives, even if the effect is hard to put a number on. Perhaps the lesson is not to expect a single fortnight to transform us, but to value the whole experience: the planning, the journey and the memories."
+  ],
+  "headings": [
+   "Getting more out of your annual leave",
+   "When reality fails to match our dreams",
+   "More than just a mood boost",
+   "Why early bookings are cheaper",
+   "Joy that begins before you leave home",
+   "Back to normal surprisingly soon",
+   "Do trips away really make us more cheerful?",
+   "Why the past looks brighter than it was"
+  ],
+  "answers": [
+   6,
+   4,
+   5,
+   1,
+   7,
+   0,
+   2
+  ],
+  "explain": "1: plantea la pregunta: ¿las vacaciones nos hacen de verdad más felices? 2: la felicidad empieza semanas antes de salir, solo con esperar el viaje. 3: al volver, la felicidad cae enseguida al nivel de siempre. 4: el viaje real decepciona frente a lo que imaginamos. 5: con el tiempo recordamos el viaje mejor de lo que fue. 6: consejos para sacar más partido a los días libres. 7: las vacaciones aportan más cosas que un simple subidón de ánimo. Sobra «Why early bookings are cheaper»: el párrafo 6 recomienda reservar pronto, pero para disfrutar más tiempo de la espera, no por el precio."
+ }
+}

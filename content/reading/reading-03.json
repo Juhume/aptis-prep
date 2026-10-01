@@ -1,0 +1,172 @@
+{
+ "id": "reading-03",
+ "title": "Reading 3",
+ "p1": {
+  "intro": "Read the note from Paul to his neighbour.",
+  "text": "Dear Mrs Clark,\nI'm going away for the weekend. Could you {0} my plants on Saturday? The {1} is under the blue pot. Please don't open the {2} – the cat likes to go out. There is some cake for you in the {3}. Thank you, you are very {4}!\nPaul (Flat 4)",
+  "gaps": [
+   {
+    "options": [
+     "drink",
+     "water",
+     "cook"
+    ],
+    "answer": 1,
+    "explain": "«Water the plants» = regar las plantas («water» también es verbo). Las plantas no se «beben» (drink) ni se «cocinan» (cook)."
+   },
+   {
+    "options": [
+     "sofa",
+     "car",
+     "key"
+    ],
+    "answer": 2,
+    "explain": "Para entrar en el piso la vecina necesita la llave, que está debajo de la maceta. Un sofá o un coche no caben debajo de una maceta."
+   },
+   {
+    "options": [
+     "window",
+     "fridge",
+     "book"
+    ],
+    "answer": 0,
+    "explain": "Si se abre la ventana, el gato puede escaparse. Abrir la nevera (fridge) o un libro no tiene nada que ver con que el gato salga."
+   },
+   {
+    "options": [
+     "shower",
+     "kitchen",
+     "bed"
+    ],
+    "answer": 1,
+    "explain": "El pastel está en la cocina (kitchen), el sitio normal para la comida. Dejar un pastel en la ducha (shower) o en la cama (bed) no tiene sentido."
+   },
+   {
+    "options": [
+     "kind",
+     "tall",
+     "old"
+    ],
+    "answer": 0,
+    "explain": "Se le da las gracias por un favor, así que el adjetivo lógico es «kind» (amable). «Tall» (alta) y «old» (mayor) no tienen relación con ayudar y además sonarían raros o groseros."
+   }
+  ]
+ },
+ "p2": [
+  {
+   "title": "Sleep better tonight",
+   "first": "If you often find it hard to fall asleep, these simple tips might help.",
+   "sentences": [
+    "First, go to bed and get up at the same time every day, even at weekends.",
+    "A regular routine like this helps your body clock to work properly.",
+    "Next, keep your phone out of the bedroom, because its bright screen can keep your brain awake.",
+    "If you use it as an alarm, buy a cheap clock instead.",
+    "Finally, if you are still awake after twenty minutes, get up and read somewhere else until you feel sleepy."
+   ],
+   "explain": "«First», «Next» y «Finally» marcan los tres consejos. «A regular routine like this» (3.ª) resume el horario fijo de la 2.ª. En la 5.ª, «it» es el móvil de la 4.ª y «instead» significa «en lugar del móvil», así que tiene que ir justo detrás."
+  },
+  {
+   "title": "Greenhill Market",
+   "first": "Greenhill Market opened in 1890, when local farmers began bringing their vegetables into town.",
+   "sentences": [
+    "For almost a century, it was the busiest place in town every Saturday.",
+    "However, when a large supermarket opened nearby in the 1980s, many of the stalls had to close.",
+    "By 2015, only three traders were left, and the old building was in very poor condition.",
+    "At that point, a group of local residents decided to save it.",
+    "These volunteers raised enough money to repair the roof, and today the market has over forty stalls."
+   ],
+   "explain": "La historia va en orden cronológico: 1890, casi un siglo de éxito, los años 80 («However» marca el cambio) y 2015. «At that point» (5.ª) se refiere al mal momento de 2015 e «it» al viejo edificio. «These volunteers» (6.ª) recoge «a group of local residents»; no pueden ser los tres comerciantes."
+  }
+ ],
+ "p3": {
+  "topic": "Living in the city",
+  "instr": "Four people give their opinions about living in a city. Read the texts and answer the questions.",
+  "people": [
+   {
+    "name": "Sophie",
+    "text": "I'm twenty-eight and I live right in the centre, in a flat I share with two others. Rents here are ridiculous, so having my own place just isn't possible at the moment. But I don't mind. There's always something going on – concerts, exhibitions, a new restaurant every week. The bars downstairs get noisy at weekends, but I'm usually out anyway! I honestly think I'd be bored to death somewhere quieter."
+   },
+   {
+    "name": "Martin",
+    "text": "Five years ago my wife and I left the city with our two children and moved to a village. It was the right decision. The kids spend hours outside, we've got a proper garden, and the air feels cleaner. My journey to work takes over an hour by train, which is tiring, but I use the time to read. People often ask whether I miss city life. Honestly, I don't."
+   },
+   {
+    "name": "Elena",
+    "text": "After forty years in the countryside, I moved back to the city when I retired. At my age, driving everywhere had become difficult, and here the doctor, the shops and the theatre are all a short walk away. I think towns are much kinder to people in their seventies than villages are. I do miss my old garden, especially in spring, and the birdsong in the morning. But I've never felt lonely here."
+   },
+   {
+    "name": "Jake",
+    "text": "I've lived in this city all my life, and it's changed enormously. When I was young, the river was filthy and there was traffic everywhere. Now there are parks, cycle lanes and even people swimming in summer. The downside is that they're building new flats opposite my house, and the drilling starts at seven every morning. Since it began, I haven't had a decent night's sleep or a single lie-in."
+   }
+  ],
+  "items": [
+   {
+    "statement": "Who has watched the city become a more pleasant place over the years?",
+    "answer": 3,
+    "explain": "Jake recuerda un río sucio y tráfico por todas partes; ahora hay parques, carriles bici e incluso gente que se baña. Martin habla de aire más limpio, pero en el pueblo al que se mudó, no en la ciudad."
+   },
+   {
+    "statement": "Who cannot afford to live on their own?",
+    "answer": 0,
+    "explain": "Sophie comparte piso porque los alquileres son «ridiculous» y tener casa propia «isn't possible». Hay que unir las dos ideas: comparte por el precio."
+   },
+   {
+    "statement": "Who believes urban areas are better for older residents?",
+    "answer": 2,
+    "explain": "Elena opina que las ciudades son «much kinder» con la gente de setenta y tantos que los pueblos, porque todo está cerca y ya no tiene que conducir. Martin prefiere el pueblo, pero piensa en sus hijos."
+   },
+   {
+    "statement": "Who has no regrets about moving away from the city?",
+    "answer": 1,
+    "explain": "Martin se mudó a un pueblo y dice «It was the right decision» y que no echa de menos la ciudad. Elena también cambió de casa, pero en sentido contrario: del campo a la ciudad."
+   },
+   {
+    "statement": "Who is having their rest disturbed by what is happening close to home?",
+    "answer": 3,
+    "explain": "Las obras de enfrente de Jake empiezan a las siete y desde entonces no duerme bien. Sophie tiene bares ruidosos debajo, pero ella suele estar fuera, así que no le afecta."
+   },
+   {
+    "statement": "Who feels nostalgic about some features of their previous home?",
+    "answer": 2,
+    "explain": "Elena echa de menos su antiguo jardín y el canto de los pájaros. Martin, en cambio, dice expresamente que no echa de menos la ciudad."
+   },
+   {
+    "statement": "Who would find a calmer area too dull?",
+    "answer": 0,
+    "explain": "Sophie dice que se aburriría muchísimo «somewhere quieter». Martin y Elena viven o han vivido en sitios tranquilos y no se quejan de aburrimiento."
+   }
+  ]
+ },
+ "p4": {
+  "title": "Do we really need 10,000 steps a day?",
+  "paragraphs": [
+   "Glance at almost any fitness app or smartwatch and you will find the same magic number: 10,000 steps a day. Reach it and your screen might fill with fireworks; fall short and you may feel you have somehow failed. The target is repeated by doctors, employers and friends so often that it seems to carry the authority of science. Millions of people organise their evenings around it, pacing up and down the kitchen to close the gap before bedtime. Yet surprisingly few of us have ever stopped to ask where the figure came from, or whether it is actually right.",
+   "The answer has more to do with marketing than medicine. Shortly after the 1964 Tokyo Olympics, interest in fitness was booming in Japan, and a company launched a pedometer called the manpo-kei, which translates as '10,000-step meter'. The number was chosen largely because it was round and memorable, and because the Japanese character for 10,000 looks a little like a person walking. The device was a commercial success, and the name stuck. Decades later, the same target found its way into the first wearable trackers, and from there into our daily lives.",
+   "Recent studies have put the number to the test. Scientists have combined data from tens of thousands of adults whose daily steps were recorded and whose health was then followed for years. The pattern is clear: people who walk more tend to live longer. However, the benefits do not keep growing for ever. For people over sixty, they appear to level off at around 6,000 to 8,000 steps a day, and for younger adults at roughly 8,000 to 10,000. In other words, for a large part of the population, the famous target is more than is strictly necessary.",
+   "How quickly you walk also makes a difference. A slow stroll around the supermarket and a brisk walk that leaves you slightly out of breath both add to your daily total, but they do not have the same effect on the heart and lungs. Several studies have found that people who regularly walk at a faster speed enjoy additional protection, even when their overall step count is similar. For this reason, many experts now recommend including at least a few minutes of quicker walking each day rather than simply collecting as many steps as possible, however gently they are taken.",
+   "There is a psychological side to the target, too. For some people, a fixed daily total is motivating. For others, it turns a pleasant activity into a chore. In one experiment, participants who tracked their steps walked more but enjoyed walking less, and they were less keen to continue once the device was taken away. Others describe a sense of guilt on days when they cannot reach the magic figure, even when they have been active in other ways, such as swimming or cycling, which step counters barely register. Counting every stride can even make people forget why they started walking in the first place: to feel better.",
+   "Perhaps the most encouraging finding concerns those who currently do very little. For someone who manages only 2,000 or 3,000 steps a day, adding an extra 2,000 brings a far bigger improvement in health than the same increase would for a regular runner. The first steps, in other words, are the most valuable ones. This is important, because a target of 10,000 can seem so far out of reach that many inactive people never even start. A more modest aim, such as a ten-minute walk after lunch, may achieve much more. For them, even a short daily stroll around the block is a genuine step forward.",
+   "None of this means you should throw away your step counter. For many people, it remains a simple and effective reminder to get up from the sofa. The key is to use the number flexibly. Walk to the shops instead of driving, take the stairs, get off the bus one stop early, and do it at a speed that makes you feel slightly warm. Above all, choose activities you actually enjoy, because the walking you keep doing for years will always beat the perfect plan you abandon after a fortnight. Walking with a friend can help, too: the time passes quickly, and it is much harder to cancel."
+  ],
+  "headings": [
+   "When numbers take the fun out of exercise",
+   "Treat it as a guide, not a rule",
+   "A figure invented to sell a gadget",
+   "Japan's long tradition of walking for health",
+   "The greatest rewards go to those who move least",
+   "A goal we rarely question",
+   "Speed counts, not just the step total",
+   "Research suggests the bar may be set too high"
+  ],
+  "answers": [
+   5,
+   2,
+   7,
+   6,
+   0,
+   4,
+   1
+  ],
+  "explain": "1: todos aceptamos los 10.000 pasos sin preguntarnos de dónde salen. 2: la cifra nació de la publicidad de un podómetro japonés. 3: los estudios indican que los beneficios se estancan antes de los 10.000 (el listón está demasiado alto). 4: importa la velocidad, no solo cuánto se anda. 5: medir los pasos puede quitarle la gracia a moverse. 6: quienes menos se mueven son los que más ganan. 7: conclusión práctica: usar la cifra como orientación flexible, no como norma. Sobra «Japan's long tradition of walking for health»: Japón sale en el párrafo 2, pero el texto habla de una campaña comercial de los años 60, no de una tradición antigua."
+ }
+}

@@ -1,0 +1,21 @@
+venv/
+models/
+state/
+__pycache__/
+.env
+node_modules/
+package-lock.json
+www/audio/
+www/data/*
+# fuente a mano (cortes, objetivos, pesos, sets de simulacro), no lo genera build.py
+!www/data/scoring.json
+
+# Material de terceros que no se publica (ver README > Not included)
+calib/*
+!calib/README.md
+server/rubrics/*.md
+!server/rubrics/README.md
+content/*/*-oficial.json
+content/speaking/photos-oficial.json
+build/oficial/
+www/img/speaking/sof-*

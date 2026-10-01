@@ -1,0 +1,54 @@
+{
+  "id": "speaking-02",
+  "title": "Speaking 2",
+  "p1": {
+    "questions": [
+      "What do you like doing in your free time?",
+      "Please tell me about one of your closest friends.",
+      "What's the weather usually like where you live?"
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s02-p2.jpg",
+      "alt": "Lots of cyclists riding to work along a wet city street",
+      "desc": "A busy street in an English town on a wet winter morning. A long line of cyclists is riding in a cycle lane next to a queue of cars. At the front, a man with glasses, a black woolly hat and a long dark coat is riding a traditional bike; behind him come a young man in a hoodie, a young woman with a light blue scarf and a basket on her bike, and many more people, some wearing helmets and high-visibility vests. On the right, a few pedestrians are walking along the wet pavement. There are green traffic lights, rows of brick and stone terraced houses and a bus further back. Everyone is dressed for cold weather; they seem to be going to work or to school."
+    },
+    "questions": [
+      "Tell me what you see in this picture.",
+      "How do you usually get to work, and how long does it take?",
+      "Should cities do more to encourage people to cycle to work? Why?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s02-p3a.jpg",
+        "alt": "A very crowded beach with colourful umbrellas in summer",
+        "desc": "A crowded sandy beach in a Mediterranean seaside town on a hot, sunny summer day. Hundreds of people are sunbathing on towels, sitting in deckchairs under colourful umbrellas, walking along the sand, and swimming or standing in the sea. In the background there is a promenade with a stone sea wall, palm trees, white, pink and orange buildings and a church tower. The sky is clear blue. The place looks lively, noisy and very busy."
+      },
+      {
+        "src": "img/speaking/s02-p3b.jpg",
+        "alt": "A hiker looking at high mountain peaks",
+        "desc": "A young man in a light blue T-shirt and beige shorts is standing on a steep, green, grassy hillside with his back to the camera, looking at huge, jagged grey mountain peaks. The mountains rise steeply above green slopes and rocky cliffs; there are valleys and forests below and big white clouds in a blue sky. A simple wooden fence runs along the right side of the slope. There is nobody else around; the scene is quiet, wild and peaceful."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "How are these two kinds of holiday different?",
+      "Which holiday would you prefer, and why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s02-p4.jpg",
+      "alt": "Adults learning to make pots in a pottery class",
+      "desc": "An adult pottery class in a workshop at a community arts centre. In the foreground an older man with grey hair, glasses and a tattoo on his forearm, wearing a navy T-shirt, is concentrating hard as he shapes a clay pot on a spinning potter's wheel with his hands. Next to him there is a finished clay pot, a red bucket of clay water, a sponge and some tools. Behind him two women are working at their own wheels. On the walls there are colourful posters about clay and ceramics, and there are metal shelves full of materials. The room looks practical and a little messy."
+    },
+    "questions": [
+      "Tell me about a time when you learned to do something completely new.",
+      "How did you feel while you were learning, and was it worth the effort?",
+      "Why do you think it's important for adults to keep learning new skills?"
+    ]
+  }
+}

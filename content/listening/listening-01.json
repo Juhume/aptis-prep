@@ -1,0 +1,287 @@
+{
+  "id": "listening-01",
+  "title": "Listening 1",
+  "p1": [
+    {
+      "question": "What time does Sarah's train arrive?",
+      "options": ["6.30", "7.00", "7.30"],
+      "answer": 2,
+      "explain": "Sarah dice «It gets in at half past seven», es decir, a las 7.30. «Half past» va con la hora que acaba de pasar (las siete y media), así que no son las 6.30.",
+      "lines": [
+        {"v": "F2", "t": "Hi Dad, it's Sarah. I'm on the train now, but it's running a bit late, I'm afraid."},
+        {"v": "F2", "t": "It gets in at half past seven, so could you pick me up from the station? Thanks, see you soon."}
+      ]
+    },
+    {
+      "question": "What does Tom's mum want him to buy?",
+      "options": ["milk", "bread", "eggs"],
+      "answer": 0,
+      "explain": "La madre dice «We need some milk for breakfast tomorrow». El desayuno puede hacer pensar en pan o huevos, pero solo menciona la leche.",
+      "lines": [
+        {"v": "F3", "t": "Hi Tom, it's Mum. Can you go to the shop on your way home from school?"},
+        {"v": "F3", "t": "We need some milk for breakfast tomorrow. Thanks, love. See you later."}
+      ]
+    },
+    {
+      "question": "What kind of restaurant has Ben booked?",
+      "options": ["Italian", "Indian", "Chinese"],
+      "answer": 1,
+      "explain": "Ben dice «that new Indian restaurant». Ojo: «Indian» lleva el acento en la primera sílaba (IN-dian) y «Italian» en la segunda (i-TA-lian); suenan parecido.",
+      "lines": [
+        {"v": "M2", "t": "Hi Anna, it's Ben. I've booked a table for Friday night at that new Indian restaurant on King Street."},
+        {"v": "M2", "t": "The table's for eight o'clock. See you there!"}
+      ]
+    },
+    {
+      "question": "When is the football match?",
+      "options": ["on Sunday", "on Saturday", "on Tuesday"],
+      "answer": 0,
+      "explain": "Chris dice «It's on Sunday morning». El sábado es tentador porque es el día típico de partido, pero no se menciona.",
+      "lines": [
+        {"v": "M3", "t": "Hi Jamie, it's Chris from the football team. Just a quick message about this week's match."},
+        {"v": "M3", "t": "It's on Sunday morning, at the park next to the school. Don't forget your boots! Bye."}
+      ]
+    },
+    {
+      "question": "How much does Dan want for his bike?",
+      "options": ["£14", "£24", "£40"],
+      "answer": 2,
+      "explain": "Dan dice «forty pounds» (40 £). «Forty» lleva el acento en la primera sílaba; «fourteen» (14) lo lleva en «-teen», que se alarga claramente.",
+      "lines": [
+        {"v": "M4", "t": "Hi Lucy, it's Dan. You asked about my old bike. You can have it for forty pounds, if you still want it."},
+        {"v": "M4", "t": "It's in the garage, so come round and have a look at the weekend. Bye!"}
+      ]
+    },
+    {
+      "question": "What will the weather be like on Saturday?",
+      "options": ["sunny", "wet", "windy"],
+      "answer": 0,
+      "explain": "Él dice que el sábado estará «warm and sunny all day». La lluvia es el viernes (lo de «rain all weekend» era un rumor que él corrige) y el viento, el domingo.",
+      "lines": [
+        {"v": "F1", "t": "Are we still going to the beach on Saturday? Someone at work said it's going to rain all weekend."},
+        {"v": "M1", "t": "Actually, I've just checked the forecast again. It'll rain on Friday, but Saturday looks lovely, warm and sunny all day."},
+        {"v": "F1", "t": "Great. What about Sunday? My sister might want to come too."},
+        {"v": "M1", "t": "Sunday's not so good. It's going to be really windy on the coast, so let's just go on Saturday."}
+      ]
+    },
+    {
+      "question": "Which platform does the Leeds train leave from?",
+      "options": ["Platform 4", "Platform 8", "Platform 9"],
+      "answer": 2,
+      "explain": "La empleada dice «It's leaving from platform nine now». El 4 era el de la pantalla (ya no vale) y el 8 solo sirve de referencia: el 9 está «next to platform eight».",
+      "lines": [
+        {"v": "M2", "t": "Excuse me, is this the right platform for the Leeds train? The screen at the entrance said platform four, but there's nobody else waiting here."},
+        {"v": "F3", "t": "It did, but they've just changed it. It's leaving from platform nine now."},
+        {"v": "M2", "t": "Nine? Is that far from here?"},
+        {"v": "F3", "t": "No, it's just over the bridge, next to platform eight. You've got about ten minutes, so you'll be fine."}
+      ]
+    },
+    {
+      "question": "What is the man's problem with his neighbour now?",
+      "options": ["his music", "his car", "his dog"],
+      "answer": 1,
+      "explain": "La música ya no es un problema («that's stopped») y el perro «is no trouble at all». Lo que le molesta ahora es que aparca el coche delante de su entrada.",
+      "lines": [
+        {"v": "F4", "t": "How's your new neighbour? Last time you told me he played loud music every night."},
+        {"v": "M3", "t": "Oh, that's stopped, actually. I had a word with him, and he was really nice about it."},
+        {"v": "F4", "t": "So everything's fine now?"},
+        {"v": "M3", "t": "Not quite. Now he parks his car right across my drive, so I can't get out in the mornings. His dog's no trouble at all, though, it's very quiet."}
+      ]
+    },
+    {
+      "question": "What will the woman do first?",
+      "options": ["check the cables", "find her account number", "phone the company"],
+      "answer": 1,
+      "explain": "Él le dice «before you call, find your account number» y ella responde «I'll look for that now, and then I'll ring them». Los cables ya los ha revisado y la llamada viene después.",
+      "lines": [
+        {"v": "M4", "t": "So the internet's still not working? Have you tried turning the router off and on again?"},
+        {"v": "F2", "t": "Yes, twice. And I've checked all the cables. They're fine."},
+        {"v": "M4", "t": "Right, then you'll need to phone the company. But before you call, find your account number. It's on the letter they sent you, and they always ask for it."},
+        {"v": "F2", "t": "OK, I'll look for that now, and then I'll ring them."}
+      ]
+    },
+    {
+      "question": "What does the man order?",
+      "options": ["the fish", "the chicken", "the curry"],
+      "answer": 2,
+      "explain": "Iba a pedir pescado, cambia al pollo, pero el pollo «is finished for tonight»; al final dice «I'll have the curry then».",
+      "lines": [
+        {"v": "F1", "t": "Good evening. Are you ready to order, or do you need a few more minutes?"},
+        {"v": "M2", "t": "Yes, I think so. I was going to have the fish, but actually, could I have the chicken instead?"},
+        {"v": "F1", "t": "I'm sorry, the chicken's finished for tonight. We've still got the lamb, or there's a vegetable curry."},
+        {"v": "M2", "t": "Oh, never mind. I'll have the curry then, please, with some rice. And a glass of water."}
+      ]
+    },
+    {
+      "question": "What spoiled the woman's holiday?",
+      "options": ["how far the beach was", "the work going on nearby", "the food at the hotel"],
+      "answer": 1,
+      "explain": "Lo que estropeó el viaje fue la obra del hotel de al lado («drilling, banging, lorries» desde las siete). La distancia a la playa «didn't bother me» y el desayuno era «amazing».",
+      "lines": [
+        {"v": "M1", "t": "So, how was Crete? You must be feeling really relaxed."},
+        {"v": "F3", "t": "Well, not exactly. The hotel itself was lovely. The rooms were huge, and the breakfast was amazing."},
+        {"v": "M1", "t": "And the beach? The website said it was only five minutes away, didn't it?"},
+        {"v": "F3", "t": "More like twenty, well, fifteen maybe, but honestly, that didn't bother me. It was a nice walk along the coast."},
+        {"v": "M1", "t": "So what went wrong?"},
+        {"v": "F3", "t": "They were putting up a new hotel right next door. Drilling, banging, lorries, from seven o'clock every single morning. And the whole reason we chose that place was that it promised peace and quiet."}
+      ]
+    },
+    {
+      "question": "Why did the man stop going to the gym?",
+      "options": ["Getting there took too long.", "It was too expensive.", "He didn't enjoy the classes."],
+      "answer": 0,
+      "explain": "El gimnasio era más barato que otros y le gustaban las clases de spinning; el problema era que estaba al otro lado de la ciudad y con el tráfico pasaba más tiempo en el coche que entrenando.",
+      "lines": [
+        {"v": "M1", "t": "I joined the gym in January, like everybody does, and to be fair, it wasn't a bad place at all."},
+        {"v": "M1", "t": "It was cheaper than most gyms round here, and I really enjoyed the spinning classes on Thursday evenings."},
+        {"v": "M1", "t": "The trouble was that it's right on the other side of town. After work the traffic was terrible, and some nights I spent longer sitting in the car than on the running machine."},
+        {"v": "M1", "t": "So in the end I cancelled my membership. Now I just go running in the park behind my flat, and I'm actually doing more exercise than before."}
+      ]
+    },
+    {
+      "question": "What does the woman want the shop to do?",
+      "options": ["give her money back", "replace the jacket", "send a different colour"],
+      "answer": 1,
+      "explain": "Dice «I'd rather not have my money back» y pide «send me another one in the same size», o sea, que se la cambien por otra igual. Lo del color «I don't mind».",
+      "lines": [
+        {"v": "F4", "t": "Hello, I bought a jacket from your website last week, and I'm afraid there's a problem with it."},
+        {"v": "F4", "t": "The size is fine, it fits perfectly, and I don't mind that it's a slightly different colour from the photo online."},
+        {"v": "F4", "t": "But one of the pockets has a hole in it. I only noticed when I put my keys in and they ended up inside the lining!"},
+        {"v": "F4", "t": "I'd rather not have my money back, because I really like it. Could you just send me another one in the same size? I've still got the receipt, if you need it."}
+      ]
+    }
+  ],
+  "p2": {
+    "topic": "Four people are talking about how they choose where to go on holiday.",
+    "instr": "Four people are talking about how they choose where to go on holiday. Complete the sentences. Use each answer only once. You will not need two of them.",
+    "options": [
+      "likes going back to the same place",
+      "follows advice from people they know",
+      "lets the cost decide where they go",
+      "chooses places where they can keep active",
+      "organises everything well in advance",
+      "prefers to decide at the last minute"
+    ],
+    "speakers": [
+      {
+        "name": "Speaker 1",
+        "answer": 5,
+        "explain": "Nunca reserva hasta «the week before» y le encanta no saber adónde irá. Escucha a sus amigos, pero acaba en otro sitio, y dice que así no ahorra («it often costs me more»).",
+        "lines": [
+          {"v": "F3", "t": "My friends are always telling me about amazing places they've been to, and I do listen, but I usually end up somewhere completely different."},
+          {"v": "F3", "t": "I never actually book anything until the week before. I love not knowing where I'll be. Last year I packed a bag on a Thursday, and by Saturday I was in Lisbon."},
+          {"v": "F3", "t": "People think it's a way of saving money, but honestly, it often costs me more. I just find it much more exciting."}
+        ]
+      },
+      {
+        "name": "Speaker 2",
+        "answer": 0,
+        "explain": "Llevan años yendo al mismo camping de Cornualles y, aunque miran folletos de Grecia o Italia, «we always book Cornwall again».",
+        "lines": [
+          {"v": "M1", "t": "We've been going to the same campsite in Cornwall since the children were tiny. Every year my wife and I look through brochures for Greece or Italy and talk about doing something different."},
+          {"v": "M1", "t": "And then, somehow, we always book Cornwall again. The kids have got friends there, I know which beach is quiet in the mornings, and we don't waste the first three days working out where everything is."},
+          {"v": "M1", "t": "Some people would call it boring. For us, it's the whole point."}
+        ]
+      },
+      {
+        "name": "Speaker 3",
+        "answer": 2,
+        "explain": "«It's all about money»: fija un presupuesto y mira adónde van los vuelos más baratos. El consejo de su compañera lo ignoró.",
+        "lines": [
+          {"v": "F1", "t": "I'd love to tell you I choose places because of the culture or the food, but really, it's all about money."},
+          {"v": "F1", "t": "I decide how much I can spend, then I look at a comparison website to see where the cheapest flights from my local airport go. That's how I ended up in Poland last spring, and it was brilliant."},
+          {"v": "F1", "t": "A colleague had told me it wasn't worth it, actually, so I nearly didn't go. I'm glad I ignored her."}
+        ]
+      },
+      {
+        "name": "Speaker 4",
+        "answer": 3,
+        "explain": "Lo primero que pregunta es «what can I do there?»: senderismo, bici, kayak. No organiza nada con antelación («I'm hopeless at booking ahead») y tampoco deja las cosas para el final por gusto: dormir en tienda porque los refugios estaban llenos lo odió («which I hated»).",
+        "lines": [
+          {"v": "M2", "t": "For me, a holiday isn't about lying by a pool. I'm bored after about an hour. So the first thing I ask about any place is: what can I do there?"},
+          {"v": "M2", "t": "Is there good walking, can I hire a bike, is there somewhere to go kayaking? Last summer it was the Alps, and we walked about twenty kilometres a day."},
+          {"v": "M2", "t": "I'm hopeless at booking ahead, mind you. I left it so late that the mountain huts were full, and we ended up in a tent, which I hated."}
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "topic": "A man and a woman are discussing smart technology in the home.",
+    "lines": [
+      {"v": "F2", "t": "So you've finally done it. Smart lights, smart heating, a speaker in every room. Was it worth all the trouble?"},
+      {"v": "M1", "t": "Honestly? Mostly, yes. Setting everything up took me a whole weekend, but now the heating comes on before I get home, and I never have to think about it."},
+      {"v": "F2", "t": "I can see that's handy. But I do wonder how many people really need all this. My brother's got a fridge that tells you when you're out of milk, and he's used that feature exactly once."},
+      {"v": "M1", "t": "Oh, come on, that's one fridge. Most people buy these things because they genuinely make life easier, not to impress the neighbours."},
+      {"v": "F2", "t": "You'd be surprised. Half the gadgets I see in people's homes are only there because they're the latest thing. Anyway, I'll admit there's one place where it really works, and that's my grandmother's flat."},
+      {"v": "M1", "t": "Oh yes? How does she use it?"},
+      {"v": "F2", "t": "She lives on her own, and her eyesight's getting worse. So now she just asks the speaker to ring me, or to remind her when to take her tablets. She'd never cope with a smartphone."},
+      {"v": "M1", "t": "That's exactly like my dad. He's eighty-two, he lives alone, and that little speaker has made a huge difference to him. For people his age, I'd say it's the best thing these companies have ever made."},
+      {"v": "F2", "t": "What about privacy, though? Everyone says these things are listening to us all the time, but personally, I can't get very worked up about it. Our phones already know far more about us than any speaker."},
+      {"v": "M1", "t": "I'm not as relaxed as you are. I actually read the terms and conditions, and they keep a record of everything: when you're at home, what you ask, what you buy. I've switched off the microphone in the bedroom, and I'm thinking of doing the same downstairs."},
+      {"v": "F2", "t": "Fair enough. So do you think everyone will be living like you in a few years?"},
+      {"v": "M1", "t": "I'm not sure, to be honest. Prices are coming down, but people don't change their habits that quickly. And lots of older houses would need completely new wiring."},
+      {"v": "F2", "t": "I think you're wrong there. Ten years ago nobody had a doorbell with a camera, and now half my street has got one. Once builders start putting this stuff into every new flat, people won't even notice it's there."},
+      {"v": "M1", "t": "Well, we'll see. Just don't ask me to set up your heating."}
+    ],
+    "items": [
+      {"statement": "Smart devices are often bought just to follow a trend.", "answer": 1,
+       "explain": "Ella dice que muchos aparatos están en las casas «because they're the latest thing» (y pone el ejemplo de su hermano). Él lo niega: la gente los compra porque «genuinely make life easier»."},
+      {"statement": "Voice-controlled devices are especially useful for elderly people.", "answer": 2,
+       "explain": "Los dos lo ilustran con un familiar mayor: la abuela de ella pide al altavoz que la llame o le recuerde las pastillas, y al padre de él «has made a huge difference»."},
+      {"statement": "People should worry about the information these devices collect.", "answer": 0,
+       "explain": "Él ha leído las condiciones, le inquieta todo lo que guardan y ha apagado el micrófono. Ella dice «I can't get very worked up about it», es decir, que no le preocupa."},
+      {"statement": "Smart technology will soon be standard in most homes.", "answer": 1,
+       "explain": "Ella cree que pasará como con los timbres con cámara y que vendrá de serie en los pisos nuevos. Él lo duda: «people don't change their habits that quickly»."}
+    ]
+  },
+  "p4": [
+    {
+      "context": "Listen to a food critic reviewing a new restaurant on a radio programme.",
+      "lines": [
+        {"v": "M3", "t": "This week I went to Bramble, the new place by the canal, where there's no menu at all. You sit down, and the chef simply sends out whatever she's decided to cook that day. It's six courses, at forty-five pounds a head."},
+        {"v": "M3", "t": "Now, I'll be honest. When I first heard about it, I rolled my eyes a little. I've eaten at a few of these no-choice restaurants, and too often it feels as if the chef is showing off rather than feeding you."},
+        {"v": "M3", "t": "You might also assume that a place like this is only for people who'll eat absolutely anything. Actually, that's not the case here. Nothing on my plate was strange or difficult."},
+        {"v": "M3", "t": "There was a beautiful leek soup, some perfectly cooked trout, and a lamb dish that I'm still thinking about a week later."},
+        {"v": "M3", "t": "So, is forty-five pounds cheap? No, it isn't, and I'm sure some listeners will think it's steep. But when you consider the work that goes into every plate, and the fact that almost everything comes from farms within twenty miles, it's hard to feel cheated."},
+        {"v": "M3", "t": "I've paid more in London for a lot less. And before anyone asks, the owners told me the price will stay the same when the summer menu starts, so there's no need to rush."},
+        {"v": "M3", "t": "My one real concern is the lack of choice itself. If, like my partner, you can't stand mushrooms, and the chef happens to be having a mushroom day, well, you're rather stuck."},
+        {"v": "M3", "t": "They do ask about allergies when you book, but not about the things you simply don't like, and I think they should."},
+        {"v": "M3", "t": "Still, that's a small thing. I left happy, very well fed, and already wondering when I could go back."}
+      ],
+      "items": [
+        {"stem": "What does the critic suggest about the price?",
+         "options": ["It is fair for what you get.", "It is too high for most people.", "It is likely to go up soon."],
+         "answer": 0,
+         "explain": "Admite que no es barato, pero dice que «it's hard to feel cheated» por el trabajo y el producto local, y que en Londres ha pagado más por menos. Que suba, no: «the price will stay the same»."},
+        {"stem": "What is his overall opinion of the restaurant?",
+         "options": ["He liked the concept, but the cooking let it down.", "He was won over and would happily go back.", "He thinks it will mainly appeal to adventurous eaters."],
+         "answer": 1,
+         "explain": "Llegó escéptico («I rolled my eyes a little»), pero salió contento, bien comido y pensando ya en volver: le ha conquistado. Su única pega, no poder elegir (el ejemplo de las setas), la llama «a small thing». La cocina no le falló (la sopa, la trucha, el cordero que aún recuerda) y el sitio no es solo para atrevidos: «that's not the case here»."}
+      ]
+    },
+    {
+      "context": "Listen to a wedding planner talking about the weather.",
+      "lines": [
+        {"v": "F4", "t": "I've been organising outdoor weddings for about twelve years now, and the first thing almost every couple asks me is: what happens if it rains? My honest answer is that, at some point during the day, it probably will. This is England, after all."},
+        {"v": "F4", "t": "What I see a lot is couples spending the last month before the wedding glued to weather apps, checking them ten times a day. I understand why they do it, but I always tell them to stop."},
+        {"v": "F4", "t": "Anything more than four or five days ahead is basically guesswork, and watching that little cloud symbol come and go just ruins weeks they should be enjoying."},
+        {"v": "F4", "t": "I check the forecast myself, of course, but only in the last few days, and mainly to decide practical things, like when the marquee goes up."},
+        {"v": "F4", "t": "What I really insist on is a back-up plan that the couple would genuinely be happy with. Not a cold tent behind the car park, but a proper indoor space, decorated as carefully as the garden, with room for everyone to dance."},
+        {"v": "F4", "t": "Some planners see that as money wasted, and I know colleagues who just cross their fingers and hope for the best. Personally, I think that's unfair on the couple."},
+        {"v": "F4", "t": "And here's the funny thing. Some of the best weddings I've ever done were the wet ones. Once the first shower has come and gone, people stop worrying about their hair and their shoes, and they just relax and have fun."},
+        {"v": "F4", "t": "The photos are often better too, with umbrellas everywhere and that soft grey light."},
+        {"v": "F4", "t": "I'm not saying I wake up hoping for rain. A dry day makes my job a lot easier, believe me. But I stopped treating it as a disaster a long time ago."}
+      ],
+      "items": [
+        {"stem": "What does she think about checking forecasts weeks in advance?",
+         "options": ["It causes stress for no good reason.", "It helps couples prepare a back-up plan.", "It is something she does every day herself."],
+         "answer": 0,
+         "explain": "Dice que más allá de cuatro o cinco días es «basically guesswork» y que mirar la nubecita «just ruins weeks they should be enjoying»: estrés inútil. Ella solo mira la previsión los últimos días, y el plan B lo exige siempre, haga el tiempo que haga."},
+        {"stem": "What is her overall attitude to rain at weddings?",
+         "options": ["She sees it as a threat to the day.", "She prefers it, even though it makes her job harder.", "She expects it and plans for it."],
+         "answer": 2,
+         "explain": "Da por hecho que lloverá («it probably will»), exige un plan B digno y ya no lo ve como «a disaster». Es verdad que la lluvia le complica el trabajo («A dry day makes my job a lot easier»), pero no la prefiere: «I'm not saying I wake up hoping for rain»."}
+      ]
+    }
+  ]
+}

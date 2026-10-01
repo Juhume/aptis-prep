@@ -1,0 +1,54 @@
+{
+  "id": "speaking-04",
+  "title": "Speaking 4",
+  "p1": {
+    "questions": [
+      "What's your favourite dish, and how often do you eat it?",
+      "What kind of weather do you like best, and why?",
+      "Tell me about a hobby you would like to try."
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s04-p2.jpg",
+      "alt": "Two women buying fruit at a street market stall",
+      "desc": "Two women are shopping at an outdoor fruit and vegetable stall in a city street. Both have long blond hair: one wears a grey coat and carries a black shoulder bag, and the other wears a navy coat and a fur hat and carries a brown handbag. They are standing in front of a long table covered with green artificial grass and lots of bowls of oranges, apples, plums, pears and other fruit. A stallholder is standing behind the stall. The old brick wall behind them has arched windows and is covered with colourful graffiti, including a large red creature with one big eye and a pink animal. It is a sunny but cold day."
+    },
+    "questions": [
+      "Tell me what you see in this picture.",
+      "Tell me about the last time you bought fresh fruit or vegetables.",
+      "Why do you think many people don't eat enough fruit and vegetables?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s04-p3a.jpg",
+        "alt": "An audience sitting in red seats in a small cinema",
+        "desc": "The audience inside a small cinema. About forty people are sitting in rows of red seats that rise in steps towards the back; they are looking towards the camera and smiling, waiting for the film to start. Several people in the front rows are dressed smartly, for example men in black suits and bow ties and a woman in a red dress, and a man on the right is holding a microphone. The walls are dark and there are lit steps on the left. It looks like a special screening or a film club event."
+      },
+      {
+        "src": "img/speaking/s04-p3b.jpg",
+        "alt": "A man and his dog watching sport on TV at home",
+        "desc": "A middle-aged man is sitting on a sofa in a cosy living room in the evening, with a large brown dog sitting on his lap. He is watching a big flat-screen TV, which is showing an American football match. On the wooden coffee table in front of them there are two mugs, a TV remote control and a green dish with a few snacks. The room has orange curtains, a large window, plants, lamps and a patterned rug. It looks relaxed and comfortable."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "How is watching a film at the cinema different from watching one at home?",
+      "Do you think cinemas will still exist in twenty years? Why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s04-p4.jpg",
+      "alt": "A large group of people doing yoga outdoors",
+      "desc": "A large outdoor yoga class in a park on a summer day. Dozens of men and women in sports clothes and leggings are standing in rows on colourful yoga mats, all doing the same pose: their arms are raised above their heads and one leg is bent forward. Most of them are seen from behind. There are trees, a tent and a wooden sign in the background, and shoes, water bottles and bags lie on the ground between the mats. The atmosphere is calm and focused."
+    },
+    "questions": [
+      "Tell me about a time when you felt very stressed.",
+      "How did it affect you, and what do you do now to relax?",
+      "Why do you think so many people feel stressed in modern life?"
+    ]
+  }
+}

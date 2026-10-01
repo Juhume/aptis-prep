@@ -1,0 +1,289 @@
+{
+  "id": "listening-03",
+  "title": "Listening 3",
+  "p1": [
+    {
+      "question": "What should Jo bring to the barbecue?",
+      "options": ["a cake", "a salad", "some drinks"],
+      "answer": 1,
+      "explain": "Hannah dice «Could you bring a big salad?». La tarta y las bebidas no se mencionan.",
+      "lines": [
+        {"v": "F4", "t": "Hi Jo, it's Hannah. Thanks for saying you'll come to the barbecue on Saturday."},
+        {"v": "F4", "t": "Could you bring a big salad? That would be brilliant. See you at one o'clock!"}
+      ]
+    },
+    {
+      "question": "Which bus should Liam take?",
+      "options": ["56", "65", "66"],
+      "answer": 0,
+      "explain": "La abuela dice «the number fifty-six bus»: 56. No lo confundas con 65 («sixty-five»): en inglés también se dice primero la decena.",
+      "lines": [
+        {"v": "F1", "t": "Hi Liam, it's Grandma. When you get to the station, take the number fifty-six bus to my house."},
+        {"v": "F1", "t": "Get off at the church, and I'll meet you there. See you soon, darling."}
+      ]
+    },
+    {
+      "question": "What's the weather like in Edinburgh?",
+      "options": ["It's snowing.", "It's raining.", "It's sunny."],
+      "answer": 0,
+      "explain": "Sophie dice «It's snowing!» (y en abril). En Edimburgo uno esperaría lluvia, pero lo que dice es que nieva.",
+      "lines": [
+        {"v": "F3", "t": "Hi Kate, it's Sophie. I'm in Edinburgh with my sister, and guess what? It's snowing!"},
+        {"v": "F3", "t": "In April, can you believe it? I'll send you some photos later. Bye!"}
+      ]
+    },
+    {
+      "question": "Where has Dad left the keys?",
+      "options": ["in the letterbox", "under the mat", "under the plant pot"],
+      "answer": 2,
+      "explain": "El padre dice «The keys are under the plant pot by the back door». No menciona ni el felpudo («mat») ni el buzón.",
+      "lines": [
+        {"v": "M2", "t": "Hi Sam, it's Dad. I'm working late tonight, so I won't be home when you get back."},
+        {"v": "M2", "t": "The keys are under the plant pot by the back door. See you later."}
+      ]
+    },
+    {
+      "question": "When is Josh flying to Italy?",
+      "options": ["2 July", "12 July", "20 July"],
+      "answer": 1,
+      "explain": "Josh dice «on the twelfth of July»: el día 12. «Twelfth» y «twentieth» (20) se parecen; fíjate en la terminación «-ieth» de twentieth.",
+      "lines": [
+        {"v": "M4", "t": "Hi Gran, it's Josh. Just to let you know, we're flying to Italy on the twelfth of July."},
+        {"v": "M4", "t": "I'll send you a postcard. Speak soon!"}
+      ]
+    },
+    {
+      "question": "What time will they play tennis?",
+      "options": ["10.00", "11.00", "12.00"],
+      "answer": 2,
+      "explain": "Él propone las diez, pero ella tiene natación hasta las diez y media y pide las doce para comer después; él acepta y reserva («Twelve's fine, I'll book it now»). A las once también hay pista, pero ella la descarta: «eleven would be a real rush».",
+      "lines": [
+        {"v": "M3", "t": "Shall we play tennis on Saturday morning? I've just looked online, and the courts are free at ten."},
+        {"v": "F2", "t": "Ten's a bit early for me. I've got my swimming lesson until half past ten. Could we do twelve instead, and then get some lunch?"},
+        {"v": "M3", "t": "Twelve's fine, I'll book it now. There's a court free at eleven too, if you'd rather."},
+        {"v": "F2", "t": "No, eleven would be a real rush after my lesson. I'll bring the balls, then."}
+      ]
+    },
+    {
+      "question": "What colour shirt does the man buy?",
+      "options": ["white", "blue", "green"],
+      "answer": 0,
+      "explain": "La azul no está en su talla («we've sold out of the blue in medium») y el verde «not really my colour»: se lleva «the white one».",
+      "lines": [
+        {"v": "F4", "t": "Hello, can I help you?"},
+        {"v": "M1", "t": "Yes, please. I'm looking for this shirt in a medium. There was a blue one in the window."},
+        {"v": "F4", "t": "I'm sorry, we've sold out of the blue in medium. We've still got it in white or green, though."},
+        {"v": "M1", "t": "Oh, green's not really my colour. I'll take the white one, then. It goes with everything."},
+        {"v": "F4", "t": "Good choice. Would you like a bag?"}
+      ]
+    },
+    {
+      "question": "How much did the woman pay for the headphones?",
+      "options": ["£80", "£90", "£120"],
+      "answer": 0,
+      "explain": "Costaban 120 £ y estaban rebajados a 90, pero le quitaron otras 10 por la caja dañada: «I only paid eighty in the end».",
+      "lines": [
+        {"v": "M4", "t": "Nice headphones! Were they expensive? I've been looking for a pair like that."},
+        {"v": "F1", "t": "Well, they're usually a hundred and twenty pounds, but they were on sale for ninety."},
+        {"v": "M4", "t": "Ninety's not bad for headphones like that."},
+        {"v": "F1", "t": "It gets better. The box was a bit damaged, so the man in the shop took another ten pounds off. I only paid eighty in the end, so I'm really pleased."}
+      ]
+    },
+    {
+      "question": "How will they travel to Scotland?",
+      "options": ["by plane", "by train", "by car"],
+      "answer": 2,
+      "explain": "El avión es caro en agosto; ella propone ir en coche («we should drive») y él acepta («Well, OK») si paran a comer. El tren sería más relajado, pero los billetes cuestan una fortuna y no podrían llevar las bicis.",
+      "lines": [
+        {"v": "M2", "t": "So how are we getting to Scotland in August? Flying's the quickest."},
+        {"v": "F3", "t": "Yes, but have you seen the price of flights in the summer holidays? I think we should drive. Then we can take the bikes."},
+        {"v": "M2", "t": "Eight hours with the kids? Well, OK, as long as we stop somewhere nice for lunch. The train would be more relaxing, mind you."},
+        {"v": "F3", "t": "Maybe, but the tickets cost a fortune, and we couldn't take the bikes."}
+      ]
+    },
+    {
+      "question": "When is the street party now?",
+      "options": ["3 June", "10 June", "17 June"],
+      "answer": 1,
+      "explain": "Iba a ser el día 3, pero la pasan al sábado siguiente, «the tenth». El 17 lo descartó porque ese día arreglan la calle.",
+      "lines": [
+        {"v": "F1", "t": "Hello, it's Margaret from number twelve, about the street party. We'd planned it for Saturday the third of June, but so many people are away that weekend."},
+        {"v": "F1", "t": "So we've decided to move it to the following Saturday, the tenth. I did think about the seventeenth, but the council's repairing the road that day, so that's no good."},
+        {"v": "F1", "t": "Hope you can come! Bring something to eat if you can."}
+      ]
+    },
+    {
+      "question": "What does the man dislike about the café?",
+      "options": ["You have to wait a long time.", "The food isn't very good.", "It's overpriced."],
+      "answer": 0,
+      "explain": "Los pasteles son «fantastic» y los precios «pretty fair»; el problema es que esperó veinticinco minutos un café porque solo había una chica atendiendo.",
+      "lines": [
+        {"v": "F2", "t": "Have you been to that new café on the high street yet? Everyone's talking about it."},
+        {"v": "M4", "t": "I went on Saturday. The cakes are fantastic, all home-made, and for the size of them, the prices are pretty fair."},
+        {"v": "F2", "t": "So you'll be going back?"},
+        {"v": "M4", "t": "I'm not sure. I waited twenty-five minutes for one coffee. There was just one girl behind the counter, taking orders, making drinks and clearing tables, and the queue was out of the door."},
+        {"v": "F2", "t": "Maybe they'll take on more staff once they get going."},
+        {"v": "M4", "t": "I hope so. I'd go every day if they did."}
+      ]
+    },
+    {
+      "question": "What does the speaker advise drivers to do?",
+      "options": ["use the motorway", "put off their journey", "drive slowly in the fog"],
+      "answer": 1,
+      "explain": "El consejo es «unless your journey's really necessary, stay at home this morning and set off after lunch»: retrasar el viaje. La autopista tiene colas y de la niebla solo dice que se irá a las nueve.",
+      "lines": [
+        {"v": "M3", "t": "Good morning, here's the travel news. After last night's heavy rain, several roads around the city are still flooded, and the river is very high near the old bridge."},
+        {"v": "M3", "t": "The motorway reopened an hour ago, but there are long queues in both directions, so don't expect it to be any quicker."},
+        {"v": "M3", "t": "There's also some fog in the valleys this morning, though that should lift by about nine o'clock."},
+        {"v": "M3", "t": "So our advice is simple. Unless your journey's really necessary, stay at home this morning and set off after lunch, when the roads should be a lot clearer."}
+      ]
+    },
+    {
+      "question": "What is the landlady going to do?",
+      "options": ["repair the boiler herself", "find a different engineer", "charge him less this month"],
+      "answer": 2,
+      "explain": "Dice «I'll take fifty pounds off this month's rent»: le baja el alquiler. Las otras dos empresas están completas y ella no sabe arreglar calderas («I can't fix it myself»).",
+      "lines": [
+        {"v": "F4", "t": "Hello Raj, it's Joanna, your landlady. I'm calling about the boiler you reported on Monday. I'm really sorry, but the engineer can't come until Friday."},
+        {"v": "F4", "t": "I've tried two other companies, but they're both fully booked this week. And I'm afraid I don't know the first thing about boilers, so I can't fix it myself."},
+        {"v": "F4", "t": "I've ordered two electric heaters for you, and they'll arrive tomorrow. And of course, I'll take fifty pounds off this month's rent for the trouble."},
+        {"v": "F4", "t": "I know it's no fun in this cold weather, so please ring me if there's anything else you need. Sorry again."}
+      ]
+    }
+  ],
+  "p2": {
+    "topic": "Four people are talking about their neighbours.",
+    "instr": "Four people are talking about their neighbours. Complete the sentences. Use each answer only once. You will not need two of them.",
+    "options": [
+      "became friendly with neighbours thanks to a local event",
+      "is happy to have little contact with neighbours",
+      "wishes their neighbours were more sociable",
+      "regularly helps an elderly neighbour",
+      "is planning to move because of noise",
+      "sorted out a problem by talking to a neighbour"
+    ],
+    "speakers": [
+      {
+        "name": "Speaker 1",
+        "answer": 1,
+        "explain": "No sabe ni cómo se llaman sus vecinos y no le importa: le gusta la tranquilidad al llegar a casa. Es su madre quien lo encuentra triste, no él.",
+        "lines": [
+          {"v": "M4", "t": "I've lived in my flat for six years, and I honestly couldn't tell you the names of the people across the landing. We nod at each other in the lift, and that's about it."},
+          {"v": "M4", "t": "My mum finds that really sad. She knew everybody in her village. But I work long hours, I've got my own friends, and I like coming home to peace and quiet."},
+          {"v": "M4", "t": "If I ever needed help, I'm sure they'd be fine about it."}
+        ]
+      },
+      {
+        "name": "Speaker 2",
+        "answer": 5,
+        "explain": "El niño de arriba corría a las seis de la mañana; llegó a mirar otros pisos, pero llamó a su puerta, pusieron una alfombra y ahora se llevan bien: lo resolvió hablando, ya no piensa mudarse.",
+        "lines": [
+          {"v": "F2", "t": "The couple upstairs have a little boy who used to run up and down at six o'clock every morning. It sounded like thunder."},
+          {"v": "F2", "t": "For months I just lay there getting angrier and angrier, and I even started looking at other flats. In the end, I knocked on their door, absolutely terrified, and they were horrified."},
+          {"v": "F2", "t": "They had no idea you could hear it downstairs. They put a thick rug down the very next day, and now we get on really well."}
+        ]
+      },
+      {
+        "name": "Speaker 3",
+        "answer": 3,
+        "explain": "Cada sábado le hace la compra a Doris, de noventa y un años, y los miércoles le saca la basura y le arregla lo que haga falta.",
+        "lines": [
+          {"v": "M1", "t": "Next door to me there's a lady called Doris, who's ninety-one. Her family all live in Australia, so every Saturday I do her shopping along with mine."},
+          {"v": "M1", "t": "And on Wednesday evenings I pop round to put her bins out and fix whatever needs fixing. People tell me that's very kind of me, but honestly, I get as much out of it as she does."},
+          {"v": "M1", "t": "She's lived in this street for sixty years, and her stories are brilliant."}
+        ]
+      },
+      {
+        "name": "Speaker 4",
+        "answer": 0,
+        "explain": "Nadie se hablaba hasta la fiesta de la calle del verano pasado; ahora tienen un grupo de chat y cenan con la familia del número ocho casi todos los viernes.",
+        "lines": [
+          {"v": "F3", "t": "When we first moved here, nobody spoke to anybody. Then last summer someone put a note through every door suggesting a street party. I nearly didn't go, to be honest."},
+          {"v": "F3", "t": "But they closed the road, everyone brought food, and the kids played football until it got dark."},
+          {"v": "F3", "t": "Now there's a group chat for the whole street, we have dinner with the family at number eight most Fridays, and I wish we'd moved here years ago."}
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "topic": "A man and a woman are discussing travelling by train instead of flying.",
+    "lines": [
+      {"v": "M3", "t": "We've booked our summer holiday, by the way. We're going to Italy by train this year. London to Paris, and then the night train down to Rome."},
+      {"v": "F1", "t": "By train? That must take forever. What is it, a day and a half?"},
+      {"v": "M3", "t": "Something like that. But that's half the point. I love watching the countryside change outside the window, and I'd much rather spend a day doing that than queuing at airport security."},
+      {"v": "F1", "t": "Well, I tried a sleeper train once, in Austria, and I hardly closed my eyes. The bed was like a shelf, and we kept stopping at stations all night, so I was a zombie for the first two days of the holiday."},
+      {"v": "M3", "t": "The new ones are much better, though. Proper beds, clean sheets, even a little shower. Honestly, I'm looking forward to that part as much as to Rome itself."},
+      {"v": "F1", "t": "What about the cost? I looked at going to Barcelona by train last year, and it was nearly three times the price of flying."},
+      {"v": "M3", "t": "I know, it's ridiculous. Airlines don't pay any tax on their fuel, so of course they're cheaper. If it were up to me, I'd add a tax to short flights and use the money to bring train fares down."},
+      {"v": "F1", "t": "I'm not sure about that. For lots of families, a cheap flight is the only reason they can have a holiday abroad at all. Make flying expensive and they'll just stay at home."},
+      {"v": "M3", "t": "Well, I still think something has to change. And anyway, the comparison isn't really fair. By the time you've paid for a suitcase, a seat and the train to the airport, the cheap flight isn't that cheap."},
+      {"v": "F1", "t": "Oh, you're absolutely right there. My last ticket to Lisbon said thirty pounds, and I spent over a hundred with all the extras. The prices on those websites are a bit of a joke, really."},
+      {"v": "M3", "t": "So will you come with us next time?"},
+      {"v": "F1", "t": "With a five-year-old and a baby? No chance. Two days on a train with them would be a nightmare, and when I've only got one week off work, I can't spend two days of it just getting there."},
+      {"v": "M3", "t": "Actually, I'd say children are easier on trains than on planes. They can walk about, look out of the window and play games at the table. Ours have never once asked if we're nearly there."},
+      {"v": "F1", "t": "Yours are twelve and fourteen. Wait until you've got a toddler climbing over the seats, then tell me that."}
+    ],
+    "items": [
+      {"statement": "Sleeping on a train can be an enjoyable experience.", "answer": 0,
+       "explain": "Él dice que los trenes nocturnos nuevos tienen camas de verdad y ducha, y que espera ese tramo tanto como Roma. Ella apenas pegó ojo en Austria."},
+      {"statement": "Flying should be made more expensive to support rail travel.", "answer": 0,
+       "explain": "Él gravaría los vuelos cortos para abaratar el tren; ella se opone porque muchas familias solo pueden viajar al extranjero gracias a los vuelos baratos."},
+      {"statement": "Cheap flights often cost more than they first appear to.", "answer": 2,
+       "explain": "Él dice que con maleta, asiento y tren al aeropuerto el vuelo barato «isn't that cheap», y ella le da la razón («you're absolutely right there») con su ejemplo de Lisboa."},
+      {"statement": "Long train journeys are unsuitable for families with small children.", "answer": 1,
+       "explain": "Ella dice que dos días de tren con un niño de cinco años y un bebé serían «a nightmare». Él opina lo contrario: los niños van mejor en tren que en avión."}
+    ]
+  },
+  "p4": [
+    {
+      "context": "Listen to a father talking about a rule his family has about phones.",
+      "lines": [
+        {"v": "M2", "t": "A couple of years ago, my wife and I realised that family dinners in our house had become four people at a table, each staring at a different screen. And to be fair, I was one of the worst. I'd be answering work emails between mouthfuls."},
+        {"v": "M2", "t": "So we tried an experiment. We put a basket by the front door, and every phone goes into it from seven until half past eight, mine included."},
+        {"v": "M2", "t": "We didn't ask the children what they thought. We just announced it, and they were furious. My daughter, who was fourteen at the time, said it was the most unfair rule in the history of parenting."},
+        {"v": "M2", "t": "I'd love to tell you it transformed our lives overnight. It didn't. For the first couple of weeks, dinners were quite awkward, and nobody really knew what to talk about."},
+        {"v": "M2", "t": "But slowly, things changed. We started playing cards after dinner, and my son, who's normally very quiet, began telling us about his day without us having to drag it out of him."},
+        {"v": "M2", "t": "Now, I've read articles saying that screens are destroying a whole generation, and I really don't buy that. My kids learn a huge amount online, and my daughter has made friends through a coding club that she'd never have met otherwise."},
+        {"v": "M2", "t": "My phone goes in that basket every night, even when work's chasing me. If I'd told the kids to put theirs away while I carried on scrolling, they'd have laughed at me, and they'd have been right."},
+        {"v": "M2", "t": "There's no punishment if someone forgets, either. Nobody gets shouted at."},
+        {"v": "M2", "t": "Do we still break the rule? Occasionally."},
+        {"v": "M2", "t": "There was a football final last month, and, well, nobody was going to miss that. But we always come back to it."}
+      ],
+      "items": [
+        {"stem": "What does he suggest has made the rule work?",
+         "options": ["The children were asked for their views.", "There are consequences for breaking it.", "The parents follow it as well."],
+         "answer": 2,
+         "explain": "Insiste en que su móvil también va a la cesta y en que, si él siguiera con el suyo, «they'd have laughed at me, and they'd have been right». A los hijos no les preguntaron («We just announced it») y no hay castigo («no punishment»)."},
+        {"stem": "What is his overall attitude to technology in family life?",
+         "options": ["It has its uses, but it's damaging a whole generation.", "It needs limits, but it has real benefits.", "His family's attempt to control it has failed."],
+         "answer": 1,
+         "explain": "Limita las pantallas en la cena, pero defiende lo que sus hijos aprenden y los amigos que su hija ha hecho gracias a internet. Lo de «destroying a whole generation» lo rechaza: «I really don't buy that». Y aunque a veces se saltan la norma, «we always come back to it»: no ha fracasado."}
+      ]
+    },
+    {
+      "context": "Listen to a woman talking about taking up running later in life.",
+      "lines": [
+        {"v": "F3", "t": "I started running at forty-six, which, as my children love to remind me, is not exactly the usual age to discover sport. Before that, I was the kind of person who'd drive to the corner shop."},
+        {"v": "F3", "t": "I sometimes wonder what kind of runner I'd have been at twenty-five, but there's no point dwelling on it. I'm here now."},
+        {"v": "F3", "t": "What got me going was one of those beginners' programmes, where you run for a minute, walk for a minute, and slowly build up. I was convinced I'd hate it, and as it turned out, I didn't, but I wasn't exactly in love with it for the first few weeks either."},
+        {"v": "F3", "t": "People assume it's the fitness that keeps me going, and of course I'm healthier, I sleep better, all of that. But honestly, the thing I'd miss most if I stopped is the time in my own head. Forty minutes with no phone, no emails, and nobody needing anything from me."},
+        {"v": "F3", "t": "Last spring I ran my first half marathon. A lot of my running friends are obsessed with their times, and I do understand the appeal."},
+        {"v": "F3", "t": "I finished in two hours and twenty-something minutes, and someone asked if I was disappointed. I genuinely wasn't. I'd never even run for a bus before."},
+        {"v": "F3", "t": "I made mistakes, of course. I bought cheap trainers at first and paid for it with sore knees, and I did too much too soon, which cost me six weeks with an injury."},
+        {"v": "F3", "t": "So if you're thinking of starting, be patient, buy decent shoes, and don't compare yourself with the twenty-five-year-olds flying past you in the park."},
+        {"v": "F3", "t": "Will I do a full marathon? People keep asking."},
+        {"v": "F3", "t": "Maybe one day, but I'm in no hurry. I'm enjoying where I am."}
+      ],
+      "items": [
+        {"stem": "What does she value most about running?",
+         "options": ["the benefits to her health", "having time to herself", "improving her times"],
+         "answer": 1,
+         "explain": "Lo que más echaría de menos es «the time in my own head»: cuarenta minutos sin móvil ni nadie que la necesite. La salud es lo que «people assume», y los tiempos obsesionan a sus amigos, no a ella."},
+        {"stem": "What is her overall attitude to her running?",
+         "options": ["She is relaxed about how well she performs.", "She regrets not starting when she was younger.", "She's enjoying it, but wants to run a full marathon soon."],
+         "answer": 0,
+         "explain": "Su tiempo no la decepcionó («I genuinely wasn't») y no se compara con los jóvenes. Disfruta, sí, pero del maratón dice «Maybe one day, but I'm in no hurry»: no tiene prisa por hacerlo. De empezar tarde dice «there's no point dwelling on it», así que no hay arrepentimiento."}
+      ]
+    }
+  ]
+}

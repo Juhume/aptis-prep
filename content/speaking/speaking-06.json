@@ -1,0 +1,54 @@
+{
+  "id": "speaking-06",
+  "title": "Speaking 6",
+  "p1": {
+    "questions": [
+      "What do you usually do on weekday mornings before work?",
+      "How often do you use public transport, and what for?",
+      "What kind of music do you listen to most?"
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s06-p2.jpg",
+      "alt": "People working on laptops in a busy coworking space",
+      "desc": "An open-plan coworking space with an industrial-style ceiling of exposed pipes and large round white lamps hanging down. About fifteen young adults, men and women in smart-casual clothes, sit at long shared wooden desks, most of them working on laptops. In the foreground a man in a checked shirt looks at his screen; on the right another young man in a checked shirt types on his laptop. A few people in the middle are chatting to each other. On the desks there are red mugs, cables, plug sockets, papers and some green plants. The back wall is cream with large hexagon-shaped openings lined in coral red, and there is a reception desk with plants on the left. The atmosphere is busy but calm, like a modern office shared by people from different companies."
+    },
+    "questions": [
+      "Describe this picture.",
+      "Tell me about the place where you usually work or study.",
+      "Why do you think shared workspaces like this are becoming popular?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s06-p3a.jpg",
+        "alt": "Shop assistant behind the counter of a small traditional grocer's",
+        "desc": "The inside of a small, traditional grocer's shop. Dark wooden shelves go from the floor to the ceiling and are packed with tins of tea, jars, boxes of biscuits and coffee. A man with short hair, in a white short-sleeved shirt and black trousers, stands behind the long wooden counter on the left, putting something into a small plastic bag. Further along, a woman with dark hair is partly visible behind the counter next to an old-fashioned set of scales and a till. In the foreground there are open cardboard boxes of coffee and display trays full of packets of biscuits and jars of jam and honey. The shop is crowded with products and has a cosy, old-fashioned feel; there are no other customers in the picture."
+      },
+      {
+        "src": "img/speaking/s06-p3b.jpg",
+        "alt": "A huge modern shopping centre with several floors",
+        "desc": "The inside of a huge modern shopping centre, seen from an upper floor. It has several levels connected by escalators and walkways, a long glass roof supported by metal beams, and bright artificial lighting. On the left there are shops and a bar with people sitting at it on the upper level; on the right there is a large food court with many tables and chairs and illuminated signs. On the lower floor, shoppers walk across a shiny stone floor, some of them pushing pushchairs. There are screens, signs and arrows everywhere. The space is very large, bright, busy and impersonal."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "How is the experience of shopping different in these two places?",
+      "Do you think small independent shops will survive in the future? Why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s06-p4.jpg",
+      "alt": "Runners taking part in a city marathon",
+      "desc": "A city marathon on a street lined with old brick buildings with white doors and windows. A large crowd of runners of different ages, both men and women, run towards the camera in sports clothes with race numbers pinned to their shirts. Some shirts have the runners' names printed on them, such as 'Richard' and 'Claire', and an older man on the left wears a blue and yellow top with 'Sweden' on it. Many runners wear charity T-shirts. Most of them look focused and determined, and a few are smiling. The runners are close together, so it seems to be near the start of the race."
+    },
+    "questions": [
+      "Tell me about a time when you took part in a competition or a race.",
+      "How did you feel about the result, and what did you learn from it?",
+      "Some people say modern society is too competitive. What are the advantages and disadvantages of this?"
+    ]
+  }
+}

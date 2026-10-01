@@ -1,0 +1,54 @@
+{
+  "id": "speaking-05",
+  "title": "Speaking 5",
+  "p1": {
+    "questions": [
+      "What do you usually do when you meet your friends?",
+      "Please tell me about your last weekend.",
+      "What would you change about the area where you live?"
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s05-p2.jpg",
+      "alt": "Four people jogging together along a path in a park",
+      "desc": "Four adults are jogging along a narrow paved path in a park on a grey winter day. At the front there is a woman in a bright blue running jacket, black leggings and gloves; behind her are a man in a navy top and a woolly hat, a young woman in a light blue jacket and an older woman with sunglasses who has tied a sweater round her waist. The path curves between leafless bushes on the left and a green, grassy slope with trees on the right. They seem to be running together as a group, at an easy pace."
+    },
+    "questions": [
+      "Describe this picture.",
+      "Tell me about the exercise you do in a typical week.",
+      "Why do some people prefer exercising outdoors to going to a gym?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s05-p3a.jpg",
+        "alt": "A busy outdoor market stall full of fresh fruit",
+        "desc": "A big outdoor fruit and vegetable market under a covered roof in a European city. In the foreground there are wooden boxes full of oranges with leaves, green grapes, bananas, pineapples, pears and other fruit, with handwritten price signs in Italian. Behind the stall a stallholder is using a scale, and many customers in winter coats are waiting and shopping. There are more stalls with vegetables and a white van in the background. It is colourful, crowded and busy."
+      },
+      {
+        "src": "img/speaking/s05-p3b.jpg",
+        "alt": "Shoppers with trolleys in a supermarket aisle",
+        "desc": "A long, brightly lit aisle in a large modern supermarket. Tall shelves on both sides are full of tins, jars, packets of baby food, toiletries and other products. In the foreground a woman in a black coat and jeans is reaching up to take something from a high shelf. Further down the aisle several other shoppers are pushing metal trolleys, and a small child is sitting in one of them. A sign hanging from the ceiling shows the aisle number, 5, and the products in it. The floor is shiny and clean."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "What are the advantages of shopping at a market and at a supermarket?",
+      "Where do you prefer to do your food shopping, and why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s05-p4.jpg",
+      "alt": "Young people at a party all looking at their phones",
+      "desc": "Five young adults are standing around a small round table with a yellow tablecloth and a pot of orange flowers, at a party or social event in a large room. All five, four young women in party clothes and a young man in a dark suit and tie, are looking down at their own smartphones and typing with their thumbs. Nobody is talking to anyone else or looking at each other. Behind them there are windows, wooden chairs and spotlights on the ceiling."
+    },
+    "questions": [
+      "Tell me about a time when technology helped you keep in touch with someone.",
+      "How did you feel about communicating that way rather than face to face?",
+      "Do you think smartphones have made people's relationships better or worse? Why?"
+    ]
+  }
+}

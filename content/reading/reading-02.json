@@ -1,0 +1,172 @@
+{
+ "id": "reading-02",
+ "title": "Reading 2",
+ "p1": {
+  "intro": "Read the note from Jess to her flatmate Leo.",
+  "text": "Hi Leo,\nI'm going to the market after work. I want to {0} a cake for Anna, so I need eggs. The strawberries there are always sweet and {1}. Do you {2} anything? Please {3} the kitchen table before I get back. I'll be {4} at about six.\nJess",
+  "gaps": [
+   {
+    "options": [
+     "make",
+     "do",
+     "put"
+    ],
+    "answer": 0,
+    "explain": "«Make a cake» = hacer un pastel. «Do» es el calco de «hacer», pero con comida que se prepara se usa «make»; «put a cake for Anna» (poner) no tiene sentido."
+   },
+   {
+    "options": [
+     "hungry",
+     "fast",
+     "fresh"
+    ],
+    "answer": 2,
+    "explain": "Las fresas pueden ser «sweet and fresh» (dulces y frescas). «Hungry» (con hambre) es para personas o animales y «fast» (rápido) no describe una fruta."
+   },
+   {
+    "options": [
+     "go",
+     "come",
+     "need"
+    ],
+    "answer": 2,
+    "explain": "«Do you need anything?» = ¿necesitas algo? «Go» y «come» son verbos de movimiento y no pueden llevar «anything» como complemento directo."
+   },
+   {
+    "options": [
+     "sit",
+     "clean",
+     "cook"
+    ],
+    "answer": 1,
+    "explain": "«Clean the kitchen table» = limpiar la mesa de la cocina. «Sit» no lleva complemento directo (sería «sit at the table») y «cook the table» (cocinar la mesa) es absurdo."
+   },
+   {
+    "options": [
+     "house",
+     "home",
+     "near"
+    ],
+    "answer": 1,
+    "explain": "«I'll be home» = estaré en casa, sin «at» ni artículo. «House» es el edificio y necesitaría «at the house»; «near» exige un lugar detrás («near the park»)."
+   }
+  ]
+ },
+ "p2": [
+  {
+   "title": "A free Saturday run",
+   "first": "Every Saturday at nine o'clock, hundreds of people meet in Riverside Park for a free five-kilometre run.",
+   "sentences": [
+    "The event was started two years ago by a local nurse, Karen Hughes, who wanted her neighbours to be more active.",
+    "On the first morning, only twelve people came, and most of them were her friends.",
+    "Since then, that number has grown almost every week.",
+    "As a result, Karen now needs about twenty volunteers to help her every Saturday.",
+    "These helpers give out water, show runners the way and record everyone's finishing time."
+   ],
+   "explain": "«The event» (2.ª) retoma la carrera de la frase inicial y presenta a Karen Hughes; «her friends» (3.ª) solo se entiende después. «That number» (4.ª) se refiere a «twelve people». «As a result» (5.ª) es la consecuencia de ese crecimiento, y «These helpers» (6.ª) recoge «volunteers»."
+  },
+  {
+   "title": "A street without cars",
+   "first": "Last spring, the city council closed King Street to cars for a three-month trial.",
+   "sentences": [
+    "At first, many shop owners were unhappy about this decision.",
+    "They believed that fewer drivers would mean fewer customers.",
+    "However, by the end of the summer, exactly the opposite had happened.",
+    "With more space for walking and outdoor cafés, the street became busier than ever, and sales went up by fifteen per cent.",
+    "Because of this success, the council has now decided to make the change permanent."
+   ],
+   "explain": "«This decision» (2.ª) es el cierre de King Street. «They» (3.ª) son los comerciantes, y su temor a perder clientes es lo que hace posible «the opposite» (4.ª). La 5.ª describe ese resultado contrario, y «this success» y «the change» (6.ª) lo resumen para cerrar el texto."
+  }
+ ],
+ "p3": {
+  "topic": "Getting to work",
+  "instr": "Four people give their opinions about how they travel to work. Read the texts and answer the questions.",
+  "people": [
+   {
+    "name": "Daniel",
+    "text": "I live in a small village, and the nearest station is twelve miles away. There's a bus, but it only runs twice a day, so I drive to work whether I like it or not. My brother reads novels on the train every morning, and I'd love to do the same. Instead, I spend an hour each way staring at other cars. Fuel isn't getting any cheaper either, but I simply don't have an alternative."
+   },
+   {
+    "name": "Priya",
+    "text": "I used to get the bus to the office, but it was late so often that I finally bought a bike last year. It's the best decision I've made in ages. I'm fitter than I've ever been, and it costs me nothing. My only worry is the big roundabout near the hospital, where drivers simply don't see cyclists. The council keeps promising a separate lane there, but nothing has happened yet."
+   },
+   {
+    "name": "Mark",
+    "text": "I take the train, and I won't pretend it's cheap: my annual ticket costs more than my summer holiday. Even so, I'd never go back to driving. On the train I can answer emails, plan my meetings and sometimes even finish a report before I arrive. Yes, there are delays now and then, and the odd cancellation, but sitting in a traffic jam was far more stressful, and I couldn't do anything useful there."
+   },
+   {
+    "name": "Lucy",
+    "text": "Since my company introduced hybrid working, I only go into the office twice a week. Honestly, the best journey is the one you don't have to make. On my office days I walk home along the river – it takes about forty minutes – and by the time I reach my door, I've completely forgotten about work. I do miss chatting to colleagues on the other days, but I certainly don't miss crowded trains."
+   }
+  ],
+  "items": [
+   {
+    "statement": "Who makes good use of their journey to get work done?",
+    "answer": 2,
+    "explain": "Mark contesta correos, planifica reuniones e incluso termina informes en el tren. Daniel querría leer en el tren como su hermano, pero no puede, y el paseo de Lucy sirve justo para desconectar del trabajo."
+   },
+   {
+    "statement": "Who feels they have no real choice about how they get to work?",
+    "answer": 0,
+    "explain": "Daniel conduce «whether I like it or not» porque el autobús solo pasa dos veces al día y no tiene alternativa. Lucy trabaja desde casa por decisión de su empresa, pero ir andando sí lo ha elegido ella."
+   },
+   {
+    "statement": "Who thinks that not having to travel at all is ideal?",
+    "answer": 3,
+    "explain": "Lucy dice que «the best journey is the one you don't have to make»: el mejor trayecto es el que no se hace. Nadie más valora el no desplazarse."
+   },
+   {
+    "statement": "Who changed their way of travelling because of a service they could not rely on?",
+    "answer": 1,
+    "explain": "Priya dejó el autobús porque llegaba tarde muy a menudo y se compró una bici. Mark menciona retrasos y cancelaciones del tren, pero no cambió por eso: dejó el coche por los atascos."
+   },
+   {
+    "statement": "Who believes that the expense of their journey is justified?",
+    "answer": 2,
+    "explain": "Mark admite que su abono anual cuesta más que sus vacaciones, pero no volvería al coche. Daniel también se queja del precio del combustible, pero no dice que merezca la pena: simplemente no tiene otra opción."
+   },
+   {
+    "statement": "Who says the way they travel helps them to switch off from their job?",
+    "answer": 3,
+    "explain": "Lucy vuelve andando junto al río y al llegar a casa ya se ha olvidado del trabajo. Mark hace lo contrario: usa el trayecto para trabajar."
+   },
+   {
+    "statement": "Who would like the local authorities to make part of their route safer?",
+    "answer": 1,
+    "explain": "Priya cuenta que en una rotonda los conductores no ven a los ciclistas y que el ayuntamiento promete un carril separado que no llega. Daniel se queja de su trayecto, pero no de su seguridad."
+   }
+  ]
+ },
+ "p4": {
+  "title": "The trolley that changed shopping",
+  "paragraphs": [
+   "Few things in a supermarket receive less attention than the trolley. We grab one at the entrance, fill it, empty it at the till and abandon it in the car park without a second thought. Yet this simple metal frame on four wheels changed the way millions of people buy their food, and its creation involved a folding chair, a suspicious public and some very clever psychology. The tale begins not in Britain but in Oklahoma, in the middle of the Great Depression, when shop owners were desperate for any trick that might persuade customers to spend a little more.",
+   "Sylvan Goldman owned a chain of grocery stores in Oklahoma City. Watching his customers one day in 1936, he noticed something that worried him. Shoppers used small wire baskets, and as soon as a basket became full or uncomfortably heavy, they stopped choosing new products and headed for the checkout. During the Depression, every extra tin of soup mattered. In other words, the amount they purchased depended not on what they wanted or could afford, but on what they could physically manage to carry. If he could overcome that, Goldman realised, every customer might leave with considerably more in their bags.",
+   "The solution came to him late one evening as he sat at his desk, looking at an ordinary folding chair. What if the seat were raised, a basket placed on it, a second basket fixed underneath, and wheels attached to the legs? Together with a mechanic called Fred Young, he spent months experimenting with metal frames until the design was strong enough to carry a full load without collapsing. Like the chair that had given him the idea, the frame could be folded flat when it was not needed. In June 1937, the first of these folding trolleys appeared in his stores, neatly lined up by the entrance and ready for use.",
+   "To Goldman's dismay, almost nobody touched them. Men felt that pushing one made them look weak, while many women said they had pushed quite enough prams in their lives and had no wish to push another. Others simply did not trust a strange metal contraption that they had never seen before. Day after day, the trolleys stood by the door, while customers walked past carrying baskets exactly as before. The invention that was supposed to transform shopping seemed destined to become an expensive failure, and Goldman began to wonder whether he had misjudged his customers completely.",
+   "His response was a piece of early marketing genius. He hired models – men and women of different ages – to walk around his stores pushing the trolleys and filling them with groceries, as if they were ordinary customers. He also placed a greeter at the entrance whose job was to offer each new arrival a trolley. Seeing apparently normal shoppers using them, real customers soon followed. Within a few weeks the trolleys had gone from embarrassing novelty to everyday necessity, and Goldman had to employ extra staff simply to collect them from the aisles and the car park.",
+   "The early trolleys had one serious drawback: they took up a great deal of room. Even when folded, dozens of them filled the front of a store. The fix came in 1946 from Orla Watson, an inventor in Kansas City, who designed a trolley with a hinged back panel that swung forward. This allowed one trolley to slide neatly into the one in front, so that a long line of them occupied hardly more space than a single unit. Goldman's company soon began making trolleys that worked in the same way, and the nesting design is still used in supermarkets around the world.",
+   "The influence of Goldman's invention went far beyond convenience. Because customers could now buy much more in a single visit, stores grew larger, aisles became wider and car parks became essential. The weekly shop, in which a family stocks up on everything at once, became normal in many countries. Over the decades the trolleys themselves have also grown, and it is often claimed that a bigger trolley encourages us to put more into it. Today they come with coin locks, child seats and even wheels that lock automatically at the edge of the car park – but the basic design has barely changed since the 1940s."
+  ],
+  "headings": [
+   "Rejected by the very people it was meant to help",
+   "An everyday item with a surprising past",
+   "A clever answer to a storage headache",
+   "Why tired arms were bad for business",
+   "A baby's pram provides the original design",
+   "How one idea reshaped the modern supermarket",
+   "Paying actors to set an example",
+   "An idea sparked by an ordinary folding chair"
+  ],
+  "answers": [
+   1,
+   3,
+   7,
+   0,
+   6,
+   2,
+   5
+  ],
+  "explain": "1: presenta el carrito como un objeto cotidiano en el que nadie se fija, pero con una historia sorprendente. 2: los clientes dejaban de comprar cuando ya no podían cargar más (brazos cansados = menos ventas). 3: la idea sale de una silla plegable de su despacho. 4: los hombres y las mujeres, los destinatarios del invento, lo rechazaron. 5: contrató a modelos que fingían comprar para dar ejemplo. 6: el carrito que encaja en el de delante resuelve el problema del espacio. 7: cambió el tamaño de las tiendas, los aparcamientos y la compra semanal. Sobra «A baby's pram provides the original design»: los cochecitos de bebé solo aparecen en el párrafo 4 como excusa de las clientas; el diseño salió de una silla, no de un cochecito."
+ }
+}

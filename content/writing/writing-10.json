@@ -1,0 +1,41 @@
+{
+  "id": "writing-10",
+  "title": "Community choir",
+  "p1": {
+    "context": "You want to join a community choir. You have 5 messages from a member of the choir. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "What kind of music do you like?",
+      "Can you play a musical instrument?",
+      "Who is your favourite singer?",
+      "When do you listen to music?",
+      "How did you hear about our choir?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the choir. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us about your experience of singing or playing music."
+  },
+  "p3": {
+    "context": "You are a member of the choir. You are talking to three other members in the choir chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Abigail",
+        "text": "Should music be a compulsory subject at school until 16? I think it helps children with everything else. What's your view?"
+      },
+      {
+        "who": "Ryan",
+        "text": "What's the best concert or live music event you've ever been to? What made it so special?"
+      },
+      {
+        "who": "Mei",
+        "text": "We'd like to learn a traditional song from your country for our summer concert. Can you suggest one and tell us what it's about?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the choir director",
+    "message": "Dear singers,\nI'm delighted to tell you that we have been invited to take part in the National Community Choir Competition in Cardiff on Saturday 22 May. To prepare, we will have extra rehearsals every Sunday afternoon from March. Each member will need to pay £120 for the coach and one night in a hotel. Please let me know by 15 February if you can come.\nWith best wishes,\nSimon Grant, Choir Director",
+    "informal": "Write an email to your friend in the choir. Write about your feelings and whether you are going to take part. Write 40-50 words.",
+    "formal": "Write an email to the choir director. Write about your feelings and suggest ways to help members who cannot pay the full cost. Write 120-150 words."
+  }
+}

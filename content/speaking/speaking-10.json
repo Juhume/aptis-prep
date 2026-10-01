@@ -1,0 +1,54 @@
+{
+  "id": "speaking-10",
+  "title": "Speaking 10",
+  "p1": {
+    "questions": [
+      "What are your neighbours like?",
+      "What was the last thing you bought for yourself?",
+      "How do you practise your English in your free time?"
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s10-p2.jpg",
+      "alt": "Two young men repairing a bicycle on the street",
+      "desc": "Two young men in matching mustard-yellow hooded sweatshirts are repairing a white bicycle on a wide pavement in a town. The bicycle is upside down, resting on its seat and handlebars. One man kneels and works on the back wheel and the chain, while the other, who wears glasses, crouches behind the bike holding the wheel. A loose bicycle wheel lies on the ground on the left. Behind them there is a road with green and white bollards, traffic signs, a cycle lane, parked cars and blocks of flats with balconies and palm trees, and a woman is walking along the pavement in the distance. It is a cloudy day."
+    },
+    "questions": [
+      "Describe this picture.",
+      "Tell me about a time when you had to fix something yourself.",
+      "Why do you think fewer people repair things nowadays?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s10-p3a.jpg",
+        "alt": "Amateur footballers during a match",
+        "desc": "Three adult men are playing in an amateur football match on an artificial grass pitch on a sunny winter afternoon. Two players wear red shirts, red shorts and red socks, and one player from the other team wears a yellow and black shirt with black shorts. The two players on the left run side by side, competing for position, and all three are looking in the same direction, towards the ball, which cannot be seen. Behind the pitch there is a tall metal fence and a building with a brick wall."
+      },
+      {
+        "src": "img/speaking/s10-p3b.jpg",
+        "alt": "A woman jogging alone in a park",
+        "desc": "A young woman is jogging alone along a path through a sunny park. She has her hair tied back and wears a white T-shirt, dark running shorts with pink edges and pink trainers. She has a mobile phone in an armband and earphones in her ears. Behind her there is a grassy hill with a few trees, and in the distance two people are sitting on the grass next to their bicycles."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "What different skills do you need for each of these sports?",
+      "Which kind of sport teaches people more useful skills for life? Why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s10-p4.jpg",
+      "alt": "Graduates throwing their caps in the air",
+      "desc": "A large group of university graduates in black gowns with blue trim are celebrating by throwing their graduation caps into the air. They are standing on steps in front of a magnificent old Gothic building with statues and tall arched windows in a big historic square. In front of them, photographers are taking pictures, and there are loudspeakers on the ground, a flag on the left and a big screen showing the ceremony. It is a sunny day and the graduates look happy and excited."
+    },
+    "questions": [
+      "Tell me about a time when you achieved something you were proud of.",
+      "How do you feel when you fail at something that is important to you?",
+      "Do you think society today puts too much pressure on people to be successful? Why?"
+    ]
+  }
+}

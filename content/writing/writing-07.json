@@ -1,0 +1,41 @@
+{
+  "id": "writing-07",
+  "title": "Film society",
+  "p1": {
+    "context": "You want to join a film society. You have 5 messages from a member of the society. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "What kind of films do you like?",
+      "How often do you go to the cinema?",
+      "Who do you usually watch films with?",
+      "What was the last film you saw?",
+      "What do you like to eat at the cinema?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the film society. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us what films you would like the society to show this year and why."
+  },
+  "p3": {
+    "context": "You are a member of the film society. You are talking to three other members in the society's chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Isabel",
+        "text": "Do you think streaming services like Netflix will kill the cinema? Or will people always want to go out to watch films?"
+      },
+      {
+        "who": "Kwame",
+        "text": "What's the first film you remember seeing at the cinema? Who were you with, and how did you feel?"
+      },
+      {
+        "who": "Rosie",
+        "text": "We're planning a world cinema month in the spring. Which film from your country should we show, and why would our members enjoy it?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the society president",
+    "message": "Dear members,\nThe Regent Arts Centre, where we show our films, will close from 11 January to 30 April for a complete refurbishment. During this time, our screenings will move to St Mark's Church Hall on Park Road. The hall has a smaller screen and only 60 seats, so we will show a film every two weeks instead of every week. The annual membership fee will stay at £45.\nRegards,\nDavid Lowe, President",
+    "informal": "Write an email to your friend in the society. Write about your feelings and what you think of the new arrangements. Write 40-50 words.",
+    "formal": "Write an email to the president of the society. Write about your feelings and what you think the society should do during the refurbishment. Write 120-150 words."
+  }
+}

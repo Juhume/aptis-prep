@@ -1,0 +1,526 @@
+{
+  "id": "core-09",
+  "title": "Core 9",
+  "grammar": [
+    {
+      "stem": "Look! The children ___ in the garden.",
+      "options": [
+        "plays",
+        "play",
+        "are playing"
+      ],
+      "answer": 2,
+      "explain": "«Look!» indica que la acción ocurre ahora mismo, así que va presente continuo: «are playing». El presente simple es para hábitos.",
+      "topic": "present continuous",
+      "level": "A1"
+    },
+    {
+      "stem": "My sister is ___ than me.",
+      "options": [
+        "more tall",
+        "taller",
+        "tallest"
+      ],
+      "answer": 1,
+      "explain": "Los adjetivos cortos forman el comparativo con -er: «taller than». «More tall» es el calco de «más alta» y «tallest» es superlativo.",
+      "topic": "comparatives",
+      "level": "A1"
+    },
+    {
+      "stem": "I ___ at home last night; I was too tired to go out.",
+      "options": [
+        "was stay",
+        "stayed",
+        "stay"
+      ],
+      "answer": 1,
+      "explain": "«Last night» pide past simple: «stayed». «Stay» es presente y «was stay» mezcla «be» con un verbo normal.",
+      "topic": "past simple",
+      "level": "A1"
+    },
+    {
+      "stem": "___ touch the oven; it's very hot!",
+      "options": [
+        "Don't",
+        "Not",
+        "No"
+      ],
+      "answer": 0,
+      "explain": "El imperativo negativo se forma con «Don't» + verbo. «No touch» es el calco de «¡No toques!».",
+      "topic": "negative imperative",
+      "level": "A1"
+    },
+    {
+      "stem": "Have you ___ been to Scotland?",
+      "options": [
+        "still",
+        "ever",
+        "yet"
+      ],
+      "answer": 1,
+      "explain": "Para preguntar por experiencias en toda la vida se usa «ever» (= alguna vez). «Yet» va al final de la pregunta y «still» no se usa así con el present perfect.",
+      "topic": "present perfect: ever",
+      "level": "A2"
+    },
+    {
+      "stem": "There were too ___ people at the concert, so we left.",
+      "options": [
+        "lot",
+        "much",
+        "many"
+      ],
+      "answer": 2,
+      "explain": "«People» es contable en plural, así que va «too many». «Too much» es para incontables y «too lot» no existe.",
+      "topic": "too many / too much",
+      "level": "A2"
+    },
+    {
+      "stem": "I usually ___ breakfast at home, but today I'm eating at work.",
+      "options": [
+        "am having",
+        "have",
+        "having"
+      ],
+      "answer": 1,
+      "explain": "Con «usually» (hábito) se usa presente simple: «I usually have». El presente continuo de la segunda parte es para lo que pasa hoy.",
+      "topic": "present simple vs continuous",
+      "level": "A2"
+    },
+    {
+      "stem": "A: Would you like some more cake?\nB: No, thanks. I've had ___.",
+      "options": [
+        "enough",
+        "too",
+        "many"
+      ],
+      "answer": 0,
+      "explain": "«Enough» puede ir solo, como pronombre (= suficiente). «Too» necesita un adjetivo o «much» detrás y «many» no va con «cake», que aquí es incontable.",
+      "topic": "enough (pronoun)",
+      "level": "A2"
+    },
+    {
+      "stem": "You ___ eat more fruit and vegetables.",
+      "options": [
+        "should to",
+        "ought",
+        "should"
+      ],
+      "answer": 2,
+      "explain": "Para aconsejar se usa «should» + infinitivo sin «to». «Ought» sí necesita «to» («ought to eat»).",
+      "topic": "should (advice)",
+      "level": "A2"
+    },
+    {
+      "stem": "I'm not very good ___ remembering names.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "answer": 0,
+      "explain": "«Good at» es la preposición fija para hablar de habilidades. «Good in» es el calco de «bueno en».",
+      "topic": "adjective + preposition",
+      "level": "A2"
+    },
+    {
+      "stem": "How long ___ for this company? Since 2019?",
+      "options": [
+        "do you work",
+        "you have worked",
+        "have you worked"
+      ],
+      "answer": 2,
+      "explain": "Para preguntar cuánto dura algo hasta ahora se usa present perfect con inversión: «How long have you worked». «How long do you work» es el calco de «¿cuánto tiempo llevas…?» y la tercera opción no invierte.",
+      "topic": "present perfect: how long",
+      "level": "B1"
+    },
+    {
+      "stem": "My bike ___ from outside the gym! I'll have to walk home.",
+      "options": [
+        "has been stolen",
+        "has stolen",
+        "stole"
+      ],
+      "answer": 0,
+      "explain": "La bici recibe la acción y el resultado afecta al presente, así que va pasiva en present perfect: «has been stolen». «Has stolen» y «stole» son activas: la bici no robó nada.",
+      "topic": "present perfect passive",
+      "level": "B1"
+    },
+    {
+      "stem": "___ has risen sharply in the last two years.",
+      "options": [
+        "An unemployment",
+        "The unemployment",
+        "Unemployment"
+      ],
+      "answer": 2,
+      "explain": "Los sustantivos abstractos en sentido general van sin artículo: «Unemployment has risen». En español decimos «el paro», pero en inglés «the» sobra.",
+      "topic": "articles: abstract nouns",
+      "level": "B1"
+    },
+    {
+      "stem": "He asked me ___ I could help him move house.",
+      "options": [
+        "that",
+        "what",
+        "if"
+      ],
+      "answer": 2,
+      "explain": "Las preguntas de sí o no en estilo indirecto se introducen con «if» o «whether». «That» introduce afirmaciones y «what» pide una información concreta.",
+      "topic": "reported yes/no questions",
+      "level": "B1"
+    },
+    {
+      "stem": "I'll lend you my car ___ you drive carefully.",
+      "options": [
+        "unless",
+        "provided",
+        "otherwise"
+      ],
+      "answer": 1,
+      "explain": "«Provided (that)» = siempre que, con la condición de que. Con «unless» el sentido sería el contrario (te lo presto si NO conduces con cuidado) y «otherwise» no introduce condiciones.",
+      "topic": "provided (that)",
+      "level": "B1"
+    },
+    {
+      "stem": "A: Shall we take a taxi?\nB: I'd rather ___. It's a lovely evening.",
+      "options": [
+        "to walk",
+        "walk",
+        "walking"
+      ],
+      "answer": 1,
+      "explain": "«Would rather» va seguido de infinitivo sin «to»: «I'd rather walk». Es distinto de «prefer», que sí admite «to» o -ing.",
+      "topic": "would rather + infinitive",
+      "level": "B1"
+    },
+    {
+      "stem": "Sorry, I didn't mean ___ you.",
+      "options": [
+        "to upset",
+        "upsetting",
+        "upset"
+      ],
+      "answer": 0,
+      "explain": "«Mean to + infinitivo» = tener intención de: «I didn't mean to upset you». «Mean + -ing» significa «implicar», que aquí no tiene sentido.",
+      "topic": "mean + to / -ing",
+      "level": "B1"
+    },
+    {
+      "stem": "Book your tickets early; ___ you won't get a seat.",
+      "options": [
+        "unless",
+        "otherwise",
+        "although"
+      ],
+      "answer": 1,
+      "explain": "«Otherwise» = si no, de lo contrario, y une dos ideas completas. «Unless» necesitaría una condición («unless you book early») y «although» expresa contraste.",
+      "topic": "otherwise",
+      "level": "B2"
+    },
+    {
+      "stem": "The painting is said ___ worth over a million euros.",
+      "options": [
+        "to be",
+        "that is",
+        "being"
+      ],
+      "answer": 0,
+      "explain": "La pasiva de opinión «is said» va seguida de infinitivo: «is said to be». «That» solo funciona con la estructura impersonal «It is said that the painting is…».",
+      "topic": "passive reporting verbs",
+      "level": "B2"
+    },
+    {
+      "stem": "This time tomorrow, I ___ on a beach in Crete.",
+      "options": [
+        "will be lying",
+        "would lie",
+        "will lie"
+      ],
+      "answer": 0,
+      "explain": "Para una acción en curso en un momento concreto del futuro se usa future continuous: «will be lying». «Will lie» presenta la acción como un hecho puntual, no en desarrollo.",
+      "topic": "future continuous",
+      "level": "B2"
+    },
+    {
+      "stem": "The colleague ___ I shared an office has just retired.",
+      "options": [
+        "whom",
+        "with whom",
+        "with who"
+      ],
+      "answer": 1,
+      "explain": "Cuando la preposición va delante del relativo se usa «whom» para personas: «with whom». «With who» no es correcto y sin «with» falta la preposición de «share an office with».",
+      "topic": "relative clauses: preposition + whom",
+      "level": "B2"
+    },
+    {
+      "stem": "She is responsible ___ training all the new staff.",
+      "options": [
+        "to",
+        "of",
+        "for"
+      ],
+      "answer": 2,
+      "explain": "«Responsible for» es la preposición fija. «Responsible of» es el calco de «responsable de».",
+      "topic": "dependent prepositions: responsible for",
+      "level": "B2"
+    },
+    {
+      "stem": "A: I wish I ___ that email to my boss.\nB: Yes, it wasn't your best idea.",
+      "options": [
+        "hadn't sent",
+        "didn't send",
+        "wouldn't send"
+      ],
+      "answer": 0,
+      "explain": "Para lamentar algo del pasado se usa «wish» + past perfect: «I wish I hadn't sent». «Didn't send» expresaría un deseo sobre el presente.",
+      "topic": "wish + past perfect",
+      "level": "B2"
+    },
+    {
+      "stem": "___ in 1902, the theatre is one of the oldest in the city.",
+      "options": [
+        "Built",
+        "Having built",
+        "Building"
+      ],
+      "answer": 0,
+      "explain": "El teatro recibe la acción (fue construido), así que la oración de participio es pasiva: «Built in 1902». «Building» y «Having built» son activas: el teatro no construyó nada.",
+      "topic": "participle clauses (passive)",
+      "level": "B2"
+    },
+    {
+      "stem": "Little ___ that he was about to become famous.",
+      "options": [
+        "he knew",
+        "knew he",
+        "did he know"
+      ],
+      "answer": 2,
+      "explain": "«Little» al principio de la frase (= no tenía ni idea) obliga a invertir con auxiliar: «Little did he know». Sin inversión o sin «did» es incorrecto.",
+      "topic": "inversion: little did",
+      "level": "C1"
+    }
+  ],
+  "vocab": [
+    {
+      "kind": "synonym",
+      "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+      "example": "big = large",
+      "bank": [
+        "arrive",
+        "leave",
+        "fail",
+        "lose",
+        "try",
+        "hurt",
+        "collect",
+        "help",
+        "buy",
+        "sell"
+      ],
+      "items": [
+        {
+          "prompt": "purchase",
+          "answer": "buy",
+          "explain": "«Purchase» es la forma formal de «buy» (comprar). «Sell» (vender) es justo lo contrario."
+        },
+        {
+          "prompt": "depart",
+          "answer": "leave",
+          "explain": "«Depart» = salir, marcharse (un tren, un avión, una persona): «leave». «Arrive» (llegar) es lo contrario."
+        },
+        {
+          "prompt": "attempt",
+          "answer": "try",
+          "explain": "«Attempt» = intentar, igual que «try». «Fail» (fracasar) es lo que puede pasar después del intento, no el intento en sí."
+        },
+        {
+          "prompt": "gather",
+          "answer": "collect",
+          "explain": "«Gather» = reunir, juntar cosas o personas, como «collect». «Lose» (perder) no tiene ese significado."
+        },
+        {
+          "prompt": "assist",
+          "answer": "help",
+          "explain": "«Assist» = ayudar (registro formal): «help». Es un falso amigo: «asistir a clase» se dice «attend»; y «hurt» (hacer daño) no tiene nada que ver."
+        }
+      ]
+    },
+    {
+      "kind": "definition",
+      "instr": "Complete each definition using a word from the drop-down list.",
+      "bank": [
+        "remind.",
+        "reduce.",
+        "refuse.",
+        "replace.",
+        "regret.",
+        "rescue.",
+        "recover.",
+        "reveal.",
+        "remove.",
+        "rent."
+      ],
+      "items": [
+        {
+          "prompt": "To make something smaller in size or amount is to",
+          "answer": "reduce.",
+          "explain": "«Reduce» = reducir, hacer algo más pequeño o en menor cantidad. «Remove» es quitar algo de un sitio, no hacerlo más pequeño."
+        },
+        {
+          "prompt": "To say that you will not do what someone has asked you to do is to",
+          "answer": "refuse.",
+          "explain": "«Refuse» = negarse a hacer algo. «Remind» (recordarle algo a alguien) no tiene nada que ver con decir que no."
+        },
+        {
+          "prompt": "To save someone from a dangerous situation is to",
+          "answer": "rescue.",
+          "explain": "«Rescue» = rescatar, salvar a alguien de un peligro. «Recover» es recuperarse (de una enfermedad) o recuperar algo perdido."
+        },
+        {
+          "prompt": "To show something that was hidden or secret is to",
+          "answer": "reveal.",
+          "explain": "«Reveal» = revelar, dejar ver algo oculto o contar un secreto. «Replace» (sustituir) no tiene ese significado."
+        },
+        {
+          "prompt": "To feel sorry about something that you did or did not do is to",
+          "answer": "regret.",
+          "explain": "«Regret» = lamentar, arrepentirse de algo. «Remind» se le parece en la forma, pero significa recordarle algo a alguien."
+        }
+      ]
+    },
+    {
+      "kind": "context-b1",
+      "instr": "Complete each sentence using a word from each drop-down list.",
+      "bank": [
+        "proud",
+        "polite",
+        "practical",
+        "previous",
+        "punctual",
+        "persuasive",
+        "precise",
+        "patient",
+        "permanent",
+        "pale"
+      ],
+      "items": [
+        {
+          "prompt": "She's always ___; I've never known her to arrive late for a meeting.",
+          "answer": "punctual",
+          "explain": "«Punctual» = puntual, que nunca llega tarde. «Patient» (paciente) se le parece en la forma, pero describe a quien sabe esperar, no a quien llega a su hora."
+        },
+        {
+          "prompt": "My ___ job was in a bank, but now I work for a charity.",
+          "answer": "previous",
+          "explain": "«Previous» = anterior: el trabajo que tenía antes. «Permanent» (fijo) no encaja con el contraste «but now»."
+        },
+        {
+          "prompt": "These boots aren't very fashionable, but they're warm and ___.",
+          "answer": "practical",
+          "explain": "«Practical» = práctico, útil, frente a «fashionable» (a la moda). «Polite» (educado) solo describe a personas."
+        },
+        {
+          "prompt": "After years of short contracts, she has finally got a ___ job.",
+          "answer": "permanent",
+          "explain": "«Permanent» = fijo, indefinido: lo contrario de un contrato corto. «Previous» (anterior) no tiene sentido con «finally got»."
+        },
+        {
+          "prompt": "Her argument was so ___ that everyone in the meeting changed their mind.",
+          "answer": "persuasive",
+          "explain": "«Persuasive» = convincente; por eso todos cambian de opinión. «Precise» (preciso, exacto) no explica que la gente cambie de idea."
+        }
+      ]
+    },
+    {
+      "kind": "synonym",
+      "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+      "example": "big = large",
+      "bank": [
+        "change",
+        "charge",
+        "truck",
+        "cause",
+        "van",
+        "discount",
+        "sunrise",
+        "result",
+        "opportunity",
+        "sunset"
+      ],
+      "items": [
+        {
+          "prompt": "chance",
+          "answer": "opportunity",
+          "explain": "«Chance» y «opportunity» significan «oportunidad». Cuidado con «change» (cambio), que solo se le parece en la forma."
+        },
+        {
+          "prompt": "fee",
+          "answer": "charge",
+          "explain": "«Fee» y «charge» son lo que se cobra por un servicio (tarifa, cuota). «Discount» es justo una rebaja de ese precio."
+        },
+        {
+          "prompt": "lorry",
+          "answer": "truck",
+          "explain": "«Lorry» (británico) y «truck» (americano) son un camión. Una «van» es una furgoneta, más pequeña."
+        },
+        {
+          "prompt": "outcome",
+          "answer": "result",
+          "explain": "«Outcome» = resultado, desenlace: «result». «Cause» es lo contrario: lo que provoca el resultado."
+        },
+        {
+          "prompt": "dawn",
+          "answer": "sunrise",
+          "explain": "«Dawn» = el amanecer, cuando sale el sol: «sunrise». «Sunset» es la puesta de sol."
+        }
+      ]
+    },
+    {
+      "kind": "collocation",
+      "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+      "example": "big + house",
+      "bank": [
+        "envelope",
+        "office",
+        "lemon",
+        "crossing",
+        "brigade",
+        "violin",
+        "pencil",
+        "lag",
+        "poisoning",
+        "elbow"
+      ],
+      "items": [
+        {
+          "prompt": "fire",
+          "answer": "brigade",
+          "explain": "«Fire brigade» = los bomberos (el cuerpo). Ninguna otra palabra de la lista forma compuesto con «fire»."
+        },
+        {
+          "prompt": "box",
+          "answer": "office",
+          "explain": "«Box office» = taquilla (de un cine o teatro), y también la recaudación de una película. Ninguna otra palabra de la lista se combina con «box»."
+        },
+        {
+          "prompt": "zebra",
+          "answer": "crossing",
+          "explain": "«Zebra crossing» = paso de cebra. «Zebra» no se combina con ninguna otra palabra de la lista."
+        },
+        {
+          "prompt": "food",
+          "answer": "poisoning",
+          "explain": "«Food poisoning» = intoxicación alimentaria. Ninguna otra palabra de la lista forma compuesto con «food»."
+        },
+        {
+          "prompt": "jet",
+          "answer": "lag",
+          "explain": "«Jet lag» = el desfase horario después de un vuelo largo. Ninguna otra palabra de la lista se combina con «jet»."
+        }
+      ]
+    }
+  ]
+}

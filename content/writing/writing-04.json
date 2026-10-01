@@ -1,0 +1,41 @@
+{
+  "id": "writing-04",
+  "title": "Language exchange group",
+  "p1": {
+    "context": "You want to join a language exchange group. You have 5 messages from a member of the group. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "Which languages do you speak?",
+      "How long have you been learning English?",
+      "What do you do for a living?",
+      "Where do you like meeting friends?",
+      "Which country would you like to visit?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the language exchange group. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us why you want to practise English with other people."
+  },
+  "p3": {
+    "context": "You are a member of the language exchange group. You are talking to three other members in the group chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Chloe",
+        "text": "Hi! I still get really nervous when I speak Spanish. Can you remember a time when speaking English was difficult for you? What happened?"
+      },
+      {
+        "who": "Marek",
+        "text": "My flatmate says language apps are better than classes. I'm not so sure. What's your opinion? Which do you prefer, and why?"
+      },
+      {
+        "who": "Fiona",
+        "text": "I'm spending a weekend in your city in December. Where's a good place to meet local people and practise the language?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the group organiser",
+    "message": "Hello everyone,\nBad news, I'm afraid: the Corner Café, where we have met every Tuesday for three years, is closing on 18 December. As we can't afford to rent another room, from January all our sessions will take place online on Tuesdays from 7 to 8.30 pm. Each session will have a maximum of 25 people, so you will need to book your place on our website.\nSee you online,\nJames Ward, Group Organiser",
+    "informal": "Write an email to your friend in the group. Write about your feelings and what you think of the online sessions. Write 40-50 words.",
+    "formal": "Write an email to the group organiser. Write about your feelings and suggest how the group could continue to meet in person. Write 120-150 words."
+  }
+}

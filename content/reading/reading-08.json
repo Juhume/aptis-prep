@@ -1,0 +1,172 @@
+{
+ "id": "reading-08",
+ "title": "Reading 8",
+ "p1": {
+  "intro": "Read the message from Kate to her friend Jo.",
+  "text": "Hi Jo,\nI started a Spanish class last night. It's in a {0} near my house. There are ten {1} in my group. Our teacher is from Seville, and she's very {2}. We {3} new words every week. Do you want to {4} with me next Tuesday?\nKate",
+  "gaps": [
+   {
+    "options": [
+     "sofa",
+     "school",
+     "sandwich"
+    ],
+    "answer": 1,
+    "explain": "Una clase de español se da en una «school» (escuela, academia) cerca de casa. Un sofá («sofa») y un sándwich («sandwich») no son lugares donde se den clases."
+   },
+   {
+    "options": [
+     "minutes",
+     "chairs",
+     "students"
+    ],
+    "answer": 2,
+    "explain": "En un grupo de clase hay «students» (alumnos). «Minutes» (minutos) y «chairs» (sillas) no forman parte de un grupo de personas."
+   },
+   {
+    "options": [
+     "funny",
+     "wet",
+     "empty"
+    ],
+    "answer": 0,
+    "explain": "Una profesora puede ser «very funny» (muy divertida). «Wet» (mojado) y «empty» (vacío) no describen el carácter de una persona."
+   },
+   {
+    "options": [
+     "wear",
+     "learn",
+     "cook"
+    ],
+    "answer": 1,
+    "explain": "Las palabras nuevas se aprenden: «learn new words». No se pueden llevar puestas («wear») ni cocinar («cook»)."
+   },
+   {
+    "options": [
+     "rain",
+     "forget",
+     "come"
+    ],
+    "answer": 2,
+    "explain": "«Do you want to come with me?» = ¿quieres venir conmigo? «Rain» (llover) no puede tener sujeto «you», y «forget with me» no tiene sentido."
+   }
+  ]
+ },
+ "p2": [
+  {
+   "title": "From the kitchen to the keyboard",
+   "first": "Daniel Ortiz worked as a chef in London restaurants for twelve years.",
+   "sentences": [
+    "He loved cooking, but the long hours meant he hardly ever saw his young children.",
+    "So, at thirty-four, he decided to change careers and started an online coding course.",
+    "For the next eighteen months, he studied every morning before his shifts in the kitchen.",
+    "It was hard, but in the end a small software company offered him a job.",
+    "Today he often works from home and takes his children to school every morning."
+   ],
+   "explain": "«He loved cooking» sigue a la presentación del chef, y «but the long hours» explica el problema. «So» introduce la decisión que provoca ese problema. «For the next eighteen months» solo tiene sentido después de empezar el curso, e «It was hard» retoma esos meses de estudio. «Today» cierra la historia."
+  },
+  {
+   "title": "Fifty years on air",
+   "first": "Radio Seabridge, a small local station, is celebrating fifty years on air.",
+   "sentences": [
+    "It started fifty years ago in a tiny room above a fish shop, with just two presenters.",
+    "Both of them were teachers who wanted to play music and share local news.",
+    "Since then, its team has grown to more than forty volunteers, and people listen online from all over the world.",
+    "To celebrate, these volunteers are organising a free concert on the beach next Saturday.",
+    "The two original presenters, now in their seventies, will host the event together."
+   ],
+   "explain": "«It started in 1976» cuenta el origen de la emisora. «Both of them» retoma «two presenters» y «Since then» salta de 1976 al presente. «These volunteers» remite a «forty volunteers», y «the event» solo puede referirse al concierto ya mencionado."
+  }
+ ],
+ "p3": {
+  "topic": "Smart devices at home",
+  "instr": "Four people give their opinion about smart devices in the home. Read the texts and answer the questions.",
+  "people": [
+   {
+    "name": "Lorna",
+    "text": "My father's eyesight is failing, so I set up a smart speaker in his flat. He can now ask it the time, ring me or switch the lights on without fumbling for buttons. I'm aware these gadgets are always listening for their wake word, which isn't a pleasant thought. But I went through the settings carefully, and his recordings are now deleted automatically every few days. For us, the independence it gives him outweighs the risk."
+   },
+   {
+    "name": "Ben",
+    "text": "Having spent fifteen years building databases for an advertising firm, I know how much can be worked out from a few voice commands: your routine, your mood, even whether you're expecting a baby. That's why there isn't a single smart device in my house. I'll grant you, though, that my phone probably collects just as much, and I'm not about to give that up. So perhaps I'm not quite as principled as I like to think."
+   },
+   {
+    "name": "Amira",
+    "text": "We put in a video doorbell after several parcels went missing, and within a fortnight it had caught the culprit on camera. So I'm a fan. What I hadn't considered was that it also filmed the pavement and part of my neighbours' garden. When they politely raised it, I felt quite embarrassed, and I've since adjusted the camera so it only shows our own doorstep. People forget that these devices affect more than just their owners."
+   },
+   {
+    "name": "Pete",
+    "text": "I don't blame parents for using smart gadgets, and we've got two ourselves. What bothers me is that my kids chat to the speaker as if it were a friend, with no idea that a company may be storing what they say. Expecting families to read thirty pages of terms and conditions is unrealistic. It's governments that should be setting strict limits on what can be collected, especially from children, rather than leaving it to each household."
+   }
+  ],
+  "items": [
+   {
+    "statement": "Who tolerates a threat to their privacy because it makes a relative's life easier?",
+    "answer": 0,
+    "explain": "Lorna sabe que el altavoz escucha siempre, pero la independencia que le da a su padre «outweighs the risk». Pete también tiene aparatos en casa, pero no dice que faciliten la vida a nadie; solo le preocupan."
+   },
+   {
+    "statement": "Who is particularly worried about young users who are unaware of what happens to their words?",
+    "answer": 3,
+    "explain": "A Pete le inquieta que sus hijos hablen con el altavoz como si fuera un amigo sin saber que una empresa puede guardar lo que dicen. Ben menciona un bebé, pero solo como ejemplo de lo que se puede deducir de los datos."
+   },
+   {
+    "statement": "Who draws on their professional background to explain their concerns?",
+    "answer": 1,
+    "explain": "Ben trabajó quince años creando bases de datos para una empresa de publicidad y por eso sabe cuánto se deduce de unos comandos de voz. Lorna también conoce los riesgos, pero no por su trabajo."
+   },
+   {
+    "statement": "Who altered how a device worked after a complaint from other people?",
+    "answer": 2,
+    "explain": "Amira movió la cámara del timbre cuando los vecinos le comentaron que grababa su jardín. Lorna también cambió los ajustes del altavoz, pero por iniciativa propia, no porque nadie se quejara."
+   },
+   {
+    "statement": "Who believes that protecting personal data should be the job of lawmakers, not users?",
+    "answer": 3,
+    "explain": "Pete dice que no es realista que las familias lean las condiciones de uso y que deben ser los gobiernos quienes pongan límites. Amira dice que estos aparatos afectan a otros, pero no pide leyes."
+   },
+   {
+    "statement": "Who has arranged for what a device hears to be erased on a regular basis?",
+    "answer": 0,
+    "explain": "Lorna configuró el altavoz de su padre para que las grabaciones se borren solas cada pocos días. Amira cambió lo que graba su cámara, pero no habla de borrar nada."
+   },
+   {
+    "statement": "Who accepts that their own behaviour is not entirely consistent?",
+    "answer": 1,
+    "explain": "Ben no tiene ningún aparato inteligente, pero reconoce que su móvil recoge lo mismo y no piensa dejarlo: «perhaps I'm not quite as principled as I like to think». Pete tiene dos aparatos, pero no critica que se usen, así que no hay contradicción."
+   }
+  ]
+ },
+ "p4": {
+  "title": "Keeping cool: how cities are fighting the heat",
+  "paragraphs": [
+   "Point a thermal camera at a supermarket car park in Madrid on a July afternoon and it may record a surface temperature of over sixty degrees. A short drive away, in the open land outside the city, the ground can be more than twenty degrees cooler. Scientists have long known that built-up areas are hotter than their rural surroundings, often by several degrees, and that the gap is widest after sunset, when fields and woods cool quickly while streets and buildings go on releasing the heat they absorbed during the day. As summers grow more extreme, this contrast matters more every year.",
+   "The reasons are well understood. Black and grey materials such as asphalt and roofing felt absorb most of the sunlight that falls on them, while brick and concrete soak up warmth and hold on to it for hours. Tall buildings block breezes and trap hot air in narrow streets. Vegetation, which cools its surroundings by releasing moisture, is often scarce. On top of this, cities generate heat of their own: car engines, factories and, ironically, the air-conditioning units that pump warm air out of offices and homes. Together, these factors turn a city centre into something resembling an enormous radiator.",
+   "This extra warmth is not merely uncomfortable; it can be deadly. During the European heatwave of 2003, an estimated seventy thousand people died, many of them elderly residents of city flats. Older people, babies and those with heart or lung conditions are particularly vulnerable, as are people who live alone with no one to check on them. Nights are especially dangerous. When temperatures stay high until morning, the body never gets a chance to recover, and the strain builds up over consecutive days. Doctors also report rises in hospital admissions, and studies link hot nights to poorer sleep and worse mental health.",
+   "Of all the remedies available, the most effective may also be the oldest: trees. A mature tree shades the pavement beneath it and, through a process called transpiration, releases water vapour that cools the surrounding air, much as sweat cools skin. Streets lined with large trees can be several degrees cooler than bare ones. Cities have taken note. Medellín, in Colombia, turned roads and waterways into a network of green corridors and reported a drop in local temperatures of around two degrees. Paris, Barcelona and London have all announced ambitious plans to plant many thousands of new trees over the coming years.",
+   "Yet planting is not as simple as it sounds. A sapling takes twenty or thirty years to provide meaningful shade, and many young trees die within their first few summers, especially during droughts when watering is restricted. Beneath city streets, roots must compete for space with pipes, cables and underground railways, and they can crack pavements and foundations as they spread. Choosing the wrong species is another common mistake: some trees release pollen that triggers allergies, while others cannot cope with the hotter, drier conditions that cities can expect in future. Greening a city, in short, demands patience, money and careful planning.",
+   "Trees are not the only option. In many hot regions, roofs have traditionally been painted white, and researchers have confirmed that light-coloured or reflective coatings can lower roof temperatures dramatically and reduce the energy needed to cool the building below. Some cities are replacing asphalt with porous paving that lets rainwater soak through and evaporate, while canvas sails stretched across shopping streets, a familiar sight in southern Spain, make pavements far more bearable for pedestrians. Others are reopening rivers that were buried under concrete in the last century. Barcelona has gone further still, designating hundreds of libraries, schools and museums as 'climate shelters', air-conditioned public spaces where anyone can rest during a heatwave.",
+   "No single solution will be enough on its own, and some quick fixes could make things worse. Installing more air conditioning protects people indoors but pumps extra heat into the street and, unless the electricity is clean, adds to the emissions driving climate change in the first place. Urban planners increasingly argue that cities must be redesigned over decades rather than patched up summer by summer, combining trees, reflective surfaces, water and smarter architecture. It is an expensive undertaking. But with heatwaves expected to become longer and more frequent, the cost of doing nothing is likely to be far higher."
+  ],
+  "headings": [
+   "Branches and leaves offer the best protection",
+   "Cultural buildings that double as cool refuges",
+   "Town and country: a marked difference after dark",
+   "Lasting transformation, not hasty shortcuts, is needed",
+   "A serious risk to the most fragile",
+   "Leafy schemes are slow and full of pitfalls",
+   "Clever design measures beyond greenery",
+   "Surfaces, shape and machinery: the causes explained"
+  ],
+  "answers": [
+   2,
+   7,
+   4,
+   0,
+   5,
+   6,
+   3
+  ],
+  "explain": "1 «Town and country: a marked difference after dark»: las ciudades están varios grados más calientes que el campo, sobre todo tras la puesta de sol. 2 «Surfaces, shape and machinery: the causes explained»: materiales oscuros, edificios altos y calor de motores y aires acondicionados. 3 «A serious risk to the most fragile»: el calor mata, sobre todo a mayores, bebés y enfermos. 4 «Branches and leaves offer the best protection»: los árboles son el remedio más eficaz (sombra y transpiración). 5 «Leafy schemes are slow and full of pitfalls»: los árboles tardan décadas, mueren con la sequía y sus raíces chocan con tuberías. 6 «Clever design measures beyond greenery»: tejados blancos, pavimento poroso, ríos descubiertos. 7 «Lasting transformation, not hasty shortcuts, is needed»: hay que rediseñar las ciudades a largo plazo, no poner parches. Sobra «Cultural buildings that double as cool refuges»: los «climate shelters» de Barcelona (bibliotecas y museos) son solo el último ejemplo del párrafo 6, cuya idea principal es el conjunto de medidas que no son árboles."
+ }
+}

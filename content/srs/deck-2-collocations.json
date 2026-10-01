@@ -1,0 +1,1300 @@
+[
+ {
+  "card": "t:make-a-decision",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "tomar una decisión",
+   "cloze": "We need to ___ by Friday.",
+   "term": "make a decision",
+   "example": "We need to make a decision by Friday."
+  }
+ },
+ {
+  "card": "t:do-research",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "investigar / hacer un estudio (ojo: nunca «make an investigation»)",
+   "cloze": "She's ___ into renewable energy at Leeds University.",
+   "term": "do research (into…)",
+   "example": "She's doing research into renewable energy at Leeds University."
+  }
+ },
+ {
+  "card": "t:heavy-traffic",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "tráfico denso / mucho tráfico",
+   "cloze": "We were late because there was ___ on the motorway.",
+   "term": "heavy traffic",
+   "example": "We were late because there was heavy traffic on the motorway."
+  }
+ },
+ {
+  "card": "t:make-a-mistake",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "cometer un error",
+   "cloze": "I ___ in the second paragraph.",
+   "term": "make a mistake",
+   "example": "I made a mistake in the second paragraph."
+  }
+ },
+ {
+  "card": "t:take-part-in",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "participar en",
+   "cloze": "Over 200 runners ___ the race.",
+   "term": "take part in",
+   "example": "Over 200 runners took part in the race."
+  }
+ },
+ {
+  "card": "t:highly-unlikely",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "muy poco probable",
+   "cloze": "It's ___ that the train will leave on time.",
+   "term": "highly unlikely",
+   "example": "It's highly unlikely that the train will leave on time."
+  }
+ },
+ {
+  "card": "t:make-progress",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer progresos / avanzar",
+   "cloze": "I've ___ with my English this year.",
+   "term": "make progress",
+   "example": "I've made a lot of progress with my English this year."
+  }
+ },
+ {
+  "card": "t:do-exercise",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer ejercicio",
+   "cloze": "I try to ___ every morning before work.",
+   "term": "do (some) exercise",
+   "example": "I try to do some exercise every morning before work."
+  }
+ },
+ {
+  "card": "t:take-a-photo",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer una foto",
+   "cloze": "Excuse me, could you ___ of us?",
+   "term": "take a photo",
+   "example": "Excuse me, could you take a photo of us?"
+  }
+ },
+ {
+  "card": "t:have-a-good-time",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "pasarlo bien",
+   "cloze": "We ___ at the festival.",
+   "term": "have a good / great time",
+   "example": "We had a great time at the festival."
+  }
+ },
+ {
+  "card": "t:reach-an-agreement",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "llegar a un acuerdo",
+   "cloze": "After hours of talks, the two sides finally ___.",
+   "term": "reach an agreement",
+   "example": "After hours of talks, the two sides finally reached an agreement."
+  }
+ },
+ {
+  "card": "t:pay-attention",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "prestar atención",
+   "cloze": "Please ___ to the safety instructions.",
+   "term": "pay attention (to)",
+   "example": "Please pay attention to the safety instructions."
+  }
+ },
+ {
+  "card": "t:meet-a-deadline",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "cumplir un plazo / entregar a tiempo",
+   "cloze": "We worked all weekend to ___.",
+   "term": "meet a deadline",
+   "example": "We worked all weekend to meet the deadline."
+  }
+ },
+ {
+  "card": "t:strong-coffee",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "café cargado",
+   "cloze": "I need a ___ to wake up.",
+   "term": "strong coffee",
+   "example": "I need a strong coffee to wake up."
+  }
+ },
+ {
+  "card": "t:make-an-effort",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "esforzarse / hacer un esfuerzo",
+   "cloze": "She ___ to talk to everyone at the party.",
+   "term": "make an effort",
+   "example": "She made a real effort to talk to everyone at the party."
+  }
+ },
+ {
+  "card": "t:raise-awareness",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "concienciar / sensibilizar (sobre algo)",
+   "cloze": "The campaign aims to ___ of mental health problems.",
+   "term": "raise awareness (of)",
+   "example": "The campaign aims to raise awareness of mental health problems."
+  }
+ },
+ {
+  "card": "t:take-place",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "tener lugar / celebrarse",
+   "cloze": "The meeting will ___ in the main hall.",
+   "term": "take place",
+   "example": "The meeting will take place in the main hall."
+  }
+ },
+ {
+  "card": "t:do-a-favour",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer un favor",
+   "cloze": "Could you ___ and water my plants?",
+   "term": "do sb a favour",
+   "example": "Could you do me a favour and water my plants?"
+  }
+ },
+ {
+  "card": "t:make-a-complaint",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "poner una reclamación / quejarse formalmente",
+   "cloze": "I'd like to ___ about the noise from room 214.",
+   "term": "make a complaint",
+   "example": "I'd like to make a complaint about the noise from room 214."
+  }
+ },
+ {
+  "card": "t:take-into-account",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "tener en cuenta (algo)",
+   "cloze": "You have to ___ the weather ___ when you plan a walking holiday.",
+   "term": "take sth into account",
+   "example": "You have to take the weather into account when you plan a walking holiday."
+  }
+ },
+ {
+  "card": "t:pay-a-visit",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer una visita",
+   "cloze": "We ___ to my grandparents last weekend.",
+   "term": "pay (sb) a visit",
+   "example": "We paid a visit to my grandparents last weekend."
+  }
+ },
+ {
+  "card": "t:heavy-rain",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "lluvia intensa / lluvias fuertes",
+   "cloze": "___ is expected in the north tomorrow.",
+   "term": "heavy rain",
+   "example": "Heavy rain is expected in the north tomorrow."
+  }
+ },
+ {
+  "card": "t:do-the-shopping",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer la compra",
+   "cloze": "I usually ___ on Saturday mornings.",
+   "term": "do the shopping",
+   "example": "I usually do the shopping on Saturday mornings."
+  }
+ },
+ {
+  "card": "t:take-advantage-of",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "aprovechar (una oportunidad, una oferta)",
+   "cloze": "You should ___ the free classes while they last.",
+   "term": "take advantage of",
+   "example": "You should take advantage of the free classes while they last."
+  }
+ },
+ {
+  "card": "t:make-the-most-of",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "aprovechar al máximo",
+   "cloze": "We've only got two days in Rome, so let's ___ them.",
+   "term": "make the most of",
+   "example": "We've only got two days in Rome, so let's make the most of them."
+  }
+ },
+ {
+  "card": "t:have-an-argument",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "discutir, tener una bronca (ojo: «discussion» es un debate)",
+   "cloze": "My neighbours ___ about parking last night.",
+   "term": "have an argument",
+   "example": "My neighbours had an argument about parking last night."
+  }
+ },
+ {
+  "card": "t:tell-the-truth",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "decir la verdad",
+   "cloze": "I don't think he's ___.",
+   "term": "tell the truth",
+   "example": "I don't think he's telling the truth."
+  }
+ },
+ {
+  "card": "t:make-an-appointment",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "pedir cita (médico, dentista…)",
+   "cloze": "I need to ___ with the dentist.",
+   "term": "make an appointment",
+   "example": "I need to make an appointment with the dentist."
+  }
+ },
+ {
+  "card": "t:do-damage",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "causar daños (a algo)",
+   "cloze": "The storm ___ to the roof.",
+   "term": "do damage (to)",
+   "example": "The storm did a lot of damage to the roof."
+  }
+ },
+ {
+  "card": "t:have-a-look",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "echar un vistazo",
+   "cloze": "Can I ___ at your notes?",
+   "term": "have a look (at)",
+   "example": "Can I have a look at your notes?"
+  }
+ },
+ {
+  "card": "t:narrow-escape",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "salvarse por los pelos",
+   "cloze": "We ___ when a tree fell just behind our car.",
+   "term": "have a narrow escape",
+   "example": "We had a narrow escape when a tree fell just behind our car."
+  }
+ },
+ {
+  "card": "t:bitterly-disappointed",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "tremendamente decepcionado",
+   "cloze": "We were ___ when the concert was cancelled.",
+   "term": "bitterly disappointed",
+   "example": "We were bitterly disappointed when the concert was cancelled."
+  }
+ },
+ {
+  "card": "t:make-money",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "ganar dinero (con un negocio, vendiendo algo)",
+   "cloze": "He ___ selling furniture online.",
+   "term": "make money",
+   "example": "He makes a lot of money selling furniture online."
+  }
+ },
+ {
+  "card": "t:take-a-break",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer un descanso",
+   "cloze": "Let's ___ and start again at eleven.",
+   "term": "take a break",
+   "example": "Let's take a short break and start again at eleven."
+  }
+ },
+ {
+  "card": "t:do-a-course",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer un curso",
+   "cloze": "I'm ___ in web design at the moment.",
+   "term": "do a course (in…)",
+   "example": "I'm doing a course in web design at the moment."
+  }
+ },
+ {
+  "card": "t:waste-time",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "perder el tiempo (ojo: nunca «lose time»)",
+   "cloze": "Stop ___ on your phone and get some sleep.",
+   "term": "waste time",
+   "example": "Stop wasting time on your phone and get some sleep."
+  }
+ },
+ {
+  "card": "t:spend-time",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "pasar tiempo (con alguien / haciendo algo)",
+   "cloze": "I'd like to ___ with my family.",
+   "term": "spend time",
+   "example": "I'd like to spend more time with my family."
+  }
+ },
+ {
+  "card": "t:keep-a-promise",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "cumplir una promesa",
+   "cloze": "He always ___.",
+   "term": "keep a promise",
+   "example": "He always keeps his promises."
+  }
+ },
+ {
+  "card": "t:close-friend",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "un amigo íntimo (ojo: «intimate» suena a pareja)",
+   "cloze": "She's one of my ___.",
+   "term": "a close friend",
+   "example": "She's one of my closest friends."
+  }
+ },
+ {
+  "card": "t:fully-aware",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "plenamente consciente (de)",
+   "cloze": "I'm ___ of the risks, but I still want to try.",
+   "term": "fully aware (of)",
+   "example": "I'm fully aware of the risks, but I still want to try."
+  }
+ },
+ {
+  "card": "t:take-responsibility",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "asumir la responsabilidad (de)",
+   "cloze": "The company refused to ___ the delay.",
+   "term": "take responsibility (for)",
+   "example": "The company refused to take responsibility for the delay."
+  }
+ },
+ {
+  "card": "t:hold-a-meeting",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "celebrar una reunión",
+   "cloze": "The club will ___ next Tuesday to discuss the changes.",
+   "term": "hold a meeting",
+   "example": "The club will hold a meeting next Tuesday to discuss the changes."
+  }
+ },
+ {
+  "card": "t:play-a-role",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "desempeñar un papel (importante)",
+   "cloze": "Technology ___ in modern education.",
+   "term": "play a role / part (in)",
+   "example": "Technology plays an important role in modern education."
+  }
+ },
+ {
+  "card": "t:draw-a-conclusion",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "sacar una conclusión",
+   "cloze": "It's too early to ___ from the results.",
+   "term": "draw a conclusion",
+   "example": "It's too early to draw any conclusions from the results."
+  }
+ },
+ {
+  "card": "t:gain-experience",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "adquirir experiencia",
+   "cloze": "I ___ working in a hotel during the summer.",
+   "term": "gain experience",
+   "example": "I gained a lot of experience working in a hotel during the summer."
+  }
+ },
+ {
+  "card": "t:set-an-example",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "dar ejemplo",
+   "cloze": "Parents should ___ for their children.",
+   "term": "set an example (to / for)",
+   "example": "Parents should set a good example for their children."
+  }
+ },
+ {
+  "card": "t:wide-range-of",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "una amplia variedad de",
+   "cloze": "The shop sells ___ products from local farms.",
+   "term": "a wide range of",
+   "example": "The shop sells a wide range of products from local farms."
+  }
+ },
+ {
+  "card": "t:great-deal-of",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "muchísimo/a (con incontables, registro cuidado)",
+   "cloze": "She spent ___ time preparing the report.",
+   "term": "a great deal of",
+   "example": "She spent a great deal of time preparing the report."
+  }
+ },
+ {
+  "card": "t:common-sense",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "sentido común",
+   "cloze": "Locking your car when you leave it is just ___.",
+   "term": "common sense",
+   "example": "Locking your car when you leave it is just common sense."
+  }
+ },
+ {
+  "card": "t:standard-of-living",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "nivel de vida (ojo: nunca «level of life»)",
+   "cloze": "Norway has one of the highest ___ in the world.",
+   "term": "standard of living",
+   "example": "Norway has one of the highest standards of living in the world."
+  }
+ },
+ {
+  "card": "t:rush-hour",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hora punta",
+   "cloze": "I try to avoid travelling during ___.",
+   "term": "the rush hour",
+   "example": "I try to avoid travelling during the rush hour."
+  }
+ },
+ {
+  "card": "t:traffic-jam",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "atasco",
+   "cloze": "We were stuck in ___ for two hours.",
+   "term": "a traffic jam",
+   "example": "We were stuck in a traffic jam for two hours."
+  }
+ },
+ {
+  "card": "t:means-of-transport",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "medio de transporte",
+   "cloze": "The bike is the cheapest ___ in the city.",
+   "term": "a means of transport",
+   "example": "The bike is the cheapest means of transport in the city."
+  }
+ },
+ {
+  "card": "t:side-effects",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "efectos secundarios",
+   "cloze": "This medicine has very few ___.",
+   "term": "side effects",
+   "example": "This medicine has very few side effects."
+  }
+ },
+ {
+  "card": "t:waste-of-time",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "una pérdida de tiempo",
+   "cloze": "The meeting was ___.",
+   "term": "a waste of time",
+   "example": "The meeting was a complete waste of time."
+  }
+ },
+ {
+  "card": "t:lead-a-healthy-lifestyle",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "llevar una vida sana",
+   "cloze": "It isn't easy to ___ when you work long hours.",
+   "term": "lead a healthy lifestyle",
+   "example": "It isn't easy to lead a healthy lifestyle when you work long hours."
+  }
+ },
+ {
+  "card": "t:keep-fit",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "mantenerse en forma",
+   "cloze": "I go swimming twice a week to ___.",
+   "term": "keep fit",
+   "example": "I go swimming twice a week to keep fit."
+  }
+ },
+ {
+  "card": "t:go-on-a-diet",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "ponerse a dieta",
+   "cloze": "I'm ___ after the holidays.",
+   "term": "go on a diet",
+   "example": "I'm going on a diet after the holidays."
+  }
+ },
+ {
+  "card": "t:do-sport",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer deporte (ojo: no «practise sport»)",
+   "cloze": "I ___ at the weekend.",
+   "term": "do / play sport",
+   "example": "I do a lot of sport at the weekend."
+  }
+ },
+ {
+  "card": "t:apply-for-a-job",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "solicitar un puesto de trabajo",
+   "cloze": "She ___ at the new hospital.",
+   "term": "apply for a job",
+   "example": "She applied for a job at the new hospital."
+  }
+ },
+ {
+  "card": "t:get-a-promotion",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "conseguir un ascenso",
+   "cloze": "He ___ after only a year in the company.",
+   "term": "get a promotion",
+   "example": "He got a promotion after only a year in the company."
+  }
+ },
+ {
+  "card": "t:well-paid-job",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "un trabajo bien pagado",
+   "cloze": "She's got a ___ in a bank, but she hates it.",
+   "term": "a well-paid job",
+   "example": "She's got a well-paid job in a bank, but she hates it."
+  }
+ },
+ {
+  "card": "t:work-life-balance",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "conciliación (equilibrio entre trabajo y vida personal)",
+   "cloze": "Working from home has really improved my ___.",
+   "term": "work-life balance",
+   "example": "Working from home has really improved my work-life balance."
+  }
+ },
+ {
+  "card": "t:run-a-business",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "llevar un negocio",
+   "cloze": "My aunt ___ selling homemade cakes.",
+   "term": "run a business",
+   "example": "My aunt runs a small business selling homemade cakes."
+  }
+ },
+ {
+  "card": "t:make-a-living",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "ganarse la vida",
+   "cloze": "She ___ as a freelance translator.",
+   "term": "make a living (as…)",
+   "example": "She makes a living as a freelance translator."
+  }
+ },
+ {
+  "card": "t:make-a-profit",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "obtener beneficios (una empresa)",
+   "cloze": "The company ___ for the first time last year.",
+   "term": "make a profit",
+   "example": "The company made a profit for the first time last year."
+  }
+ },
+ {
+  "card": "t:raise-money",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "recaudar dinero (para una causa)",
+   "cloze": "We're ___ for the local hospital.",
+   "term": "raise money (for)",
+   "example": "We're raising money for the local hospital."
+  }
+ },
+ {
+  "card": "t:make-a-difference",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "marcar la diferencia / notarse mucho (un cambio)",
+   "cloze": "Small changes in your diet can ___.",
+   "term": "make a difference",
+   "example": "Small changes in your diet can make a big difference."
+  }
+ },
+ {
+  "card": "t:make-an-excuse",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "poner una excusa",
+   "cloze": "He always ___ to avoid doing the washing-up.",
+   "term": "make an excuse",
+   "example": "He always makes an excuse to avoid doing the washing-up."
+  }
+ },
+ {
+  "card": "t:make-sure",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "asegurarse de (que)",
+   "cloze": "___ you lock the door when you leave.",
+   "term": "make sure (that)",
+   "example": "Make sure you lock the door when you leave."
+  }
+ },
+ {
+  "card": "t:make-an-impression",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "causar (buena) impresión",
+   "cloze": "She ___ at the interview.",
+   "term": "make an impression (on)",
+   "example": "She made a great impression at the interview."
+  }
+ },
+ {
+  "card": "t:make-a-fuss",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "montar un número / armar jaleo (por una tontería)",
+   "cloze": "There's no need to ___ – it's only a small scratch.",
+   "term": "make a fuss (about)",
+   "example": "There's no need to make a fuss – it's only a small scratch."
+  }
+ },
+ {
+  "card": "t:do-the-washing-up",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "fregar (los platos)",
+   "cloze": "If you cook, I'll ___.",
+   "term": "do the washing-up",
+   "example": "If you cook, I'll do the washing-up."
+  }
+ },
+ {
+  "card": "t:do-your-best",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer todo lo posible / dar lo mejor de ti",
+   "cloze": "Don't worry about the result – just ___.",
+   "term": "do your best",
+   "example": "Don't worry about the result – just do your best."
+  }
+ },
+ {
+  "card": "t:do-harm",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer daño / perjudicar",
+   "cloze": "A bit of chocolate won't ___.",
+   "term": "do (sb) harm",
+   "example": "A bit of chocolate won't do you any harm."
+  }
+ },
+ {
+  "card": "t:do-sb-good",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "sentar bien / venir bien (a alguien)",
+   "cloze": "A few days by the sea will ___.",
+   "term": "do sb good",
+   "example": "A few days by the sea will do you good."
+  }
+ },
+ {
+  "card": "t:do-well",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "salirle bien a uno (un examen, una prueba)",
+   "cloze": "I ___ in my exams.",
+   "term": "do well (in)",
+   "example": "I did really well in my exams."
+  }
+ },
+ {
+  "card": "t:pass-an-exam",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "aprobar un examen (ojo: nunca «approve»)",
+   "cloze": "I need to ___ with at least a B2.",
+   "term": "pass an exam",
+   "example": "I need to pass the exam with at least a B2."
+  }
+ },
+ {
+  "card": "t:take-a-risk",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "arriesgarse / correr riesgos",
+   "cloze": "I don't want to ___ with my health.",
+   "term": "take a risk",
+   "example": "I don't want to take any risks with my health."
+  }
+ },
+ {
+  "card": "t:take-action",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "tomar medidas",
+   "cloze": "The council must ___ to reduce air pollution.",
+   "term": "take action",
+   "example": "The council must take action to reduce air pollution."
+  }
+ },
+ {
+  "card": "t:take-care-of",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "ocuparse de (un asunto, una tarea)",
+   "cloze": "Don't worry about the bill – I'll ___ it.",
+   "term": "take care of",
+   "example": "Don't worry about the bill – I'll take care of it."
+  }
+ },
+ {
+  "card": "t:takes-time",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "llevar tiempo (algo que no es rápido)",
+   "cloze": "Learning a language ___, so be patient.",
+   "term": "take time",
+   "example": "Learning a language takes time, so be patient."
+  }
+ },
+ {
+  "card": "t:have-a-go",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "intentarlo / probar (a hacer algo)",
+   "cloze": "I've never been surfing, but I'd love to ___.",
+   "term": "have a go (at)",
+   "example": "I've never been surfing, but I'd love to have a go."
+  }
+ },
+ {
+  "card": "t:have-difficulty",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "tener dificultades para + infinitivo",
+   "cloze": "Many students ___ fast speech.",
+   "term": "have difficulty + -ing",
+   "example": "Many students have difficulty understanding fast speech."
+  }
+ },
+ {
+  "card": "t:have-a-word",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hablar un momento con (alguien)",
+   "cloze": "Could I ___ you after the meeting?",
+   "term": "have a word (with)",
+   "example": "Could I have a word with you after the meeting?"
+  }
+ },
+ {
+  "card": "t:tell-the-difference",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "distinguir / notar la diferencia",
+   "cloze": "I honestly can't ___ between the two wines.",
+   "term": "tell the difference (between)",
+   "example": "I honestly can't tell the difference between the two wines."
+  }
+ },
+ {
+  "card": "t:speak-your-mind",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "decir lo que piensas sin rodeos",
+   "cloze": "She always ___, even in meetings with the director.",
+   "term": "speak your mind",
+   "example": "She always speaks her mind, even in meetings with the director."
+  }
+ },
+ {
+  "card": "t:pay-a-compliment",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer un cumplido",
+   "cloze": "My teacher ___ on my pronunciation.",
+   "term": "pay sb a compliment",
+   "example": "My teacher paid me a compliment on my pronunciation."
+  }
+ },
+ {
+  "card": "t:pay-by-card",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "pagar con tarjeta",
+   "cloze": "Can I ___, or is it cash only?",
+   "term": "pay by card / in cash",
+   "example": "Can I pay by card, or is it cash only?"
+  }
+ },
+ {
+  "card": "t:give-a-presentation",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "hacer / dar una presentación",
+   "cloze": "I have to ___ to the board on Monday.",
+   "term": "give a presentation",
+   "example": "I have to give a presentation to the board on Monday."
+  }
+ },
+ {
+  "card": "t:meet-needs",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "cubrir las necesidades (de alguien)",
+   "cloze": "The service doesn't ___ of older users.",
+   "term": "meet sb's needs",
+   "example": "The service doesn't meet the needs of older users."
+  }
+ },
+ {
+  "card": "t:meet-expectations",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "estar a la altura de las expectativas",
+   "cloze": "The hotel didn't ___ at all.",
+   "term": "meet (sb's) expectations",
+   "example": "The hotel didn't meet our expectations at all."
+  }
+ },
+ {
+  "card": "t:keep-in-touch",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "mantener el contacto",
+   "cloze": "Let's ___ after the course finishes.",
+   "term": "keep in touch (with)",
+   "example": "Let's keep in touch after the course finishes."
+  }
+ },
+ {
+  "card": "t:lose-touch",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "perder el contacto (con)",
+   "cloze": "We ___ after university.",
+   "term": "lose touch (with)",
+   "example": "We lost touch after university."
+  }
+ },
+ {
+  "card": "t:catch-a-cold",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "resfriarse / pillar un resfriado",
+   "cloze": "I ___ on the flight home.",
+   "term": "catch a cold",
+   "example": "I caught a cold on the flight home."
+  }
+ },
+ {
+  "card": "t:miss-the-bus",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "perder el autobús (ojo: no «lose»)",
+   "cloze": "Hurry up or we'll ___!",
+   "term": "miss the bus",
+   "example": "Hurry up or we'll miss the bus!"
+  }
+ },
+ {
+  "card": "t:put-on-weight",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "engordar / coger peso",
+   "cloze": "I ___ over Christmas.",
+   "term": "put on weight",
+   "example": "I put on weight over Christmas."
+  }
+ },
+ {
+  "card": "t:break-a-record",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "batir un récord",
+   "cloze": "She ___ in Berlin.",
+   "term": "break a record",
+   "example": "She broke the world record in Berlin."
+  }
+ },
+ {
+  "card": "t:commit-a-crime",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "cometer un delito",
+   "cloze": "Police believe the man ___ alone.",
+   "term": "commit a crime",
+   "example": "Police believe the man committed the crime alone."
+  }
+ },
+ {
+  "card": "t:pose-a-threat",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "suponer una amenaza (para)",
+   "cloze": "Rising sea levels ___ to coastal cities.",
+   "term": "pose a threat (to)",
+   "example": "Rising sea levels pose a serious threat to coastal cities."
+  }
+ },
+ {
+  "card": "t:achieve-a-goal",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "lograr / alcanzar un objetivo",
+   "cloze": "It took me two years to ___.",
+   "term": "achieve a goal",
+   "example": "It took me two years to achieve my goal."
+  }
+ },
+ {
+  "card": "t:lose-your-temper",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "perder los nervios / los estribos",
+   "cloze": "He ___ and started shouting at the waiter.",
+   "term": "lose your temper",
+   "example": "He lost his temper and started shouting at the waiter."
+  }
+ },
+ {
+  "card": "t:change-your-mind",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "cambiar de opinión / de idea",
+   "cloze": "I was going to stay in, but I ___.",
+   "term": "change your mind",
+   "example": "I was going to stay in, but I changed my mind."
+  }
+ },
+ {
+  "card": "t:fast-asleep",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "profundamente dormido",
+   "cloze": "By nine o'clock the children were ___.",
+   "term": "fast asleep",
+   "example": "By nine o'clock the children were fast asleep."
+  }
+ },
+ {
+  "card": "t:burst-into-tears",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "echarse a llorar",
+   "cloze": "She ___ when she heard the news.",
+   "term": "burst into tears",
+   "example": "She burst into tears when she heard the news."
+  }
+ },
+ {
+  "card": "t:long-term-solution",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "una solución a largo plazo",
+   "cloze": "We need ___, not a quick fix.",
+   "term": "a long-term solution",
+   "example": "We need a long-term solution, not a quick fix."
+  }
+ },
+ {
+  "card": "t:sharp-rise",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "una subida brusca / un fuerte aumento",
+   "cloze": "There has been ___ in the price of electricity.",
+   "term": "a sharp rise (in)",
+   "example": "There has been a sharp rise in the price of electricity."
+  }
+ },
+ {
+  "card": "t:fierce-competition",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "competencia feroz",
+   "cloze": "There's ___ for jobs in the tech sector.",
+   "term": "fierce competition",
+   "example": "There's fierce competition for jobs in the tech sector."
+  }
+ },
+ {
+  "card": "t:absolutely-exhausted",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "agotadísimo / reventado (adjetivo extremo con su intensificador)",
+   "cloze": "After the 20 km walk, we were ___.",
+   "term": "absolutely exhausted",
+   "example": "After the 20 km walk, we were absolutely exhausted."
+  }
+ },
+ {
+  "card": "t:perfectly-normal",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "de lo más normal / totalmente normal",
+   "cloze": "It's ___ to feel nervous before an exam.",
+   "term": "perfectly normal",
+   "example": "It's perfectly normal to feel nervous before an exam."
+  }
+ },
+ {
+  "card": "t:widely-used",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "muy utilizado / muy extendido",
+   "cloze": "English is ___ in international business.",
+   "term": "widely used",
+   "example": "English is widely used in international business."
+  }
+ },
+ {
+  "card": "t:deeply-concerned",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "profundamente preocupado",
+   "cloze": "Residents are ___ about the plans for a new airport.",
+   "term": "deeply concerned (about)",
+   "example": "Residents are deeply concerned about the plans for a new airport."
+  }
+ },
+ {
+  "card": "t:highly-recommended",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "muy recomendable / muy recomendado",
+   "cloze": "The restaurant is ___ by locals.",
+   "term": "highly recommended",
+   "example": "The restaurant is highly recommended by locals."
+  }
+ },
+ {
+  "card": "t:reduce-carbon-footprint",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "reducir la huella de carbono",
+   "cloze": "We can all ___ by flying less.",
+   "term": "reduce your carbon footprint",
+   "example": "We can all reduce our carbon footprint by flying less."
+  }
+ },
+ {
+  "card": "t:running-late",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "ir con retraso (de camino a una cita)",
+   "cloze": "Sorry, I'm ___ – I'll be there in ten minutes.",
+   "term": "be running late",
+   "example": "Sorry, I'm running a bit late – I'll be there in ten minutes."
+  }
+ },
+ {
+  "card": "t:draw-attention-to",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "llamar la atención sobre (un problema)",
+   "cloze": "The report ___ the lack of affordable housing.",
+   "term": "draw attention to",
+   "example": "The report draws attention to the lack of affordable housing."
+  }
+ },
+ {
+  "card": "t:go-on-holiday",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "irse de vacaciones",
+   "cloze": "We're ___ to Portugal in August.",
+   "term": "go on holiday",
+   "example": "We're going on holiday to Portugal in August."
+  }
+ },
+ {
+  "card": "t:go-for-a-walk",
+  "kind": "term",
+  "payload": {
+   "tag": "collocation",
+   "prompt": "ir a dar un paseo (ojo: nunca «give a walk»)",
+   "cloze": "Let's ___ after lunch.",
+   "term": "go for a walk",
+   "example": "Let's go for a walk after lunch."
+  }
+ }
+]

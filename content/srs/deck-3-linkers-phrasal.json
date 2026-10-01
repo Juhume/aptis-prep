@@ -1,0 +1,992 @@
+[
+ {
+  "card": "t:however",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "sin embargo (al principio de frase, con coma)",
+   "cloze": "The flat is quite small. ___, it's in a great location.",
+   "term": "However, …",
+   "example": "The flat is quite small. However, it's in a great location."
+  }
+ },
+ {
+  "card": "t:put-off",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "aplazar / posponer",
+   "cloze": "They've ___ the meeting until next week.",
+   "term": "put off",
+   "example": "They've put off the meeting until next week."
+  }
+ },
+ {
+  "card": "t:although",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "aunque (+ oración)",
+   "cloze": "___ it was raining, we went for a walk along the beach.",
+   "term": "although + clause",
+   "example": "Although it was raining, we went for a walk along the beach."
+  }
+ },
+ {
+  "card": "t:come-up-with",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "idear / ocurrírsele a uno (una idea, un plan)",
+   "cloze": "We need to ___ a better plan before Friday.",
+   "term": "come up with",
+   "example": "We need to come up with a better plan before Friday."
+  }
+ },
+ {
+  "card": "t:despite",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "a pesar de (+ sustantivo o -ing; sin «of»)",
+   "cloze": "___ the rain, the match went ahead as planned.",
+   "term": "despite + noun / -ing",
+   "example": "Despite the rain, the match went ahead as planned."
+  }
+ },
+ {
+  "card": "t:run-out-of",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "quedarse sin",
+   "cloze": "We've ___ milk – can you get some on the way home?",
+   "term": "run out of",
+   "example": "We've run out of milk – can you get some on the way home?"
+  }
+ },
+ {
+  "card": "t:unless",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "a menos que / salvo que (con el verbo en afirmativa)",
+   "cloze": "We'll have lunch on the terrace ___ it rains.",
+   "term": "unless",
+   "example": "We'll have lunch on the terrace unless it rains."
+  }
+ },
+ {
+  "card": "t:find-out",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "enterarse (de) / descubrir (una información)",
+   "cloze": "I only ___ about the party the day before.",
+   "term": "find out",
+   "example": "I only found out about the party the day before."
+  }
+ },
+ {
+  "card": "t:therefore",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "por lo tanto (registro formal)",
+   "cloze": "The trains are on strike. ___, the trip has been postponed.",
+   "term": "therefore",
+   "example": "The trains are on strike. Therefore, the trip has been postponed."
+  }
+ },
+ {
+  "card": "t:get-on-with",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "llevarse bien con",
+   "cloze": "I ___ really well ___ my colleagues.",
+   "term": "get on (well) with sb",
+   "example": "I get on really well with my colleagues."
+  }
+ },
+ {
+  "card": "t:even-though",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "aunque / a pesar de que (más enfático que «although»)",
+   "cloze": "She failed the test ___ she'd studied for weeks.",
+   "term": "even though + clause",
+   "example": "She failed the test even though she'd studied for weeks."
+  }
+ },
+ {
+  "card": "t:turn-down",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "rechazar (una oferta, una invitación)",
+   "cloze": "She ___ the job because the salary was too low.",
+   "term": "turn down",
+   "example": "She turned down the job because the salary was too low."
+  }
+ },
+ {
+  "card": "t:as-a-result",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "como consecuencia / por ello",
+   "cloze": "The factory closed. ___, hundreds of people lost their jobs.",
+   "term": "As a result, …",
+   "example": "The factory closed. As a result, hundreds of people lost their jobs."
+  }
+ },
+ {
+  "card": "t:set-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "montar / poner en marcha (una empresa, un sistema)",
+   "cloze": "She ___ her own company after leaving university.",
+   "term": "set up",
+   "example": "She set up her own company after leaving university."
+  }
+ },
+ {
+  "card": "t:in-spite-of",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "a pesar de (la versión que lleva «of»; + sustantivo o -ing)",
+   "cloze": "___ feeling ill, she went to work.",
+   "term": "in spite of + noun / -ing",
+   "example": "In spite of feeling ill, she went to work."
+  }
+ },
+ {
+  "card": "t:figure-out",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "averiguar / descifrar (cómo funciona algo)",
+   "cloze": "I can't ___ how this new app works.",
+   "term": "figure out / work out",
+   "example": "I can't figure out how this new app works."
+  }
+ },
+ {
+  "card": "t:provided-that",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "siempre y cuando / con la condición de que",
+   "cloze": "You can use my car ___ you fill it up afterwards.",
+   "term": "provided (that)",
+   "example": "You can use my car provided that you fill it up afterwards."
+  }
+ },
+ {
+  "card": "t:give-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "dejar (un hábito) / rendirse",
+   "cloze": "My father ___ smoking ten years ago.",
+   "term": "give up (+ -ing)",
+   "example": "My father gave up smoking ten years ago."
+  }
+ },
+ {
+  "card": "t:as-long-as",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "con tal de que / mientras (condición)",
+   "cloze": "I don't mind where we eat, ___ it's not too expensive.",
+   "term": "as long as",
+   "example": "I don't mind where we eat, as long as it's not too expensive."
+  }
+ },
+ {
+  "card": "t:carry-on",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "seguir / continuar (haciendo algo)",
+   "cloze": "Sorry for interrupting – please ___.",
+   "term": "carry on (+ -ing)",
+   "example": "Sorry for interrupting – please carry on."
+  }
+ },
+ {
+  "card": "t:furthermore",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "además (en textos formales, para añadir otro argumento)",
+   "cloze": "The new timetable is inconvenient. ___, members were not consulted.",
+   "term": "Furthermore, … / Moreover, …",
+   "example": "The new timetable is inconvenient. Furthermore, members were not consulted."
+  }
+ },
+ {
+  "card": "t:look-into",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "estudiar / investigar (un asunto, una queja)",
+   "cloze": "The manager promised to ___ my complaint.",
+   "term": "look into",
+   "example": "The manager promised to look into my complaint."
+  }
+ },
+ {
+  "card": "t:eventually",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "al final, finalmente (tras mucho tiempo) (≠ «eventualmente»)",
+   "cloze": "After waiting for over an hour, we ___ got a table.",
+   "term": "eventually",
+   "example": "After waiting for over an hour, we eventually got a table."
+  }
+ },
+ {
+  "card": "t:put-up-with",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "aguantar / soportar (algo molesto)",
+   "cloze": "I can't ___ the noise from the bar any longer.",
+   "term": "put up with",
+   "example": "I can't put up with the noise from the bar any longer."
+  }
+ },
+ {
+  "card": "t:in-case",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "por si (acaso) (≠ «if»)",
+   "cloze": "I always carry a charger ___ my phone runs out of battery.",
+   "term": "in case",
+   "example": "I always carry a charger in case my phone runs out of battery."
+  }
+ },
+ {
+  "card": "t:deal-with",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "ocuparse de / gestionar",
+   "cloze": "Who ___ customer complaints in your company?",
+   "term": "deal with",
+   "example": "Who deals with customer complaints in your company?"
+  }
+ },
+ {
+  "card": "t:despite-the-fact-that",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "a pesar de que (+ oración, empezando por «despite»)",
+   "cloze": "___ it was expensive, the course was worth every penny.",
+   "term": "despite the fact that + clause",
+   "example": "Despite the fact that it was expensive, the course was worth every penny."
+  }
+ },
+ {
+  "card": "t:sort-out",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "solucionar / arreglar (un problema)",
+   "cloze": "Don't worry about the booking – I'll ___.",
+   "term": "sort out",
+   "example": "Don't worry about the booking – I'll sort it out."
+  }
+ },
+ {
+  "card": "t:in-addition-to",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "además de (+ sustantivo o -ing)",
+   "cloze": "___ teaching, she writes children's books.",
+   "term": "in addition to + noun / -ing",
+   "example": "In addition to teaching, she writes children's books."
+  }
+ },
+ {
+  "card": "t:call-off",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "suspender / cancelar (un evento)",
+   "cloze": "The match was ___ because of the snow.",
+   "term": "call off",
+   "example": "The match was called off because of the snow."
+  }
+ },
+ {
+  "card": "t:so-that",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "para que (+ sujeto + verbo)",
+   "cloze": "I left early ___ I wouldn't miss the train.",
+   "term": "so that",
+   "example": "I left early so that I wouldn't miss the train."
+  }
+ },
+ {
+  "card": "t:turn-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "presentarse / aparecer (a una cita, a un acto)",
+   "cloze": "Only five people ___ for the meeting.",
+   "term": "turn up",
+   "example": "Only five people turned up for the meeting."
+  }
+ },
+ {
+  "card": "t:nevertheless",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "no obstante (escrito formal)",
+   "cloze": "It was a difficult year for the company. ___, profits rose slightly.",
+   "term": "Nevertheless, … / Nonetheless, …",
+   "example": "It was a difficult year for the company. Nevertheless, profits rose slightly."
+  }
+ },
+ {
+  "card": "t:get-back-to",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "volver a ponerse en contacto / responder más tarde",
+   "cloze": "I'll ___ you as soon as I have more information.",
+   "term": "get back to sb",
+   "example": "I'll get back to you as soon as I have more information."
+  }
+ },
+ {
+  "card": "t:in-order-to",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "para (+ infinitivo, más formal)",
+   "cloze": "The club needs more volunteers ___ run the summer events.",
+   "term": "in order to",
+   "example": "The club needs more volunteers in order to run the summer events."
+  }
+ },
+ {
+  "card": "t:look-after",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "cuidar (a una persona o un animal)",
+   "cloze": "Could you ___ my cat while I'm away?",
+   "term": "look after",
+   "example": "Could you look after my cat while I'm away?"
+  }
+ },
+ {
+  "card": "t:due-to",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "debido a (+ sustantivo)",
+   "cloze": "The flight was cancelled ___ bad weather.",
+   "term": "due to",
+   "example": "The flight was cancelled due to bad weather."
+  }
+ },
+ {
+  "card": "t:look-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "buscar (una palabra, un dato)",
+   "cloze": "If you don't know a word, ___ in the dictionary.",
+   "term": "look sth up",
+   "example": "If you don't know a word, look it up in the dictionary."
+  }
+ },
+ {
+  "card": "t:instead-of",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "en lugar de (+ -ing)",
+   "cloze": "Why don't you cycle to work ___ driving?",
+   "term": "instead of + -ing",
+   "example": "Why don't you cycle to work instead of driving?"
+  }
+ },
+ {
+  "card": "t:fill-in",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "rellenar (un formulario)",
+   "cloze": "Please ___ the form and return it to reception.",
+   "term": "fill in",
+   "example": "Please fill in the form and return it to reception."
+  }
+ },
+ {
+  "card": "t:as-soon-as",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "en cuanto (+ presente, nunca futuro)",
+   "cloze": "I'll call you ___ I arrive.",
+   "term": "as soon as",
+   "example": "I'll call you as soon as I arrive."
+  }
+ },
+ {
+  "card": "t:cut-down-on",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "reducir (el consumo de)",
+   "cloze": "I'm trying to ___ sugar.",
+   "term": "cut down on",
+   "example": "I'm trying to cut down on sugar."
+  }
+ },
+ {
+  "card": "t:in-the-end",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "al final (después de dudar o barajar opciones)",
+   "cloze": "We thought about going to Lisbon, but ___ we stayed at home.",
+   "term": "in the end",
+   "example": "We thought about going to Lisbon, but in the end we stayed at home."
+  }
+ },
+ {
+  "card": "t:get-rid-of",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "deshacerse de",
+   "cloze": "We need to ___ some old furniture before we move.",
+   "term": "get rid of",
+   "example": "We need to get rid of some old furniture before we move."
+  }
+ },
+ {
+  "card": "t:since-reason",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "ya que / puesto que (causa)",
+   "cloze": "___ you're not busy, could you help me with these boxes?",
+   "term": "since / as",
+   "example": "Since you're not busy, could you help me with these boxes?"
+  }
+ },
+ {
+  "card": "t:make-up-your-mind",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "decidirse",
+   "cloze": "I can't ___ about which course to take.",
+   "term": "make up your mind",
+   "example": "I can't make up my mind about which course to take."
+  }
+ },
+ {
+  "card": "t:as-well-as",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "además de / así como",
+   "cloze": "She speaks French ___ German and Italian.",
+   "term": "as well as",
+   "example": "She speaks French as well as German and Italian."
+  }
+ },
+ {
+  "card": "t:point-out",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "señalar / hacer notar (un dato, un error)",
+   "cloze": "She ___ that the report contained several errors.",
+   "term": "point out",
+   "example": "She pointed out that the report contained several errors."
+  }
+ },
+ {
+  "card": "t:apart-from",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "aparte de / salvo",
+   "cloze": "___ the food, everything about the hotel was perfect.",
+   "term": "apart from",
+   "example": "Apart from the food, everything about the hotel was perfect."
+  }
+ },
+ {
+  "card": "t:end-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "acabar (haciendo algo / en un sitio) sin haberlo planeado",
+   "cloze": "We ___ eating at home because every restaurant was full.",
+   "term": "end up (+ -ing)",
+   "example": "We ended up eating at home because every restaurant was full."
+  }
+ },
+ {
+  "card": "t:by-the-time",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "para cuando…",
+   "cloze": "___ we got to the cinema, the film had already started.",
+   "term": "by the time",
+   "example": "By the time we got to the cinema, the film had already started."
+  }
+ },
+ {
+  "card": "t:turn-out",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "resultar (ser)",
+   "cloze": "The film ___ to be much better than we expected.",
+   "term": "turn out (to be)",
+   "example": "The film turned out to be much better than we expected."
+  }
+ },
+ {
+  "card": "t:even-if",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "aunque (hipotético: incluso si…)",
+   "cloze": "I wouldn't move to London ___ they doubled my salary.",
+   "term": "even if",
+   "example": "I wouldn't move to London even if they doubled my salary."
+  }
+ },
+ {
+  "card": "t:bring-up-topic",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "sacar (un tema)",
+   "cloze": "She ___ the issue of money during dinner.",
+   "term": "bring up (a topic)",
+   "example": "She brought up the issue of money during dinner."
+  }
+ },
+ {
+  "card": "t:otherwise",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "si no / de lo contrario",
+   "cloze": "Hurry up, ___ we'll be late.",
+   "term": "otherwise",
+   "example": "Hurry up, otherwise we'll be late."
+  }
+ },
+ {
+  "card": "t:bring-up-child",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "criar (a un niño)",
+   "cloze": "I was ___ in a small town near Toledo.",
+   "term": "bring up (a child)",
+   "example": "I was brought up in a small town near Toledo."
+  }
+ },
+ {
+  "card": "t:in-fact",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "de hecho (para reforzar o corregir lo anterior)",
+   "cloze": "The train isn't expensive. ___, it's cheaper than the coach.",
+   "term": "in fact",
+   "example": "The train isn't expensive. In fact, it's cheaper than the coach."
+  }
+ },
+ {
+  "card": "t:get-over",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "recuperarse de / superar (una enfermedad, un disgusto)",
+   "cloze": "It took me two weeks to ___ the flu.",
+   "term": "get over",
+   "example": "It took me two weeks to get over the flu."
+  }
+ },
+ {
+  "card": "t:after-all",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "al fin y al cabo / después de todo",
+   "cloze": "Don't be so hard on him – ___, it's only his first week.",
+   "term": "after all",
+   "example": "Don't be so hard on him – after all, it's only his first week."
+  }
+ },
+ {
+  "card": "t:take-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "empezar a practicar (un hobby, un deporte)",
+   "cloze": "I ___ running last year and now I'm training for a half marathon.",
+   "term": "take up",
+   "example": "I took up running last year and now I'm training for a half marathon."
+  }
+ },
+ {
+  "card": "t:according-to",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "según (una fuente; nunca «according to me»)",
+   "cloze": "___ the forecast, it's going to rain all weekend.",
+   "term": "according to",
+   "example": "According to the forecast, it's going to rain all weekend."
+  }
+ },
+ {
+  "card": "t:pick-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "recoger (a alguien, normalmente en coche)",
+   "cloze": "I'll ___ at the airport at six.",
+   "term": "pick sb up",
+   "example": "I'll pick you up at the airport at six."
+  }
+ },
+ {
+  "card": "t:such-as",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "como (por ejemplo), delante de una lista",
+   "cloze": "I enjoy outdoor activities ___ hiking and kayaking.",
+   "term": "such as",
+   "example": "I enjoy outdoor activities such as hiking and kayaking."
+  }
+ },
+ {
+  "card": "t:drop-off",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "dejar (a alguien en un sitio, con el coche)",
+   "cloze": "Could you ___ at the station on your way?",
+   "term": "drop sb off",
+   "example": "Could you drop me off at the station on your way?"
+  }
+ },
+ {
+  "card": "t:not-only-but-also",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "no solo… sino también…",
+   "cloze": "The new gym is ___ cheaper ___ closer to my office.",
+   "term": "not only… but also…",
+   "example": "The new gym is not only cheaper but also closer to my office."
+  }
+ },
+ {
+  "card": "t:break-down",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "averiarse (un coche, una máquina)",
+   "cloze": "Our car ___ on the motorway.",
+   "term": "break down",
+   "example": "Our car broke down on the motorway."
+  }
+ },
+ {
+  "card": "t:meanwhile",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "mientras tanto",
+   "cloze": "Dad was cooking in the kitchen. ___, the children were decorating the tree.",
+   "term": "Meanwhile, …",
+   "example": "Dad was cooking in the kitchen. Meanwhile, the children were decorating the tree."
+  }
+ },
+ {
+  "card": "t:go-off",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "sonar (una alarma, un despertador)",
+   "cloze": "My alarm didn't ___ this morning, so I was late.",
+   "term": "go off",
+   "example": "My alarm didn't go off this morning, so I was late."
+  }
+ },
+ {
+  "card": "t:in-other-words",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "es decir / dicho de otro modo",
+   "cloze": "The course is very intensive – ___, you'll have very little free time.",
+   "term": "in other words",
+   "example": "The course is very intensive – in other words, you'll have very little free time."
+  }
+ },
+ {
+  "card": "t:hand-in",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "entregar (un trabajo, un documento)",
+   "cloze": "You have to ___ the essay by Friday.",
+   "term": "hand in",
+   "example": "You have to hand in the essay by Friday."
+  }
+ },
+ {
+  "card": "t:even-so",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "aun así (sobre todo hablando)",
+   "cloze": "The hotel was expensive. ___, we'd definitely stay there again.",
+   "term": "Even so, …",
+   "example": "The hotel was expensive. Even so, we'd definitely stay there again."
+  }
+ },
+ {
+  "card": "t:regardless-of",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "independientemente de / sin importar",
+   "cloze": "All members pay the same fee, ___ age.",
+   "term": "regardless of",
+   "example": "All members pay the same fee, regardless of age."
+  }
+ },
+ {
+  "card": "t:work-out",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "salir bien (al final)",
+   "cloze": "Don't worry – I'm sure everything will ___ in the end.",
+   "term": "work out",
+   "example": "Don't worry – I'm sure everything will work out in the end."
+  }
+ },
+ {
+  "card": "t:besides",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "además, por otra parte (otra razón más para no hacer algo)",
+   "cloze": "I don't feel like going out tonight. ___, I haven't got any money.",
+   "term": "Besides, …",
+   "example": "I don't feel like going out tonight. Besides, I haven't got any money."
+  }
+ },
+ {
+  "card": "t:come-across",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "encontrar (algo) por casualidad",
+   "cloze": "I ___ some old photos while I was tidying my room.",
+   "term": "come across",
+   "example": "I came across some old photos while I was tidying my room."
+  }
+ },
+ {
+  "card": "t:as-for",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "y en cuanto a… / y respecto a… (pasar al siguiente punto)",
+   "cloze": "The hotel was lovely. ___ the food, it was absolutely delicious.",
+   "term": "As for…",
+   "example": "The hotel was lovely. As for the food, it was absolutely delicious."
+  }
+ },
+ {
+  "card": "t:run-into",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "encontrarse con alguien por casualidad",
+   "cloze": "I ___ an old school friend at the supermarket.",
+   "term": "run into / bump into",
+   "example": "I ran into an old school friend at the supermarket."
+  }
+ },
+ {
+  "card": "t:at-last",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "¡por fin! (alivio tras esperar; ≠ «por último», que es «finally / lastly»)",
+   "cloze": "___! I've been waiting for this parcel for three weeks.",
+   "term": "at last",
+   "example": "At last! I've been waiting for this parcel for three weeks."
+  }
+ },
+ {
+  "card": "t:go-through",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "pasar por (una mala época)",
+   "cloze": "She's ___ a difficult time at the moment.",
+   "term": "go through",
+   "example": "She's going through a difficult time at the moment."
+  }
+ },
+ {
+  "card": "t:not-to-mention",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "por no hablar de / y eso sin contar…",
+   "cloze": "The flat is tiny, ___ the noise from the street.",
+   "term": "not to mention",
+   "example": "The flat is tiny, not to mention the noise from the street."
+  }
+ },
+ {
+  "card": "t:let-down",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "decepcionar / fallar (a alguien)",
+   "cloze": "I promised to help him, and I don't want to ___.",
+   "term": "let sb down",
+   "example": "I promised to help him, and I don't want to let him down."
+  }
+ },
+ {
+  "card": "t:back-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "hacer una copia de seguridad",
+   "cloze": "Remember to ___ your files regularly.",
+   "term": "back up",
+   "example": "Remember to back up your files regularly."
+  }
+ },
+ {
+  "card": "t:sign-up",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "apuntarse / inscribirse (en)",
+   "cloze": "I've ___ for a cookery course on Tuesday evenings.",
+   "term": "sign up (for)",
+   "example": "I've signed up for a cookery course on Tuesday evenings."
+  }
+ },
+ {
+  "card": "t:drop-out",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "dejar (los estudios, un curso) a medias",
+   "cloze": "He ___ of university in his second year.",
+   "term": "drop out (of)",
+   "example": "He dropped out of university in his second year."
+  }
+ },
+ {
+  "card": "t:get-by",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "apañárselas / defenderse (con lo justo)",
+   "cloze": "My Italian isn't perfect, but I can ___.",
+   "term": "get by",
+   "example": "My Italian isn't perfect, but I can get by."
+  }
+ },
+ {
+  "card": "t:keep-up-with",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "seguir el ritmo de / estar al día de",
+   "cloze": "It's hard to ___ all the changes in technology.",
+   "term": "keep up with",
+   "example": "It's hard to keep up with all the changes in technology."
+  }
+ },
+ {
+  "card": "t:come-down-with",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "pillar / caer enfermo de (algo leve)",
+   "cloze": "I think I'm ___ a cold.",
+   "term": "come down with",
+   "example": "I think I'm coming down with a cold."
+  }
+ },
+ {
+  "card": "t:take-after",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "parecerse a (un familiar)",
+   "cloze": "She really ___ her mother – they're both very calm.",
+   "term": "take after",
+   "example": "She really takes after her mother – they're both very calm."
+  }
+ },
+ {
+  "card": "t:go-ahead",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "seguir adelante / celebrarse (según lo previsto)",
+   "cloze": "The council has approved the plans, so the new stadium will ___.",
+   "term": "go ahead",
+   "example": "The council has approved the plans, so the new stadium will go ahead."
+  }
+ },
+ {
+  "card": "t:bring-forward",
+  "kind": "term",
+  "payload": {
+   "tag": "phrasal verb",
+   "prompt": "adelantar (una fecha, una reunión)",
+   "cloze": "The meeting has been ___ to Monday.",
+   "term": "bring forward",
+   "example": "The meeting has been brought forward to Monday."
+  }
+ }
+]

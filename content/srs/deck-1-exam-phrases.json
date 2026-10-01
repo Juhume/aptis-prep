@@ -1,0 +1,1234 @@
+[
+ {
+  "card": "t:it-looks-as-if",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "parece como si… / da la impresión de que… (especular a partir de lo que se ve)",
+   "cloze": "___ they've just finished a long walk, because they're sitting on the grass and drinking water.",
+   "term": "It looks as if… / It looks as though…",
+   "example": "It looks as if they've just finished a long walk, because they're sitting on the grass and drinking water."
+  }
+ },
+ {
+  "card": "t:as-far-as-im-concerned",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "en lo que a mí respecta / para mí (dar tu opinión con firmeza)",
+   "cloze": "___, public transport should be free for students.",
+   "term": "As far as I'm concerned, …",
+   "example": "As far as I'm concerned, public transport should be free for students."
+  }
+ },
+ {
+  "card": "t:would-be-grateful-if-you-could",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "le agradecería que pudiera… (petición formal)",
+   "cloze": "___ send me a full refund as soon as possible.",
+   "term": "I would be grateful if you could…",
+   "example": "I would be grateful if you could send me a full refund as soon as possible."
+  }
+ },
+ {
+  "card": "t:whereas",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "mientras que (contrastar las dos fotos en una sola frase)",
+   "cloze": "The first picture shows a busy city street, ___ the second one shows a quiet village square.",
+   "term": "…, whereas… (also: while)",
+   "example": "The first picture shows a busy city street, whereas the second one shows a quiet village square."
+  }
+ },
+ {
+  "card": "t:thats-an-interesting-question",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "qué pregunta tan interesante… (ganar unos segundos antes de responder)",
+   "cloze": "___. I suppose the answer depends on how old you are.",
+   "term": "That's an interesting question.",
+   "example": "That's an interesting question. I suppose the answer depends on how old you are."
+  }
+ },
+ {
+  "card": "t:in-the-background",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "al fondo (de la foto)",
+   "cloze": "___ you can see some mountains covered in snow.",
+   "term": "in the background",
+   "example": "In the background you can see some mountains covered in snow."
+  }
+ },
+ {
+  "card": "t:writing-to-express-concern",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "le escribo para expresarle mi preocupación por…",
+   "cloze": "___ the proposed changes to the opening hours.",
+   "term": "I am writing to express my concern about…",
+   "example": "I am writing to express my concern about the proposed changes to the opening hours."
+  }
+ },
+ {
+  "card": "t:what-both-pictures-have-in-common",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "lo que tienen en común las dos fotos es que…",
+   "cloze": "___ the people are spending their free time outdoors.",
+   "term": "What both pictures have in common is that…",
+   "example": "What both pictures have in common is that the people are spending their free time outdoors."
+  }
+ },
+ {
+  "card": "t:having-said-that",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "dicho esto / aun así (matizar lo que acabas de decir)",
+   "cloze": "I love living in the city. ___, I'd move to the coast tomorrow if I could work remotely.",
+   "term": "Having said that, …",
+   "example": "I love living in the city. Having said that, I'd move to the coast tomorrow if I could work remotely."
+  }
+ },
+ {
+  "card": "t:do-you-fancy",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "¿te apetece…? / ¿te animas a…? (proponer un plan a un amigo)",
+   "cloze": "___ going to the cinema on Friday night?",
+   "term": "(Do you) fancy + -ing…?",
+   "example": "Do you fancy going to the cinema on Friday night?"
+  }
+ },
+ {
+  "card": "t:judging-by",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "a juzgar por…",
+   "cloze": "___ their uniforms, they're probably nurses on a break.",
+   "term": "judging by / judging from…",
+   "example": "Judging by their uniforms, they're probably nurses on a break."
+  }
+ },
+ {
+  "card": "t:look-forward-to-hearing",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "quedo a la espera de su respuesta (cierre formal)",
+   "cloze": "Thank you for your attention. ___.",
+   "term": "I look forward to hearing from you.",
+   "example": "Thank you for your attention. I look forward to hearing from you."
+  }
+ },
+ {
+  "card": "t:unlike",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "a diferencia de… (+ sustantivo)",
+   "cloze": "___ the people in the first picture, the couple in the second one are eating at home.",
+   "term": "Unlike…",
+   "example": "Unlike the people in the first picture, the couple in the second one are eating at home."
+  }
+ },
+ {
+  "card": "t:let-me-think",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "a ver, déjame pensar… (ganar tiempo con naturalidad)",
+   "cloze": "___… I'd say the best day of my life was when I finished university.",
+   "term": "Let me think… / Let me see…",
+   "example": "Let me think… I'd say the best day of my life was when I finished university."
+  }
+ },
+ {
+  "card": "t:i-cant-believe",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "¡no me puedo creer que…! (reaccionar a una noticia)",
+   "cloze": "___ they've cancelled the trip at the last minute!",
+   "term": "I can't believe (that)…!",
+   "example": "I can't believe they've cancelled the trip at the last minute!"
+  }
+ },
+ {
+  "card": "t:they-seem-to-be",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "parecen estar + gerundio (lo que hace la gente de la foto)",
+   "cloze": "Nobody is looking at their phones, and ___ having a really good time.",
+   "term": "They seem to be + -ing",
+   "example": "Nobody is looking at their phones, and they seem to be having a really good time."
+  }
+ },
+ {
+  "card": "t:the-main-difference",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "la principal diferencia es que…",
+   "cloze": "___ one class is outdoors and the other is in a traditional classroom.",
+   "term": "The main difference is that…",
+   "example": "The main difference is that one class is outdoors and the other is in a traditional classroom."
+  }
+ },
+ {
+  "card": "t:all-things-considered",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "teniéndolo todo en cuenta / en definitiva (para concluir)",
+   "cloze": "___, I think moving abroad was the best decision I've ever made.",
+   "term": "All things considered, …",
+   "example": "All things considered, I think moving abroad was the best decision I've ever made."
+  }
+ },
+ {
+  "card": "t:yours-faithfully",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "atentamente (despedida si empezaste con «Dear Sir or Madam», sin nombre)",
+   "cloze": "My email began 'Dear Sir or Madam', so I ended it with '___'.",
+   "term": "Yours faithfully,",
+   "example": "My email began 'Dear Sir or Madam', so I ended it with 'Yours faithfully'."
+  }
+ },
+ {
+  "card": "t:yours-sincerely",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "atentamente (despedida si empezaste con el apellido: «Dear Ms Clark»)",
+   "cloze": "My email began 'Dear Ms Clark', so I ended it with '___'.",
+   "term": "Yours sincerely,",
+   "example": "My email began 'Dear Ms Clark', so I ended it with 'Yours sincerely'."
+  }
+ },
+ {
+  "card": "t:why-dont-we",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "¿y si…? / ¿por qué no…? (sugerir algo a un amigo)",
+   "cloze": "___ ask the organisers for a refund?",
+   "term": "Why don't we + infinitive?",
+   "example": "Why don't we ask the organisers for a refund?"
+  }
+ },
+ {
+  "card": "t:must-be-deduction",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "debe de ser / debe de estar (deducción casi segura)",
+   "cloze": "It's snowing and they're wearing thick coats, so it ___ winter.",
+   "term": "must be",
+   "example": "It's snowing and they're wearing thick coats, so it must be winter."
+  }
+ },
+ {
+  "card": "t:cant-be-deduction",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "no puede ser / no puede estar (deducción negativa; nunca «mustn't be»)",
+   "cloze": "They're all wearing T-shirts and shorts, so it ___ very cold.",
+   "term": "can't be",
+   "example": "They're all wearing T-shirts and shorts, so it can't be very cold."
+  }
+ },
+ {
+  "card": "t:moving-on-to",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "pasando a… (enlazar con la siguiente pregunta o punto)",
+   "cloze": "___ your second question, I have to admit I felt quite nervous at first.",
+   "term": "Moving on to…",
+   "example": "Moving on to your second question, I have to admit I felt quite nervous at first."
+  }
+ },
+ {
+  "card": "t:would-like-to-suggest-that",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "me gustaría sugerir que…",
+   "cloze": "___ the club holds a meeting to discuss the new fees.",
+   "term": "I would like to suggest that…",
+   "example": "I would like to suggest that the club holds a meeting to discuss the new fees."
+  }
+ },
+ {
+  "card": "t:worth-bearing-in-mind",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "conviene tener en cuenta que…",
+   "cloze": "___ not everyone can afford to travel abroad.",
+   "term": "It's worth bearing in mind that…",
+   "example": "It's worth bearing in mind that not everyone can afford to travel abroad."
+  }
+ },
+ {
+  "card": "t:from-my-point-of-view",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "desde mi punto de vista (ojo: nunca «in my point of view»)",
+   "cloze": "___, working from home has more advantages than disadvantages.",
+   "term": "From my point of view, …",
+   "example": "From my point of view, working from home has more advantages than disadvantages."
+  }
+ },
+ {
+  "card": "t:compared-to",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "comparado con / en comparación con…",
+   "cloze": "___ the supermarket, the market looks much more lively.",
+   "term": "compared to / compared with",
+   "example": "Compared to the supermarket, the market looks much more lively."
+  }
+ },
+ {
+  "card": "t:in-the-foreground",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "en primer plano",
+   "cloze": "___ there's a man holding a cup of coffee.",
+   "term": "in the foreground",
+   "example": "In the foreground there's a man holding a cup of coffee."
+  }
+ },
+ {
+  "card": "t:how-about",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "¿qué te parece si…? (sugerencia; va con -ing)",
+   "cloze": "___ organising our own trip instead?",
+   "term": "How about + -ing?",
+   "example": "How about organising our own trip instead?"
+  }
+ },
+ {
+  "card": "t:writing-to-complain",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "le escribo para presentar una queja sobre…",
+   "cloze": "___ the poor service I received at your Oxford Street branch.",
+   "term": "I am writing to complain about…",
+   "example": "I am writing to complain about the poor service I received at your Oxford Street branch."
+  }
+ },
+ {
+  "card": "t:start-by",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "me gustaría empezar hablando de… (start by + -ing)",
+   "cloze": "___ talking about the first time I travelled alone.",
+   "term": "I'd like to start by + -ing",
+   "example": "I'd like to start by talking about the first time I travelled alone."
+  }
+ },
+ {
+  "card": "t:reminds-me-of",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "me recuerda a… (relacionar la foto con tu experiencia)",
+   "cloze": "This picture ___ the summer I spent working in a café in Brighton.",
+   "term": "It reminds me of…",
+   "example": "This picture reminds me of the summer I spent working in a café in Brighton."
+  }
+ },
+ {
+  "card": "t:id-rather",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "preferiría + infinitivo (… antes que …)",
+   "cloze": "___ travel by train than drive, because I can read on the way.",
+   "term": "I'd rather + infinitive (than…)",
+   "example": "I'd rather travel by train than drive, because I can read on the way."
+  }
+ },
+ {
+  "card": "t:the-thing-is",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "lo que pasa es que…",
+   "cloze": "I'd love to travel more. ___, I never seem to have enough time.",
+   "term": "The thing is, …",
+   "example": "I'd love to travel more. The thing is, I never seem to have enough time."
+  }
+ },
+ {
+  "card": "t:would-it-be-possible-to",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "¿sería posible…? (petición formal)",
+   "cloze": "___ move the meeting to the following week?",
+   "term": "Would it be possible to…?",
+   "example": "Would it be possible to move the meeting to the following week?"
+  }
+ },
+ {
+  "card": "t:they-look-adjective",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "parecen + adjetivo (cansados, contentos…)",
+   "cloze": "___ a bit tired, as if they've been working all day.",
+   "term": "They look + adjective",
+   "example": "They look a bit tired, as if they've been working all day."
+  }
+ },
+ {
+  "card": "t:they-look-like-noun",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "parecen + sustantivo (turistas, compañeros de trabajo…)",
+   "cloze": "___ tourists, because they're holding a map and taking photos.",
+   "term": "They look like + noun",
+   "example": "They look like tourists, because they're holding a map and taking photos."
+  }
+ },
+ {
+  "card": "t:i-remember-a-time-when",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "recuerdo una vez que… (empezar a contar una experiencia)",
+   "cloze": "___ I had to give a presentation in English with no preparation at all.",
+   "term": "I remember a time when…",
+   "example": "I remember a time when I had to give a presentation in English with no preparation at all."
+  }
+ },
+ {
+  "card": "t:not-as-as",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "no es tan ruidoso como… (comparar con «not as… as»)",
+   "cloze": "The village ___ the city, but there's much less to do.",
+   "term": "not as + adjective + as",
+   "example": "The village isn't as noisy as the city, but there's much less to do."
+  }
+ },
+ {
+  "card": "t:thanks-for-your-email",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "gracias por tu correo (arranque informal)",
+   "cloze": "Hi Laura, ___! It was great to hear from you.",
+   "term": "Thanks for your email!",
+   "example": "Hi Laura, thanks for your email! It was great to hear from you."
+  }
+ },
+ {
+  "card": "t:hard-to-tell",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "es difícil saberlo, pero… (cuando la foto no lo deja claro)",
+   "cloze": "___, but I think it might be early in the morning.",
+   "term": "It's hard to tell, but…",
+   "example": "It's hard to tell, but I think it might be early in the morning."
+  }
+ },
+ {
+  "card": "t:on-the-one-hand",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "por un lado…; por otro (lado)…",
+   "cloze": "___, the train is faster; ___, the car is more flexible.",
+   "term": "On the one hand…; on the other hand…",
+   "example": "On the one hand, the train is faster; on the other hand, the car is more flexible."
+  }
+ },
+ {
+  "card": "t:thats-why",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "por eso… (ojo: no «for that»)",
+   "cloze": "I work long hours during the week. ___ I try to switch off completely at weekends.",
+   "term": "That's why…",
+   "example": "I work long hours during the week. That's why I try to switch off completely at weekends."
+  }
+ },
+ {
+  "card": "t:if-i-had-to-choose",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "si tuviera que elegir, me quedaría con…",
+   "cloze": "___ go for the market rather than the supermarket.",
+   "term": "If I had to choose, I'd…",
+   "example": "If I had to choose, I'd go for the market rather than the supermarket."
+  }
+ },
+ {
+  "card": "t:do-not-hesitate",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "no dude en ponerse en contacto conmigo",
+   "cloze": "___ if you need any further information.",
+   "term": "Please do not hesitate to contact me…",
+   "example": "Please do not hesitate to contact me if you need any further information."
+  }
+ },
+ {
+  "card": "t:on-the-left",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "a la izquierda (de la foto) (ojo con la preposición)",
+   "cloze": "___ there's a woman checking her mobile.",
+   "term": "on the left (of the picture)",
+   "example": "On the left there's a woman checking her mobile."
+  }
+ },
+ {
+  "card": "t:at-the-bottom",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "en la parte de abajo (de la foto)",
+   "cloze": "___ you can see part of a table full of food.",
+   "term": "at the bottom (of the picture)",
+   "example": "At the bottom of the picture you can see part of a table full of food."
+  }
+ },
+ {
+  "card": "t:id-say",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "yo diría que… (suposición prudente: edad, lugar, hora…)",
+   "cloze": "___ they're in their thirties, more or less.",
+   "term": "I'd say (that)…",
+   "example": "I'd say they're in their thirties, more or less."
+  }
+ },
+ {
+  "card": "t:might-be",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "puede que sean… / a lo mejor son… (posibilidad)",
+   "cloze": "___ colleagues rather than friends, because they're all wearing suits.",
+   "term": "They might be… / They could be…",
+   "example": "They might be colleagues rather than friends, because they're all wearing suits."
+  }
+ },
+ {
+  "card": "t:there-seems-to-be",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "parece que hay…",
+   "cloze": "___ some kind of celebration going on, maybe a birthday.",
+   "term": "There seems to be…",
+   "example": "There seems to be some kind of celebration going on, maybe a birthday."
+  }
+ },
+ {
+  "card": "t:what-strikes-me",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p2",
+   "prompt": "lo que más me llama la atención es…",
+   "cloze": "___ how relaxed everyone looks.",
+   "term": "What strikes me most is…",
+   "example": "What strikes me most is how relaxed everyone looks."
+  }
+ },
+ {
+  "card": "t:far-plus-comparative",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "mucho más barato (intensificar un comparativo; nunca «very cheaper»)",
+   "cloze": "Cycling is ___ than driving, and it's better for you too.",
+   "term": "much / far + comparative",
+   "example": "Cycling is far cheaper than driving, and it's better for you too."
+  }
+ },
+ {
+  "card": "t:different-from",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "distinto de / diferente a…",
+   "cloze": "Life in the countryside is very ___ life in a big city.",
+   "term": "different from",
+   "example": "Life in the countryside is very different from life in a big city."
+  }
+ },
+ {
+  "card": "t:neither-of-them",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "ninguno de los dos (sin doble negación)",
+   "cloze": "___ looks very happy, to be honest.",
+   "term": "Neither of them…",
+   "example": "Neither of them looks very happy, to be honest."
+  }
+ },
+ {
+  "card": "t:in-terms-of",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "en términos de… / desde el punto de vista de (precio, tiempo…)",
+   "cloze": "___ cost, the train is much more expensive than the coach.",
+   "term": "in terms of…",
+   "example": "In terms of cost, the train is much more expensive than the coach."
+  }
+ },
+ {
+  "card": "t:one-advantage-is",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "una ventaja de… es que…",
+   "cloze": "___ working from home ___ you don't waste time commuting.",
+   "term": "One advantage of… is that…",
+   "example": "One advantage of working from home is that you don't waste time commuting."
+  }
+ },
+ {
+  "card": "t:the-downside",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p3",
+   "prompt": "lo malo / el inconveniente es que…",
+   "cloze": "The bus is cheap and fast. ___ it's always packed in the morning.",
+   "term": "The downside is that…",
+   "example": "The bus is cheap and fast. The downside is that it's always packed in the morning."
+  }
+ },
+ {
+  "card": "t:i-strongly-believe",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "estoy convencido de que…",
+   "cloze": "___ everyone should learn to cook basic meals at school.",
+   "term": "I strongly believe (that)…",
+   "example": "I strongly believe that everyone should learn to cook basic meals at school."
+  }
+ },
+ {
+  "card": "t:there-is-no-doubt",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "no cabe duda de que…",
+   "cloze": "___ smartphones have changed the way we communicate.",
+   "term": "There's no doubt that…",
+   "example": "There's no doubt that smartphones have changed the way we communicate."
+  }
+ },
+ {
+  "card": "t:see-your-point",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "entiendo lo que dices, pero… (discrepar con educación)",
+   "cloze": "___ I don't think banning cars is the answer.",
+   "term": "I see your point, but…",
+   "example": "I see your point, but I don't think banning cars is the answer."
+  }
+ },
+ {
+  "card": "t:agree-up-to-a-point",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "estoy de acuerdo hasta cierto punto",
+   "cloze": "___, but there are other factors to consider.",
+   "term": "I agree up to a point",
+   "example": "I agree up to a point, but there are other factors to consider."
+  }
+ },
+ {
+  "card": "t:couldnt-agree-more",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "estoy totalmente de acuerdo (fórmula idiomática)",
+   "cloze": "'Public transport should be cheaper.' '___.'",
+   "term": "I couldn't agree more.",
+   "example": "'Public transport should be cheaper.' 'I couldn't agree more.'"
+  }
+ },
+ {
+  "card": "t:double-edged-sword",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "es un arma de doble filo",
+   "cloze": "Social media ___: it connects people, but it can also make them feel lonely.",
+   "term": "It's a double-edged sword.",
+   "example": "Social media is a double-edged sword: it connects people, but it can also make them feel lonely."
+  }
+ },
+ {
+  "card": "t:advantages-outweigh",
+  "kind": "term",
+  "payload": {
+   "tag": "opinion",
+   "prompt": "las ventajas superan a los inconvenientes",
+   "cloze": "Overall, I think ___.",
+   "term": "The advantages outweigh the disadvantages.",
+   "example": "Overall, I think the advantages outweigh the disadvantages."
+  }
+ },
+ {
+  "card": "t:dear-sir-or-madam",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "muy señor/a mío/a (saludo formal si no sabes el nombre)",
+   "cloze": "___, I am writing to enquire about your evening courses.",
+   "term": "Dear Sir or Madam,",
+   "example": "Dear Sir or Madam, I am writing to enquire about your evening courses."
+  }
+ },
+ {
+  "card": "t:dear-ms-surname",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "estimada señora Clark (tratamiento + APELLIDO, nunca el nombre de pila)",
+   "cloze": "___, thank you for your email of 3 May.",
+   "term": "Dear Ms + surname,",
+   "example": "Dear Ms Clark, thank you for your email of 3 May."
+  }
+ },
+ {
+  "card": "t:kind-regards",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "un cordial saludo (despedida formal pero cercana, la más habitual en emails)",
+   "cloze": "Thank you again for your help. ___, Marta Gil",
+   "term": "Kind regards, / Best regards,",
+   "example": "Thank you again for your help. Kind regards, Marta Gil"
+  }
+ },
+ {
+  "card": "t:with-regard-to",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "le escribo en relación con… (arranque formal)",
+   "cloze": "___ your advertisement for a part-time receptionist.",
+   "term": "I am writing with regard to…",
+   "example": "I am writing with regard to your advertisement for a part-time receptionist."
+  }
+ },
+ {
+  "card": "t:disappointed-to-learn",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "me decepcionó mucho saber que…",
+   "cloze": "___ the course had been cancelled without notice.",
+   "term": "I was extremely disappointed to learn that…",
+   "example": "I was extremely disappointed to learn that the course had been cancelled without notice."
+  }
+ },
+ {
+  "card": "t:fully-understand-however",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "entiendo perfectamente que…; sin embargo, … (conceder y luego quejarte)",
+   "cloze": "___ costs have risen; ___, a 40% increase seems excessive.",
+   "term": "I fully understand that…; however, …",
+   "example": "I fully understand that costs have risen; however, a 40% increase seems excessive."
+  }
+ },
+ {
+  "card": "t:best-solution-would-be",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "la mejor solución sería…",
+   "cloze": "In my view, ___ move the event to a larger venue.",
+   "term": "The best solution would be to…",
+   "example": "In my view, the best solution would be to move the event to a larger venue."
+  }
+ },
+ {
+  "card": "t:ask-you-to-reconsider",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "le ruego que reconsidere (su decisión)",
+   "cloze": "___ your decision to close the swimming pool.",
+   "term": "I would (therefore) ask you to reconsider…",
+   "example": "I would therefore ask you to reconsider your decision to close the swimming pool."
+  }
+ },
+ {
+  "card": "t:long-standing-member",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "como socio desde hace muchos años, …",
+   "cloze": "___ of the club, I feel I should have been consulted.",
+   "term": "As a long-standing member, …",
+   "example": "As a long-standing member of the club, I feel I should have been consulted."
+  }
+ },
+ {
+  "card": "t:considerable-inconvenience",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "esto me ha causado muchas molestias",
+   "cloze": "The delay ___, as I had to cancel two appointments.",
+   "term": "This has caused me considerable inconvenience.",
+   "example": "The delay has caused me considerable inconvenience, as I had to cancel two appointments."
+  }
+ },
+ {
+  "card": "t:could-you-let-me-know-whether",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "¿podría indicarme si…? (pregunta indirecta: orden de frase afirmativa)",
+   "cloze": "___ the trip will be rescheduled?",
+   "term": "Could you please let me know whether…?",
+   "example": "Could you please let me know whether the trip will be rescheduled?"
+  }
+ },
+ {
+  "card": "t:disappointed-to-hear",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "me llevé un buen chasco al enterarme de que…",
+   "cloze": "___ the trip to the Lake District has been cancelled.",
+   "term": "I was really disappointed to hear (that)…",
+   "example": "I was really disappointed to hear that the trip to the Lake District has been cancelled."
+  }
+ },
+ {
+  "card": "t:a-bit-annoyed",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "estoy un poco molesto / mosqueado por… (ojo: nunca «molest»)",
+   "cloze": "To be honest, ___ the price increase.",
+   "term": "I'm a bit annoyed about…",
+   "example": "To be honest, I'm a bit annoyed about the price increase."
+  }
+ },
+ {
+  "card": "t:what-a-shame",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "¡qué pena! / ¡qué lástima!",
+   "cloze": "They've cancelled the concert. ___!",
+   "term": "What a shame! / What a pity!",
+   "example": "They've cancelled the concert. What a shame!"
+  }
+ },
+ {
+  "card": "t:if-i-were-you",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "yo que tú… / yo en tu lugar…",
+   "cloze": "___ complain to the manager straight away.",
+   "term": "If I were you, I'd…",
+   "example": "If I were you, I'd complain to the manager straight away."
+  }
+ },
+ {
+  "card": "t:might-be-a-good-idea",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "igual sería buena idea… (sugerir con suavidad)",
+   "cloze": "___ talk to the other members before we complain.",
+   "term": "It might be a good idea to…",
+   "example": "It might be a good idea to talk to the other members before we complain."
+  }
+ },
+ {
+  "card": "t:let-me-know-what-you-think",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "dime qué te parece / ya me dirás",
+   "cloze": "Anyway, that's my idea. ___!",
+   "term": "Let me know what you think.",
+   "example": "Anyway, that's my idea. Let me know what you think!"
+  }
+ },
+ {
+  "card": "t:main-reason",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "la principal razón es que…",
+   "cloze": "___ house prices have risen much faster than salaries.",
+   "term": "The main reason is that…",
+   "example": "The main reason is that house prices have risen much faster than salaries."
+  }
+ },
+ {
+  "card": "t:more-and-more-people",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "cada vez más gente (ojo: nunca «each time more»)",
+   "cloze": "___ are choosing to work from home.",
+   "term": "more and more people",
+   "example": "More and more people are choosing to work from home."
+  }
+ },
+ {
+  "card": "t:increasingly-difficult",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "cada vez es más difícil (para alguien)…",
+   "cloze": "___ for young people to rent a flat in the city centre.",
+   "term": "It's becoming increasingly difficult (for sb) to…",
+   "example": "It's becoming increasingly difficult for young people to rent a flat in the city centre."
+  }
+ },
+ {
+  "card": "t:in-the-long-run",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "a la larga / a largo plazo",
+   "cloze": "Learning a language is hard work, but it pays off ___.",
+   "term": "in the long run",
+   "example": "Learning a language is hard work, but it pays off in the long run."
+  }
+ },
+ {
+  "card": "t:to-sum-up",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "para resumir / en resumen (cerrar tu respuesta)",
+   "cloze": "___, I think the benefits of tourism are greater than the problems it causes.",
+   "term": "To sum up, …",
+   "example": "To sum up, I think the benefits of tourism are greater than the problems it causes."
+  }
+ },
+ {
+  "card": "t:give-you-an-example",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "te pongo un ejemplo (ojo: nunca «put an example»)",
+   "cloze": "___: last year my company let us work from home twice a week.",
+   "term": "Let me give you an example.",
+   "example": "Let me give you an example: last year my company let us work from home twice a week."
+  }
+ },
+ {
+  "card": "t:what-i-mean-is",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "lo que quiero decir es que… (aclarar; no «what I want to say»)",
+   "cloze": "___ that technology isn't good or bad in itself.",
+   "term": "What I mean is…",
+   "example": "What I mean is that technology isn't good or bad in itself."
+  }
+ },
+ {
+  "card": "t:at-first",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "al principio (y luego la cosa cambió)",
+   "cloze": "___ I was really nervous, but after a few minutes I started to relax.",
+   "term": "At first, …",
+   "example": "At first I was really nervous, but after a few minutes I started to relax."
+  }
+ },
+ {
+  "card": "t:mixture-of",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "sentí una mezcla de… y… (describir sentimientos)",
+   "cloze": "___ excitement ___ fear when I got on the plane.",
+   "term": "I felt a mixture of… and…",
+   "example": "I felt a mixture of excitement and fear when I got on the plane."
+  }
+ },
+ {
+  "card": "t:made-me-realise",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "me hizo darme cuenta de que… (sin «to»)",
+   "cloze": "That trip ___ how lucky I am to have a job I enjoy.",
+   "term": "It made me realise (that)…",
+   "example": "That trip made me realise how lucky I am to have a job I enjoy."
+  }
+ },
+ {
+  "card": "t:never-thought-about-it",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "nunca me lo había planteado (ganar tiempo)",
+   "cloze": "Hmm, ___, but I suppose I'd choose the countryside.",
+   "term": "I've never really thought about it.",
+   "example": "Hmm, I've never really thought about it, but I suppose I'd choose the countryside."
+  }
+ },
+ {
+  "card": "t:tricky-one",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "esa es difícil… (ante una pregunta complicada)",
+   "cloze": "Hmm, ___. I'd say both options have their advantages.",
+   "term": "That's a tricky one.",
+   "example": "Hmm, that's a tricky one. I'd say both options have their advantages."
+  }
+ },
+ {
+  "card": "t:not-sure-what-its-called",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "no sé cómo se llama, pero es una especie de… (cuando no te sale la palabra)",
+   "cloze": "___ tool for opening tins.",
+   "term": "I'm not sure what it's called, but it's a kind of…",
+   "example": "I'm not sure what it's called, but it's a kind of tool for opening tins."
+  }
+ },
+ {
+  "card": "t:or-rather",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "o mejor dicho… (corregirte sobre la marcha)",
+   "cloze": "It was in 2019, ___ early 2020, just before the pandemic.",
+   "term": "…, or rather, …",
+   "example": "It was in 2019, or rather early 2020, just before the pandemic."
+  }
+ },
+ {
+  "card": "t:off-the-top-of-my-head",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "así, sin pensarlo mucho / a bote pronto",
+   "cloze": "___, I'd say about thirty people came to the party.",
+   "term": "off the top of my head",
+   "example": "Off the top of my head, I'd say about thirty people came to the party."
+  }
+ },
+ {
+  "card": "t:if-i-remember-rightly",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "si no recuerdo mal",
+   "cloze": "___, it was a Saturday morning in May.",
+   "term": "If I remember rightly, …",
+   "example": "If I remember rightly, it was a Saturday morning in May."
+  }
+ },
+ {
+  "card": "t:first-thing-comes-to-mind",
+  "kind": "term",
+  "payload": {
+   "tag": "speaking p4",
+   "prompt": "lo primero que se me viene a la cabeza es…",
+   "cloze": "___ the trip I made to Scotland with my brother.",
+   "term": "The first thing that comes to mind is…",
+   "example": "The first thing that comes to mind is the trip I made to Scotland with my brother."
+  }
+ },
+ {
+  "card": "t:i-am-afraid-that",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "me temo que… (quejarte o dar una mala noticia con cortesía)",
+   "cloze": "___ the new timetable is not convenient for members who work.",
+   "term": "I am afraid (that)…",
+   "example": "I am afraid that the new timetable is not convenient for members who work."
+  }
+ },
+ {
+  "card": "t:come-to-my-attention",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "he tenido conocimiento de que… / me he enterado de que… (formal)",
+   "cloze": "___ members will no longer be able to bring guests.",
+   "term": "It has come to my attention that…",
+   "example": "It has come to my attention that members will no longer be able to bring guests."
+  }
+ },
+ {
+  "card": "t:on-behalf-of",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "le escribo en nombre de…",
+   "cloze": "___ the members of the photography group.",
+   "term": "I am writing on behalf of…",
+   "example": "I am writing on behalf of the members of the photography group."
+  }
+ },
+ {
+  "card": "t:take-comments-into-consideration",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "espero que tenga en cuenta mis comentarios",
+   "cloze": "___ when you make a final decision.",
+   "term": "I hope you will take my comments into consideration.",
+   "example": "I hope you will take my comments into consideration when you make a final decision."
+  }
+ },
+ {
+  "card": "t:find-it-unacceptable",
+  "kind": "term",
+  "payload": {
+   "tag": "email formal",
+   "prompt": "me parece inadmisible que…",
+   "cloze": "___ members were not informed earlier.",
+   "term": "I find it unacceptable that…",
+   "example": "I find it unacceptable that members were not informed earlier."
+  }
+ },
+ {
+  "card": "t:hope-youre-well",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "espero que estés bien (arranque informal)",
+   "cloze": "Hi Mark, ___. I'm writing because I need your advice.",
+   "term": "I hope you're well. / Hope you're doing well.",
+   "example": "Hi Mark, I hope you're well. I'm writing because I need your advice."
+  }
+ },
+ {
+  "card": "t:shall-we",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "¿quedamos…? / ¿hacemos…? (proponer un plan juntos)",
+   "cloze": "___ meet at the station at ten?",
+   "term": "Shall we + infinitive?",
+   "example": "Shall we meet at the station at ten?"
+  }
+ },
+ {
+  "card": "t:thinking-of",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "estoy pensando en + infinitivo (planes; ojo: nunca «thinking in»)",
+   "cloze": "___ leaving the club if they don't change the timetable.",
+   "term": "I'm thinking of + -ing",
+   "example": "I'm thinking of leaving the club if they don't change the timetable."
+  }
+ },
+ {
+  "card": "t:count-me-in",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "¡cuenta conmigo! / ¡me apunto!",
+   "cloze": "A quiz night on Friday? ___!",
+   "term": "Count me in!",
+   "example": "A quiz night on Friday? Count me in!"
+  }
+ },
+ {
+  "card": "t:anyway",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "bueno, en fin… (cambiar de tema o ir cerrando)",
+   "cloze": "___, I'd better go – I've got a meeting in five minutes.",
+   "term": "Anyway, …",
+   "example": "Anyway, I'd better go – I've got a meeting in five minutes."
+  }
+ },
+ {
+  "card": "t:say-hello-to",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "dale recuerdos a… (ojo: nunca «give memories»)",
+   "cloze": "___ your parents from me.",
+   "term": "Say hello to… / Give my love to…",
+   "example": "Say hello to your parents from me."
+  }
+ },
+ {
+  "card": "t:cant-wait-to-see-you",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "¡tengo muchísimas ganas de verte!",
+   "cloze": "Only three days to go until your visit – ___!",
+   "term": "I can't wait to see you!",
+   "example": "Only three days to go until your visit – I can't wait to see you!"
+  }
+ },
+ {
+  "card": "t:take-care",
+  "kind": "term",
+  "payload": {
+   "tag": "email informal",
+   "prompt": "cuídate (despedida informal)",
+   "cloze": "That's all for now. ___, and speak soon!",
+   "term": "Take care",
+   "example": "That's all for now. Take care, and speak soon!"
+  }
+ }
+]

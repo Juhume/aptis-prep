@@ -1,0 +1,282 @@
+{
+  "id": "listening-02",
+  "title": "Listening 2",
+  "p1": [
+    {
+      "question": "What is Emma's new house number?",
+      "options": ["23", "32", "33"],
+      "answer": 1,
+      "explain": "Emma dice «thirty-two Park Road»: 32. No inviertas las cifras (23): en inglés, como en español, primero va la decena, «thirty».",
+      "lines": [
+        {"v": "F1", "t": "Hi Grandad, it's Emma. I've moved into my new house at last!"},
+        {"v": "F1", "t": "The address is thirty-two Park Road. Come and visit me soon. Love you, bye!"}
+      ]
+    },
+    {
+      "question": "What time does Lily's swimming lesson start?",
+      "options": ["5.15", "5.45", "6.15"],
+      "answer": 0,
+      "explain": "Mark dice «a quarter past five»: las cinco y cuarto (5.15). Las 5.45 serían «a quarter to six».",
+      "lines": [
+        {"v": "M1", "t": "Hello, this is a message for Lily's mum. It's Mark from the sports centre."},
+        {"v": "M1", "t": "Just to let you know, from next week Lily's swimming lessons start at a quarter past five. See you then."}
+      ]
+    },
+    {
+      "question": "Where have they put the new TV?",
+      "options": ["in the kitchen", "in the living room", "in the bedroom"],
+      "answer": 0,
+      "explain": "El padre dice «We've put it in the kitchen». El salón sería lo habitual, pero no se menciona.",
+      "lines": [
+        {"v": "M4", "t": "Hi Becky, it's Dad. Good news, the new television arrived this morning."},
+        {"v": "M4", "t": "We've put it in the kitchen, so we can watch the news at breakfast. See you tonight!"}
+      ]
+    },
+    {
+      "question": "When is Kate going shopping?",
+      "options": ["on Monday", "on Tuesday", "on Wednesday"],
+      "answer": 2,
+      "explain": "Kate dice «I'm going on Wednesday afternoon». Ojo con «Wednesday» (la primera «d» no se pronuncia: WENZ-day) frente a «Tuesday».",
+      "lines": [
+        {"v": "F2", "t": "Hi Megan, it's Kate. I need to buy a dress for my cousin's wedding. Do you want to come with me?"},
+        {"v": "F2", "t": "I'm going on Wednesday afternoon, after work. Let me know!"}
+      ]
+    },
+    {
+      "question": "What is Paul making for dinner?",
+      "options": ["a fish pie", "a pizza", "a curry"],
+      "answer": 0,
+      "explain": "Paul dice «I'm making a fish pie». La pizza y el curry no se mencionan.",
+      "lines": [
+        {"v": "M3", "t": "Hi love, it's Paul. I'm leaving work early today, so I'll cook tonight."},
+        {"v": "M3", "t": "I'm making a fish pie. It'll be ready at seven. See you later!"}
+      ]
+    },
+    {
+      "question": "How will the woman get to the airport?",
+      "options": ["by taxi", "by train", "by car"],
+      "answer": 2,
+      "explain": "El taxi le parece carísimo y el tren de las 4.30, demasiado temprano; al final la lleva su hermano: «my brother's just offered to drive me».",
+      "lines": [
+        {"v": "F4", "t": "I need to be at the airport by six tomorrow morning. I was going to book a taxi, but have you seen the prices?"},
+        {"v": "M2", "t": "I know, they're crazy. Why don't you get the train? There's one at half past four."},
+        {"v": "F4", "t": "Half past four? That's far too early. Anyway, my brother's just offered to drive me, and he starts work at the airport at six, so it's no trouble for him."},
+        {"v": "M2", "t": "Perfect. That's much easier."}
+      ]
+    },
+    {
+      "question": "When will the sofa be delivered?",
+      "options": ["on Monday", "on Thursday", "on Saturday"],
+      "answer": 1,
+      "explain": "Tenía que llegar el lunes, pero el camión se averió y ahora lo traen «on Thursday»; aunque él trabaja, su vecina les abrirá. Preguntó por el sábado, pero no reparten los fines de semana.",
+      "lines": [
+        {"v": "F2", "t": "Has your new sofa arrived yet?"},
+        {"v": "M1", "t": "No, it was supposed to come on Monday, but they phoned to say the lorry had broken down. So now they're bringing it on Thursday."},
+        {"v": "F2", "t": "Thursday? But you're at work all day on Thursdays."},
+        {"v": "M1", "t": "I know, but my neighbour's got a key, so she'll let them in. I asked about Saturday, but they don't deliver at weekends."},
+        {"v": "F2", "t": "Well, at least you'll be able to sit on it at the weekend."}
+      ]
+    },
+    {
+      "question": "What sport does the woman do now?",
+      "options": ["yoga", "tennis", "swimming"],
+      "answer": 0,
+      "explain": "Dejó el tenis por la rodilla y ahora va a yoga «three times a week». La natación se la recomendaron y la probó una vez, pero no soportaba el agua fría y no piensa volver.",
+      "lines": [
+        {"v": "M3", "t": "Are you still playing tennis on Tuesdays?"},
+        {"v": "F1", "t": "No, I stopped last year because my knee was really hurting. A friend took me to her yoga class instead, and I love it. I go three times a week now."},
+        {"v": "M3", "t": "What about swimming? My doctor says it's the best thing for bad knees."},
+        {"v": "F1", "t": "Mine said the same, so I tried it once. But I couldn't stand the cold water, and I won't be going back."}
+      ]
+    },
+    {
+      "question": "Why was the woman's flight late?",
+      "options": ["an engine problem", "bad weather", "not enough staff"],
+      "answer": 1,
+      "explain": "Primero dijeron que faltaba personal y luego que había un problema de motor, pero «in the end it was neither»: había mucha nieve en Ginebra.",
+      "lines": [
+        {"v": "M4", "t": "You're back late! What happened?"},
+        {"v": "F3", "t": "The flight was delayed for three hours. First they told us there weren't enough staff, then someone said there was a problem with one of the engines."},
+        {"v": "M4", "t": "That doesn't sound good."},
+        {"v": "F3", "t": "No, but in the end it was neither. There was heavy snow in Geneva, and they had to clear the runway before anything could take off."}
+      ]
+    },
+    {
+      "question": "Which flat is the man going to rent?",
+      "options": ["near the station", "by the river", "on Hill Street"],
+      "answer": 2,
+      "explain": "El de la estación es un quinto sin ascensor, así que se queda con el de Hill Street («I'm taking the one on Hill Street»): pequeño, pero con alquiler razonable y jardín. El del río le habría encantado, pero es demasiado caro.",
+      "lines": [
+        {"v": "F2", "t": "So, which flat are you going to take? The one near the station?"},
+        {"v": "M4", "t": "I liked it, but it's on the fifth floor and there's no lift. So I'm taking the one on Hill Street. It's a bit small, but the rent's reasonable, and there's a little garden."},
+        {"v": "F2", "t": "Really? I was sure you'd choose the one by the river."},
+        {"v": "M4", "t": "I'd have loved to, but it's just too expensive. I'd be spending half my salary on rent."}
+      ]
+    },
+    {
+      "question": "What does the woman dislike about her robot vacuum?",
+      "options": ["It is too noisy.", "It needs her help too often.", "Its battery runs out quickly."],
+      "answer": 1,
+      "explain": "Le saca de quicio que «gets stuck under the sofa almost every day» y tiene que sacarlo ella: necesita su ayuda. Es «much quieter than I expected» y la batería dura unas dos horas.",
+      "lines": [
+        {"v": "F4", "t": "My brother gave me one of those robot vacuum cleaners for my birthday, and I wasn't sure about it at first."},
+        {"v": "F4", "t": "To be fair, it does a decent job on the floors, and it's much quieter than I expected. I can leave it running while I'm on the phone."},
+        {"v": "F4", "t": "The battery's impressive too. It goes for about two hours."},
+        {"v": "F4", "t": "What drives me mad is that it gets stuck under the sofa almost every day, and I have to get down on my knees and pull it out. Which rather defeats the point of having a robot, doesn't it?"}
+      ]
+    },
+    {
+      "question": "Why does the woman shop at the market?",
+      "options": ["The prices are lower.", "It's near where she lives.", "She wastes less food."],
+      "answer": 2,
+      "explain": "No es más barato («not really») ni le pilla cerca («further from my flat»); va porque compra solo lo que necesita y «I hardly ever throw anything away now».",
+      "lines": [
+        {"v": "M1", "t": "You always go to the market on Saturdays, don't you? Is it cheaper than the supermarket?"},
+        {"v": "F3", "t": "Not really. Some things are, but the cheese and the fish are actually more expensive. And it's further from my flat, so it's not exactly convenient."},
+        {"v": "M1", "t": "So why do you bother?"},
+        {"v": "F3", "t": "Well, at the supermarket everything comes in big packs, and half of it used to go off before I could eat it. At the market I can ask for two carrots or one small piece of fish. So I hardly ever throw anything away now."}
+      ]
+    },
+    {
+      "question": "Why is Rob calling Sue?",
+      "options": ["to cancel their trip", "to change how they'll travel", "to ask her to drive"],
+      "answer": 1,
+      "explain": "Rob cambia el coche por el tren: «I've already booked two tickets». El viaje sigue en pie («we can still go») y descarta pedirle a Sue que conduzca por los ruidos de su coche.",
+      "lines": [
+        {"v": "M2", "t": "Hi Sue, it's Rob, about tomorrow's trip to the coast. I know we said we'd go in my car, but the garage still hasn't finished repairing it."},
+        {"v": "M2", "t": "Don't worry, we can still go. I did think about asking if you could drive, but you said your car's been making strange noises, so I'd rather not risk it."},
+        {"v": "M2", "t": "So I've checked the trains, and there's one at nine that gets in at half past ten. I've already booked two tickets, so just meet me at the station at a quarter to nine."}
+      ]
+    }
+  ],
+  "p2": {
+    "topic": "Four people are talking about why they exercise.",
+    "instr": "Four people are talking about why they exercise. Complete the sentences. Use each answer only once. You will not need two of them.",
+    "options": [
+      "started because a doctor advised it",
+      "has returned to an activity from their childhood",
+      "enjoys competing against other people",
+      "keeps going thanks to the people they have met",
+      "is encouraged by data about their performance",
+      "prefers to exercise on their own"
+    ],
+    "speakers": [
+      {
+        "name": "Speaker 1",
+        "answer": 3,
+        "explain": "Corría solo y lo dejaba a los diez minutos; ahora lo mejor es el café con el club y sus amigos íntimos salen de allí. Las carreras «I've never been interested in that».",
+        "lines": [
+          {"v": "M2", "t": "I'm not going to pretend I love running, because I don't, really. I used to go out on my own with my headphones on, and I'd give up after about ten minutes."},
+          {"v": "M2", "t": "Then a neighbour persuaded me to try the running club on Wednesday evenings. Some of the members take part in races, but I've never been interested in that."},
+          {"v": "M2", "t": "For me, the best bit is the coffee afterwards. Most of my close friends now are people from the club."}
+        ]
+      },
+      {
+        "name": "Speaker 2",
+        "answer": 1,
+        "explain": "Nadaba de niña en un club, lo dejó y volvió veinte años después al llevar a su hija a clase. Competir ya no le interesa («I couldn't care less about racing anyone»).",
+        "lines": [
+          {"v": "F4", "t": "When I was a girl, I swam for my local club, with competitions every weekend. Then I went to university and just stopped. I didn't really miss it, either."},
+          {"v": "F4", "t": "About twenty years later, my daughter started lessons, and the smell of the pool brought it all back. Now I'm in the water three mornings a week before work."},
+          {"v": "F4", "t": "I couldn't care less about racing anyone these days, though. I just swim up and down in the slow lane and chat to the other regulars now and then."}
+        ]
+      },
+      {
+        "name": "Speaker 3",
+        "answer": 4,
+        "explain": "La app lo registra todo y ver los números mejorar «is what gets me out of bed». Suele ir con amigos y no le importa ir solo, pero ni lo prefiere ni es lo que le motiva.",
+        "lines": [
+          {"v": "M4", "t": "I've got an app for absolutely everything. It records how far I've cycled, how fast I went up each hill, and how my heart rate compares with last month."},
+          {"v": "M4", "t": "My wife thinks it's a bit obsessive, and maybe she's right. But seeing those numbers get better week after week is what gets me out of bed on a cold Sunday morning."},
+          {"v": "M4", "t": "I usually ride with a couple of friends, although if they cancel, I'm happy enough going alone."}
+        ]
+      },
+      {
+        "name": "Speaker 4",
+        "answer": 0,
+        "explain": "Empezó porque su médico le dijo que tenía la tensión demasiado alta. Probó el gimnasio sola y se sentía ridícula, así que ahora va a clases en grupo.",
+        "lines": [
+          {"v": "F1", "t": "I never did any sport at school. I was always the one hiding in the changing rooms."},
+          {"v": "F1", "t": "Then, at a routine check-up last year, my doctor told me my blood pressure was far too high and that I really had to start moving more."},
+          {"v": "F1", "t": "I tried the gym on my own first, but I felt silly, so now I go to a fitness class twice a week. I won't pretend I always look forward to it."}
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "topic": "A man and a woman are discussing buying second-hand things.",
+    "lines": [
+      {"v": "M3", "t": "Is that a new coat? It really suits you."},
+      {"v": "F2", "t": "Thanks, but it isn't new at all. I got it on one of those second-hand apps for fifteen pounds. The woman selling it had only worn it twice."},
+      {"v": "M3", "t": "Not bad. You know, when I was growing up, wearing somebody else's clothes was something you kept quiet about. My mum used to cut the labels out of anything from the charity shop, so nobody would know."},
+      {"v": "F2", "t": "Oh, it was the same at my school. If anyone found out your jumper had come from a charity shop, you'd never hear the end of it. Now people show off about their bargains."},
+      {"v": "M3", "t": "And it's great for the planet, too. Every coat you buy second-hand is one less that has to be made in a factory somewhere and shipped halfway round the world."},
+      {"v": "F2", "t": "In theory, yes, but I'm not sure it always works like that. I know people who sell three things on Monday and buy five more on Tuesday with the money. The apps make it so easy that shopping turns into a kind of hobby."},
+      {"v": "M3", "t": "Honestly, I don't think the apps have anything to do with it. People like that would overspend whatever they used. Most people I know use them to clear out their wardrobes, not to fill them up again, and the money goes on bills, not on more clothes."},
+      {"v": "F2", "t": "Maybe we just know different people. What about you? Do you ever buy second-hand?"},
+      {"v": "M3", "t": "Furniture, mostly. And I got a refurbished laptop last year. It came with a twelve-month guarantee, and it was half the price of a new one."},
+      {"v": "F2", "t": "I'd be a bit nervous about that. With a coat, you can see exactly what you're getting, but with a laptop, you've no idea how the last owner treated it. And a guarantee doesn't help much if it dies the week after it runs out."},
+      {"v": "M3", "t": "Mine's been perfect so far. Anyway, what really annoys me is that the shops don't do more. If a company sells you a sofa, it should have to collect it when you've finished with it, and then repair it, resell it or recycle it."},
+      {"v": "F2", "t": "That sounds nice, but who'd pay for all the lorries and the storage? Prices would just go up for everybody. I think it's down to us, as customers, to be more careful about what we buy."},
+      {"v": "M3", "t": "Well, someone has to make the first move, and I don't think it'll be us."}
+    ],
+    "items": [
+      {"statement": "Buying used clothes was once seen as embarrassing.", "answer": 2,
+       "explain": "Los dos lo recuerdan de su infancia: la madre de él cortaba las etiquetas de la ropa de segunda mano y a ella en el colegio «you'd never hear the end of it»."},
+      {"statement": "Second-hand apps can encourage people to buy more.", "answer": 1,
+       "explain": "Ella cuenta que hay quien vende tres cosas y compra cinco, y que las apps lo ponen tan fácil que comprar se vuelve «a kind of hobby». Él lo niega: las apps no tienen nada que ver, esa gente gastaría de más «whatever they used». Solo la mujer."},
+      {"statement": "Buying used electronic devices is risky.", "answer": 1,
+       "explain": "A ella le daría miedo un portátil usado porque no sabes cómo lo trató el dueño anterior. Él defiende el suyo: garantía, mitad de precio y «perfect so far»."},
+      {"statement": "Companies should be responsible for what happens to their products later.", "answer": 0,
+       "explain": "Él quiere que la tienda recoja el sofá viejo y lo repare, revenda o recicle. Ella cree que subirían los precios y que «it's down to us, as customers»."}
+    ]
+  },
+  "p4": [
+    {
+      "context": "Listen to a man talking about cycling to work.",
+      "lines": [
+        {"v": "M1", "t": "When my company moved offices last year, my journey to work went from twenty minutes on the bus to nearly an hour, with two changes. So, half as a joke, I said I'd cycle. Everyone laughed, because I hadn't been on a bike since I was a teenager."},
+        {"v": "M1", "t": "The first month was hard, I won't pretend otherwise. My legs ached, I arrived at work red in the face, and there's a hill near the station that I had to walk up for weeks."},
+        {"v": "M1", "t": "A few people at work tried it too, after they saw me doing it, but most of them gave up within a fortnight, and it was because of that hill, not because of the traffic."},
+        {"v": "M1", "t": "Then something changed, around the second month. I started noticing things, like the river in the early morning, or a little bakery I'd walked past for years without seeing. And I was getting to work in thirty-five minutes, which is quicker than the bus has ever been, even on a good day."},
+        {"v": "M1", "t": "Now, I know some people say the roads in this city are too dangerous for cycling, and I don't completely disagree. There are a couple of junctions where I still hold my breath."},
+        {"v": "M1", "t": "The council has been promising proper cycle lanes for years, and I'll believe it when I see it. But most drivers, in my experience, are more patient than you'd expect."},
+        {"v": "M1", "t": "Will I keep it up through the winter? Ask me in January. I've bought decent lights, gloves and proper waterproofs, so I haven't really got an excuse."},
+        {"v": "M1", "t": "What surprises me most is that I've stopped thinking of it as exercise. It's just how I get to work. And on the days I have to take the bus, I actually miss it."}
+      ],
+      "items": [
+        {"stem": "What does he say about the danger of cycling in the city?",
+         "options": ["It is greatly exaggerated.", "It is a real concern in certain places.", "It is the main reason people stop cycling."],
+         "answer": 1,
+         "explain": "No está «completely» en desacuerdo con que sea peligroso y en un par de cruces «I still hold my breath». No dice que se exagere (solo que los conductores son más pacientes de lo esperado), y sus compañeros lo dejaron por la cuesta, «not because of the traffic»."},
+        {"stem": "What is his overall attitude to cycling to work now?",
+         "options": ["He finds it worthwhile, but mainly as a way to keep fit.", "He expects to stop once winter arrives.", "It has become a normal part of his day."],
+         "answer": 2,
+         "explain": "«I've stopped thinking of it as exercise. It's just how I get to work», y la echa de menos los días de autobús. Por eso no la ve sobre todo como ejercicio, justo al revés. Del invierno dice «Ask me in January», pero se ha equipado y «I haven't really got an excuse»."}
+      ]
+    },
+    {
+      "context": "Listen to a woman talking about sharing a house with other adults.",
+      "lines": [
+        {"v": "F1", "t": "At thirty-four, well, nearly thirty-five, I never expected to be sharing a kitchen with four other people. But when I moved back to the city for this job, I looked at one-bedroom flats and, well, the rents were ridiculous. So I swallowed my pride and answered an advert for a room in a shared house."},
+        {"v": "F1", "t": "I'll be honest, the first few weeks were difficult. I'd lived on my own for years, and suddenly there was someone else's washing-up in the sink and a queue for the bathroom every morning. I almost started looking for somewhere else."},
+        {"v": "F1", "t": "What changed things was a house meeting. One of my housemates, Tom, suggested we sit down and agree some rules: a cleaning rota, no noise after eleven, that kind of thing."},
+        {"v": "F1", "t": "It sounds very much like school, I know, and at the time I thought it was a bit silly. But it's made a remarkable difference. We hardly ever argue now."},
+        {"v": "F1", "t": "So, would I choose this if money were no object? Probably not forever. There are evenings when I come home exhausted, and the last thing I want is a conversation about whose turn it is to buy toilet roll."},
+        {"v": "F1", "t": "But I've gained things I never expected. We cook together on Sundays, Priya has taught me to make a proper curry, and when I was ill in the spring, there was always someone to bring me soup. Last month the five of us even went camping together."},
+        {"v": "F1", "t": "Some of my friends who live alone in their expensive flats seem quite lonely, to be honest, although they'd never admit it."},
+        {"v": "F1", "t": "People talk about house-sharing as something you do in your twenties and then grow out of. I used to think that too. I'm not so sure any more."}
+      ],
+      "items": [
+        {"stem": "What does she say about the house rules?",
+         "options": ["She suggested them, but the others ignored them.", "They are too childish to take seriously.", "She doubted them, but they have worked."],
+         "answer": 2,
+         "explain": "Al principio le parecieron «a bit silly», pero «it's made a remarkable difference». Las propuso Tom, no ella, y nadie las ignora: «We hardly ever argue now». Aunque suenen «like school», funcionan."},
+        {"stem": "What is her overall view of house-sharing now?",
+         "options": ["She stays for the low rent, but often feels lonely.", "She finds it more rewarding than she expected.", "She will leave as soon as she can afford to."],
+         "answer": 1,
+         "explain": "Reconoce sus pegas («probably not forever», las noches de cansancio), pero ha ganado cosas «I never expected» y ya duda de que sea solo cosa de veinteañeros. Sola no se siente (cocinan juntos, le llevaban sopa, se fueron de acampada): los que parecen solos son sus amigos que viven solos. Tampoco dice que vaya a irse en cuanto pueda."}
+      ]
+    }
+  ]
+}

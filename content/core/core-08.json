@@ -1,0 +1,526 @@
+{
+ "id": "core-08",
+ "title": "Core 8",
+ "grammar": [
+  {
+   "stem": "My parents ___ in a small village near Burgos.",
+   "options": [
+    "live",
+    "living",
+    "lives"
+   ],
+   "answer": 0,
+   "explain": "«My parents» es plural (they), así que el verbo va sin -s: «live». «Lives» es para he/she/it y «living» necesitaría «are» delante.",
+   "topic": "present simple",
+   "level": "A1"
+  },
+  {
+   "stem": "A: ___ do you go to the gym?\nB: Three times a week.",
+   "options": [
+    "How many",
+    "How much",
+    "How often"
+   ],
+   "answer": 2,
+   "explain": "Para preguntar por la frecuencia se usa «How often». «How much» pregunta por cantidad o precio y «How many» va con un sustantivo contable.",
+   "topic": "question words: how often",
+   "level": "A1"
+  },
+  {
+   "stem": "I'm ___ from Spain; I'm from Mexico.",
+   "options": [
+    "not",
+    "no",
+    "don't"
+   ],
+   "answer": 0,
+   "explain": "El verbo «be» se niega añadiendo «not»: «I'm not». «No» no niega verbos (es el calco de «no soy») y «don't» no se usa con «be».",
+   "topic": "be: negative",
+   "level": "A1"
+  },
+  {
+   "stem": "Excuse me, ___ I use your phone, please?",
+   "options": [
+    "do",
+    "am",
+    "can"
+   ],
+   "answer": 2,
+   "explain": "Para pedir permiso se usa «Can I…?» (o «Could I…?»). «Do I use» pregunta por un hábito y «am I use» es incorrecto.",
+   "topic": "can (permission)",
+   "level": "A1"
+  },
+  {
+   "stem": "I've worked here ___ 2021.",
+   "options": [
+    "for",
+    "during",
+    "since"
+   ],
+   "answer": 2,
+   "explain": "«Since» va con el momento en que empezó algo (since 2021) y «for» con una duración (for five years). «During» indica dentro de un periodo, no desde cuándo.",
+   "topic": "for / since",
+   "level": "A2"
+  },
+  {
+   "stem": "You ___ smoke here; it's a hospital.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "needn't"
+   ],
+   "answer": 1,
+   "explain": "Está prohibido, así que se usa «mustn't». «Don't have to» y «needn't» indican que algo no es necesario, no que esté prohibido.",
+   "topic": "mustn't vs don't have to",
+   "level": "A2"
+  },
+  {
+   "stem": "Lisbon is not as big ___ Madrid.",
+   "options": [
+    "as",
+    "like",
+    "than"
+   ],
+   "answer": 0,
+   "explain": "La comparación de igualdad es «as + adjetivo + as». «Than» va con comparativos («bigger than») y «like» no se usa en esta estructura.",
+   "topic": "as … as",
+   "level": "A2"
+  },
+  {
+   "stem": "I'm really looking forward to ___ you next week.",
+   "options": [
+    "saw",
+    "see",
+    "seeing"
+   ],
+   "answer": 2,
+   "explain": "En «look forward to» el «to» es preposición, por eso va seguido de -ing: «looking forward to seeing you». «To see» es un error muy frecuente.",
+   "topic": "look forward to + -ing",
+   "level": "A2"
+  },
+  {
+   "stem": "We're ___ to visit my grandparents this weekend.",
+   "options": [
+    "will",
+    "going",
+    "go"
+   ],
+   "answer": 1,
+   "explain": "Para planes ya decididos se usa «be going to»: «We're going to visit». «We're will» y «We're go» mezclan estructuras.",
+   "topic": "be going to",
+   "level": "A2"
+  },
+  {
+   "stem": "A: I'm so tired today.\nB: ___ am I. I didn't sleep well.",
+   "options": [
+    "Neither",
+    "So",
+    "Too"
+   ],
+   "answer": 1,
+   "explain": "Para decir «yo también» ante una afirmativa se usa «So am I». «Neither am I» respondería a una negativa y «too» va al final («I am too»).",
+   "topic": "so / neither",
+   "level": "A2"
+  },
+  {
+   "stem": "If only I ___ more time to finish the project!",
+   "options": [
+    "had",
+    "have",
+    "would have"
+   ],
+   "answer": 0,
+   "explain": "«If only» funciona como «wish»: para el presente va seguido de pasado («If only I had»). «Have» no expresa irrealidad y «would have» no se usa así con el mismo sujeto.",
+   "topic": "if only + past",
+   "level": "B1"
+  },
+  {
+   "stem": "Our car ___ at the moment, so we're taking the bus.",
+   "options": [
+    "is repairing",
+    "is being repaired",
+    "repairs"
+   ],
+   "answer": 1,
+   "explain": "El coche no repara nada: alguien lo está reparando ahora, por eso es pasiva continua «is being repaired». «Is repairing» y «repairs» son activas.",
+   "topic": "present continuous passive",
+   "level": "B1"
+  },
+  {
+   "stem": "My doctor advised me ___ less coffee.",
+   "options": [
+    "drinking",
+    "drink",
+    "to drink"
+   ],
+   "answer": 2,
+   "explain": "«Advise» + persona va seguido de «to» + infinitivo: «advised me to drink». «Advise + -ing» solo funciona sin la persona («advised drinking less»).",
+   "topic": "reporting verbs: advise",
+   "level": "B1"
+  },
+  {
+   "stem": "The hotel ___ we stayed had a great view of the sea.",
+   "options": [
+    "where",
+    "what",
+    "which"
+   ],
+   "answer": 0,
+   "explain": "Para un lugar en el que ocurre algo se usa «where» (= en el que). «Which» necesitaría preposición («which we stayed in») y «what» no funciona como relativo tras un sustantivo.",
+   "topic": "relative clauses: where",
+   "level": "B1"
+  },
+  {
+   "stem": "You've been travelling for twenty hours! You ___ be exhausted.",
+   "options": [
+    "mustn't",
+    "can",
+    "must"
+   ],
+   "answer": 2,
+   "explain": "Para una deducción casi segura se usa «must be» (seguro que estás agotado). «Can» no expresa deducción en afirmativa y «mustn't» indica prohibición.",
+   "topic": "modals of deduction (present)",
+   "level": "B1"
+  },
+  {
+   "stem": "She suggested ___ a taxi to the station.",
+   "options": [
+    "to take",
+    "us to take",
+    "taking"
+   ],
+   "answer": 2,
+   "explain": "«Suggest» va seguido de -ing o de «that» + oración, nunca de «to» ni de persona + «to»: «suggested taking a taxi». «Suggested us to take» es el calco de «nos sugirió coger».",
+   "topic": "reporting verbs: suggest",
+   "level": "B1"
+  },
+  {
+   "stem": "The film was ___ boring that we left halfway through.",
+   "options": [
+    "so",
+    "such",
+    "too"
+   ],
+   "answer": 0,
+   "explain": "Delante de un adjetivo solo se usa «so… that»: «so boring that». «Such» necesita sustantivo («such a boring film») y «too» no admite «that» detrás.",
+   "topic": "so … that",
+   "level": "B1"
+  },
+  {
+   "stem": "If I'd listened to my parents, I ___ a better job now.",
+   "options": [
+    "would have had",
+    "would have",
+    "will have"
+   ],
+   "answer": 1,
+   "explain": "Condicional mixta: condición pasada y resultado presente («now»), así que va «would have» + sustantivo (= tendría). «Would have had» situaría el resultado en el pasado.",
+   "topic": "mixed conditional",
+   "level": "B2"
+  },
+  {
+   "stem": "All the rooms must ___ before the guests arrive.",
+   "options": [
+    "clean",
+    "be cleaned",
+    "have cleaned"
+   ],
+   "answer": 1,
+   "explain": "Las habitaciones reciben la acción, así que tras el modal va pasiva: «must be cleaned». «Must clean» y «must have cleaned» son activas.",
+   "topic": "passive with modals",
+   "level": "B2"
+  },
+  {
+   "stem": "There's been ___ rain this summer; the reservoirs are almost empty.",
+   "options": [
+    "hardly any",
+    "a few",
+    "hardly no"
+   ],
+   "answer": 0,
+   "explain": "«Hardly any» significa «casi nada» y ya es negativo. «Hardly no» duplica la negación y «a few» va con contables, pero «rain» es incontable.",
+   "topic": "quantifiers: hardly any",
+   "level": "B2"
+  },
+  {
+   "stem": "A: Did you take the car to the garage?\nB: Yes, I ___ the brakes checked.",
+   "options": [
+    "had",
+    "did",
+    "made"
+   ],
+   "answer": 0,
+   "explain": "Estructura causativa «have + objeto + participio»: encargaste a un mecánico que revisara los frenos. «Made» es el calco de «hice revisar» y no forma esta estructura.",
+   "topic": "causative have",
+   "level": "B2"
+  },
+  {
+   "stem": "They accused the company ___ hiding the problem.",
+   "options": [
+    "about",
+    "for",
+    "of"
+   ],
+   "answer": 2,
+   "explain": "«Accuse» va con «of» + -ing: «accused the company of hiding». «For» es la preposición de «blame someone for», de ahí la confusión.",
+   "topic": "reporting verbs: accuse of",
+   "level": "B2"
+  },
+  {
+   "stem": "We regret ___ you that the flight has been cancelled.",
+   "options": [
+    "inform",
+    "informing",
+    "to inform"
+   ],
+   "answer": 2,
+   "explain": "«Regret to + infinitivo» se usa en avisos formales para lamentar lo que se comunica en ese momento. «Regret informing» significaría arrepentirse de haberlo comunicado antes.",
+   "topic": "regret + to / -ing",
+   "level": "B2"
+  },
+  {
+   "stem": "He failed his driving test again, ___ really upset him.",
+   "options": [
+    "that",
+    "which",
+    "what"
+   ],
+   "answer": 1,
+   "explain": "Para referirse a toda la oración anterior se usa «, which» (= lo cual). «What» es el calco de «lo que» y «that» no puede ir tras coma en una relativa explicativa.",
+   "topic": "relative which (whole clause)",
+   "level": "B2"
+  },
+  {
+   "stem": "___ about the strike, I wouldn't have taken the train.",
+   "options": [
+    "If I knew",
+    "Had I known",
+    "Did I know"
+   ],
+   "answer": 1,
+   "explain": "Tercer condicional con inversión: «Had I known» = «If I had known». «If I knew» es segundo condicional y no encaja con «wouldn't have taken».",
+   "topic": "inverted conditional",
+   "level": "C1"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+   "example": "big = large",
+   "bank": [
+    "find",
+    "begin",
+    "stay",
+    "have",
+    "leave",
+    "end",
+    "appear",
+    "give",
+    "disappear",
+    "lose"
+   ],
+   "items": [
+    {
+     "prompt": "finish",
+     "answer": "end",
+     "explain": "«Finish» y «end» significan «terminar». «Begin» es justo lo contrario (empezar)."
+    },
+    {
+     "prompt": "discover",
+     "answer": "find",
+     "explain": "«Discover» = descubrir, encontrar algo por primera vez; en inglés corriente, «find». «Lose» (perder) es lo contrario."
+    },
+    {
+     "prompt": "remain",
+     "answer": "stay",
+     "explain": "«Remain» = permanecer, quedarse, igual que «stay». «Leave» (irse) es lo contrario."
+    },
+    {
+     "prompt": "own",
+     "answer": "have",
+     "explain": "«Own» = poseer, tener algo tuyo («I own a car» = «I have a car»). «Give» es dar, no tener."
+    },
+    {
+     "prompt": "seem",
+     "answer": "appear",
+     "explain": "«Seem» y «appear» significan «parecer» («She seems/appears tired»). Cuidado con «disappear», que es desaparecer."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Complete each definition using a word from the drop-down list.",
+   "bank": [
+    "convince.",
+    "cancel.",
+    "consider.",
+    "complain.",
+    "compare.",
+    "contribute.",
+    "celebrate.",
+    "claim.",
+    "contain.",
+    "correct."
+   ],
+   "items": [
+    {
+     "prompt": "To decide that a planned event will not happen is to",
+     "answer": "cancel.",
+     "explain": "«Cancel» = cancelar, suspender algo que estaba previsto. «Correct» (corregir) no tiene nada que ver con anular un plan."
+    },
+    {
+     "prompt": "To look at two or more things to see how they are different is to",
+     "answer": "compare.",
+     "explain": "«Compare» = comparar. «Consider» es pensar detenidamente en algo, no buscar diferencias entre dos cosas."
+    },
+    {
+     "prompt": "To make someone believe that something is true is to",
+     "answer": "convince.",
+     "explain": "«Convince» = convencer a alguien. «Claim» es afirmar que algo es cierto, pero no implica que el otro te crea."
+    },
+    {
+     "prompt": "To say that you are not happy or satisfied with something is to",
+     "answer": "complain.",
+     "explain": "«Complain» = quejarse. «Claim» significa afirmar algo o reclamar lo que te corresponde (una indemnización), no expresar descontento."
+    },
+    {
+     "prompt": "To give money or help towards something is to",
+     "answer": "contribute.",
+     "explain": "«Contribute» = contribuir, aportar dinero o ayuda. «Contain» (contener) se le parece en la forma, pero significa tener algo dentro."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from each drop-down list.",
+   "bank": [
+    "sceptical",
+    "sensible",
+    "strict",
+    "sharp",
+    "steep",
+    "sudden",
+    "smooth",
+    "sore",
+    "spacious",
+    "sensitive"
+   ],
+   "items": [
+    {
+     "prompt": "Saving some money before you travel abroad is a ___ idea.",
+     "answer": "sensible",
+     "explain": "«Sensible» = sensato, razonable. Es un falso amigo: el «sensible» español es «sensitive», que aquí no encaja."
+    },
+    {
+     "prompt": "Our new flat is much more ___ than the old one; it has four bedrooms.",
+     "answer": "spacious",
+     "explain": "«Spacious» = amplio, con mucho espacio, justo lo que indican los cuatro dormitorios. «Smooth» (liso, suave) describe superficies, no viviendas."
+    },
+    {
+     "prompt": "Our maths teacher was very ___: if you arrived late, you had to stay after class.",
+     "answer": "strict",
+     "explain": "«Strict» = estricto, que exige cumplir las normas; de ahí el castigo por llegar tarde. «Sensible» (sensato) no explica ese castigo."
+    },
+    {
+     "prompt": "The road up to the village is so ___ that most cyclists get off and walk.",
+     "answer": "steep",
+     "explain": "«Steep» = empinado, con mucha pendiente; por eso los ciclistas se bajan. «Sharp» se dice de una curva cerrada («a sharp bend»), no de una cuesta."
+    },
+    {
+     "prompt": "Many scientists remain ___ about the benefits of the new diet.",
+     "answer": "sceptical",
+     "explain": "«Sceptical» (escéptico, con ortografía británica) = que duda de algo. «Sensitive» (sensible, susceptible) no expresa duda."
+    }
+   ]
+  },
+  {
+   "kind": "synonym",
+   "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+   "example": "big = large",
+   "bank": [
+    "score",
+    "benefit",
+    "goal",
+    "apartment",
+    "garbage",
+    "drawback",
+    "agreement",
+    "storey",
+    "bin",
+    "argument"
+   ],
+   "items": [
+    {
+     "prompt": "aim",
+     "answer": "goal",
+     "explain": "«Aim» y «goal» significan «objetivo, meta». «Score» es la puntuación o el marcador, aunque en fútbol «goal» también sea gol."
+    },
+    {
+     "prompt": "advantage",
+     "answer": "benefit",
+     "explain": "«Advantage» y «benefit» significan «ventaja, beneficio». «Drawback» es justo lo contrario: un inconveniente."
+    },
+    {
+     "prompt": "flat",
+     "answer": "apartment",
+     "explain": "«Flat» (británico) y «apartment» (americano) son un piso. Ojo con «storey»: es la planta de un edificio, el otro «piso» del español."
+    },
+    {
+     "prompt": "row",
+     "answer": "argument",
+     "explain": "«Row» (pronunciado /raʊ/, como «now») es una discusión fuerte, una bronca: «argument». «Agreement» (acuerdo) es lo contrario."
+    },
+    {
+     "prompt": "rubbish",
+     "answer": "garbage",
+     "explain": "«Rubbish» (británico) y «garbage» (americano) significan «basura». «Bin» es el cubo donde se tira, no la basura en sí."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+   "example": "big + house",
+   "bank": [
+    "pillow",
+    "change",
+    "thunder",
+    "drain",
+    "saucer",
+    "jam",
+    "road",
+    "carpet",
+    "holiday",
+    "ladder"
+   ],
+   "items": [
+    {
+     "prompt": "traffic",
+     "answer": "jam",
+     "explain": "«Traffic jam» = atasco. «Traffic» no forma una combinación natural con ninguna otra palabra de la lista."
+    },
+    {
+     "prompt": "bank",
+     "answer": "holiday",
+     "explain": "«Bank holiday» = día festivo en el Reino Unido (ese día cierran los bancos). Ninguna otra palabra de la lista se combina con «bank»."
+    },
+    {
+     "prompt": "ring",
+     "answer": "road",
+     "explain": "«Ring road» = carretera de circunvalación, la que rodea una ciudad (como la M-30). Ninguna otra palabra de la lista forma compuesto con «ring»."
+    },
+    {
+     "prompt": "climate",
+     "answer": "change",
+     "explain": "«Climate change» = cambio climático. Ninguna otra palabra de la lista se combina con «climate»."
+    },
+    {
+     "prompt": "brain",
+     "answer": "drain",
+     "explain": "«Brain drain» = fuga de cerebros (profesionales cualificados que emigran). Ninguna otra palabra de la lista se combina con «brain»."
+    }
+   ]
+  }
+ ]
+}

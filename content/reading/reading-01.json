@@ -1,0 +1,172 @@
+{
+ "id": "reading-01",
+ "title": "Reading 1",
+ "p1": {
+  "intro": "Read the email from Marta to her friend Ben.",
+  "text": "Hi Ben,\nI'm on holiday in Edinburgh with my sister. The hotel is small but very {0}. Every morning we {1} breakfast in a café near the castle. Yesterday it was cold, so I bought a warm {2}. Tomorrow we want to {3} the museum. I'll {4} you some photos tonight!\nLove,\nMarta",
+  "gaps": [
+   {
+    "options": [
+     "hungry",
+     "clean",
+     "sorry"
+    ],
+    "answer": 1,
+    "explain": "«Clean» (limpio) describe bien un hotel y contrasta con «small» gracias a «but». «Hungry» (con hambre) y «sorry» (arrepentido) son estados de personas, no de un edificio."
+   },
+   {
+    "options": [
+     "have",
+     "drink",
+     "sleep"
+    ],
+    "answer": 0,
+    "explain": "En inglés el desayuno se «tiene»: «have breakfast». «Drink breakfast» no se dice (el desayuno no es solo una bebida) y «sleep» no puede llevar «breakfast» como complemento."
+   },
+   {
+    "options": [
+     "book",
+     "coat",
+     "map"
+    ],
+    "answer": 1,
+    "explain": "Hacía frío, así que compró algo que abriga: «a warm coat» (un abrigo caliente). Un libro o un mapa no pueden ser «warm» en el sentido de proteger del frío."
+   },
+   {
+    "options": [
+     "know",
+     "play",
+     "visit"
+    ],
+    "answer": 2,
+    "explain": "«Visit the museum» = visitar el museo. Ojo al calco de «conocer el museo»: «know» es saber o conocer algo que ya conoces, no ir a un sitio por primera vez."
+   },
+   {
+    "options": [
+     "send",
+     "say",
+     "listen"
+    ],
+    "answer": 0,
+    "explain": "«Send you some photos» = mandarte unas fotos. «Say» no admite persona + cosa («say you something» es incorrecto) y «listen» necesita «to» y no tiene sentido con fotos."
+   }
+  ]
+ },
+ "p2": [
+  {
+   "title": "How to hire a city bike",
+   "first": "Hiring one of the city's new green bikes is quick and easy.",
+   "sentences": [
+    "First, download the CityBike app and create an account using your bank card.",
+    "When you find a bike station, open the app and scan the code on the bike you want.",
+    "This unlocks it, and you can start your journey immediately.",
+    "At the end of your trip, push the bike firmly into an empty space at any station.",
+    "A green light will then show that it has been locked correctly."
+   ],
+   "explain": "«First» abre la lista de pasos y va justo tras la introducción; la 3.ª ya habla de «the app», presentada en la 2.ª. «This unlocks it» solo puede seguir a «scan the code on the bike». «At the end of your trip» cierra el viaje, y la luz verde que confirma que «it has been locked» depende de haber metido la bici en el anclaje."
+  },
+  {
+   "title": "The story of the zip",
+   "first": "Most of us use zips every day, but few people know their long history.",
+   "sentences": [
+    "The first version was patented by an American, Whitcomb Judson, in 1893.",
+    "Unfortunately, his invention was heavy and often opened by itself.",
+    "Twenty years later, a Swedish engineer working for Judson's company solved these problems.",
+    "His new design was lighter and much more reliable, but it still did not have its modern name.",
+    "That came in 1923, when a company used the word 'zipper' to sell its rubber boots."
+   ],
+   "explain": "La 2.ª presenta a Whitcomb Judson y «his invention» (3.ª) se refiere a él. «These problems» (4.ª) recoge «heavy» y «opened by itself». «His new design» (5.ª) es el del ingeniero sueco que acaba de aparecer, y «That came in 1923» retoma «its modern name», el nombre que todavía no tenía."
+  }
+ ],
+ "p3": {
+  "topic": "Getting to know your neighbours",
+  "instr": "Four people give their opinions about getting to know their neighbours. Read the texts and answer the questions.",
+  "people": [
+   {
+    "name": "Tom",
+    "text": "When I was in my twenties, I moved flat almost every year and never bothered to learn my neighbours' names. Honestly, I didn't see the point. Things are different now. Since my daughter started primary school, we walk there every morning with three other families from our road. The children chat, so the parents end up chatting too. Through them I've met most of the street, and I realise how much I was missing before."
+   },
+   {
+    "name": "Rosa",
+    "text": "I'm always polite to the people next door. I say good morning, and of course I'd help in an emergency. But I don't want them to know everything about my life. A few years ago I became very close to a neighbour – we were in and out of each other's houses all the time. Then she borrowed some money from me and never mentioned it again. We hardly speak now. A little distance keeps everyone happier."
+   },
+   {
+    "name": "Ahmed",
+    "text": "Our building has forty flats, and until last year nobody knew anyone. Then I started an online group for residents. At first people only used it to complain about rubbish or parking, but slowly that changed. Now we lend each other tools and recommend plumbers. Last summer I used it to invite everyone to a picnic in the courtyard, and almost everyone came. A phone app has done more for us than years of saying hello on the stairs."
+   },
+   {
+    "name": "Grace",
+    "text": "I travel a lot for work, so good neighbours are essential for me. The couple downstairs water my plants and collect my parcels whenever I'm away, and I feed their cat when they visit relatives. I'd happily spend more time with them, but I'm rarely at home. Our street has a messaging group too, but it's mostly people arguing about noise, so I left it. I also missed the street party in June – I was in Berlin for a conference."
+   }
+  ],
+  "items": [
+   {
+    "statement": "Who describes a friendship with a neighbour that went wrong?",
+    "answer": 1,
+    "explain": "Rosa cuenta que estaba muy unida a una vecina hasta que le prestó dinero y ella nunca volvió a mencionarlo: «We hardly speak now». Grace habla de discusiones, pero entre otros vecinos en un grupo de mensajes, no de una amistad suya."
+   },
+   {
+    "statement": "Who believes that technology has brought their neighbours closer together?",
+    "answer": 2,
+    "explain": "Ahmed dice que su grupo online ha hecho más por la comunidad que años de saludos en la escalera. Grace también tiene un grupo de mensajes, pero solo sirve para discutir por el ruido y lo dejó."
+   },
+   {
+    "statement": "Who used to think that knowing the neighbours was a waste of time?",
+    "answer": 0,
+    "explain": "Tom, de joven, nunca se molestaba en aprender sus nombres: «I didn't see the point». En el edificio de Ahmed tampoco se conocía nadie, pero él no dice que pensara que no servía para nada."
+   },
+   {
+    "statement": "Who relies on neighbours to take care of things during their absences?",
+    "answer": 3,
+    "explain": "Grace viaja por trabajo y los vecinos de abajo le riegan las plantas y le recogen los paquetes. Ahmed menciona favores prácticos (herramientas, fontaneros), pero nada relacionado con estar fuera de casa."
+   },
+   {
+    "statement": "Who values their privacy where neighbours are concerned?",
+    "answer": 1,
+    "explain": "Rosa es educada, pero no quiere que los vecinos sepan todo de su vida y cree que «a little distance» es mejor. Grace apenas los ve, pero porque está siempre fuera: le gustaría pasar más tiempo con ellos."
+   },
+   {
+    "statement": "Who got to know local people thanks to a child's daily routine?",
+    "answer": 0,
+    "explain": "Tom conoció a casi toda la calle porque cada mañana lleva a su hija al colegio con otras tres familias y los padres acaban charlando. Los demás no hablan de niños como forma de conocer gente."
+   },
+   {
+    "statement": "Who organised a social event for the people they live near?",
+    "answer": 2,
+    "explain": "Ahmed usó el grupo para invitar a todos a un picnic en el patio y fue casi todo el mundo. Grace menciona una fiesta en la calle, pero no la organizó y además no fue."
+   }
+  ]
+ },
+ "p4": {
+  "title": "Larks and owls",
+  "paragraphs": [
+   "Anna is at her desk by seven, cheerful and full of ideas. Her flatmate Joe can barely string a sentence together before ten, yet at midnight he is still sharp, focused and busy. For a long time, people like Joe were simply called lazy, while early risers were praised for their discipline. Scientists who study sleep, however, now tell a very different story. According to their findings, whether we are 'larks' or 'owls' has surprisingly little to do with character or self-control. To a large extent, it is decided by biology, and fighting it is far harder than most of us imagine.",
+   "Almost every cell in the human body follows a rhythm that repeats roughly once every twenty-four hours. These rhythms are coordinated by a tiny region of the brain that acts like a master clock, telling us when to feel sleepy and when to feel alert. The clock is reset each day mainly by light entering the eyes. Crucially, though, it does not tick at exactly the same speed in everyone. In some people it runs slightly fast, pushing them towards early nights and early starts. In others it runs a little slow, which means their bodies are only ready for sleep well after midnight.",
+   "Why should one person's clock be faster than another's? Much of the answer lies in our DNA. Studies of twins indicate that up to half of the difference between larks and owls is genetic, and one large study of almost 700,000 people identified hundreds of genetic variants linked to being a morning type. This helps to explain why sleep preferences often run in families: an owl is quite likely to have an owl for a mother or father. It also means that telling a natural night owl to 'just go to bed earlier' is a bit like telling a short person to try harder to be tall.",
+   "Our position on the lark–owl scale also moves as we age. Young children are famously early risers, as many tired parents know. Around puberty, however, the body clock slides later, which is why teenagers often struggle to fall asleep before midnight and find getting up for lessons a real battle. This drift reaches its peak at around the age of twenty, and some researchers have even suggested using it as a marker for the end of adolescence. After that, the clock gradually moves earlier again, so that by retirement many former night owls are happily awake at dawn.",
+   "Problems arise when our biology clashes with the demands of daily life. Most offices and classrooms open early, which suits larks perfectly but forces owls to get up while their bodies still think it is the middle of the night. During the week they build up a sleep debt, then try to pay it back by sleeping late at the weekend. Researchers call this pattern 'social jet lag', because it resembles flying several hours east every Monday and back again on Friday night. It has been linked to tiredness, low spirits and even a higher risk of weight gain.",
+   "So can an owl turn into a lark? Only to a limited extent. Getting plenty of daylight early in the day, especially outdoors, nudges the body clock earlier, while avoiding bright screens late at night stops it drifting later. In one well-known experiment, volunteers who spent a week camping without artificial light found that their sleep moved about two hours earlier. Back in town, however, most people slipped back into their old routine within days, as late nights and artificial light took over once more. Experts therefore suggest aiming for steady improvements rather than a complete transformation, which is likely to end in frustration.",
+   "Some organisations are now taking this seriously. A number of companies let staff decide when to start their day, as long as they are available for key meetings. Several local authorities have experimented with later starts for teenagers: when Seattle pushed back its secondary classes by nearly an hour, students slept over half an hour more each night and their grades improved. Supporters argue that judging people by the time they get out of bed is outdated. After all, they say, what counts is the quality of what we produce, not the moment the alarm clock goes off."
+  ],
+  "headings": [
+   "Living in the wrong time zone without travelling",
+   "Why bright screens at night keep us awake",
+   "A biological timer we all carry",
+   "Not a matter of willpower",
+   "Employers and educators begin to adapt",
+   "Passed down through the generations",
+   "Can an evening person learn to love mornings?",
+   "A preference that keeps changing throughout life"
+  ],
+  "answers": [
+   3,
+   2,
+   5,
+   7,
+   0,
+   6,
+   4
+  ],
+  "explain": "1: ser madrugador o trasnochador no depende del carácter ni de la disciplina (willpower), sino de la biología. 2: describe el reloj interno que todos llevamos y por qué no va a la misma velocidad en todos. 3: la genética y los gemelos explican que se herede de padres a hijos. 4: la preferencia cambia con la edad (niños, adolescentes, jubilados). 5: el «social jet lag» es vivir con un desfase horario sin viajar. 6: un búho solo puede adelantarse un poco; no se convierte en alondra. 7: empresas y autoridades educativas empiezan a adaptar horarios. Sobra «Why bright screens at night keep us awake»: las pantallas solo aparecen como un detalle del párrafo 6, cuya idea principal es si se puede cambiar de tipo."
+ }
+}

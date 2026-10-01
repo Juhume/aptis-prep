@@ -1,0 +1,41 @@
+{
+  "id": "writing-06",
+  "title": "Book club",
+  "p1": {
+    "context": "You want to join a book club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "What are you reading at the moment?",
+      "Do you prefer paper books or e-books?",
+      "When do you usually read?",
+      "Where do you get your books?",
+      "Who is your favourite writer?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the book club. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us what kind of books you enjoy and why."
+  },
+  "p3": {
+    "context": "You are a member of the book club. You are talking to three other members in the club chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Emily",
+        "text": "Hello! Which book has had the biggest effect on your life? When did you read it, and why was it so important to you?"
+      },
+      {
+        "who": "Joe",
+        "text": "Book first or film first? I always read the book before watching the film, but my wife thinks that's silly. What do you think?"
+      },
+      {
+        "who": "Nadia",
+        "text": "I'd love to read a novel by a writer from your country. Can you recommend one? What's it about?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the club secretary",
+    "message": "Dear members,\nFrom February, Hillside Library will close at 5 pm on weekdays because of council budget cuts. This means we can no longer meet on the first Thursday of the month at 7.30 pm. Our new meeting time will be the first Saturday of the month from 10 am to 12 pm, starting on 6 February. Tea, coffee and biscuits will still be free.\nBest wishes,\nRuth Bennett, Club Secretary",
+    "informal": "Write an email to your friend in the book club. Write about your feelings and what you are going to do. Write 40-50 words.",
+    "formal": "Write an email to the club secretary. Write about your feelings and suggest other times or places for the meetings. Write 120-150 words."
+  }
+}

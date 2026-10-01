@@ -1,0 +1,41 @@
+{
+  "id": "writing-03",
+  "title": "Cooking course",
+  "p1": {
+    "context": "You want to join an evening cooking course. You have 5 messages from the course organiser. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "What's your favourite food?",
+      "Who does the cooking in your home?",
+      "What did you have for breakfast today?",
+      "Which evening are you usually free?",
+      "How will you get to the classes?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new student on the cooking course. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us about your cooking experience and the dishes you would like to learn."
+  },
+  "p3": {
+    "context": "You are a student on the cooking course. You are talking to three other students in the course chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Grace",
+        "text": "I'd love to cook a typical dish from your country for my family this weekend. Which one would you recommend? Is it hard to make?"
+      },
+      {
+        "who": "Ollie",
+        "text": "My first loaf of bread last week was a total disaster, haha! What's the worst cooking mistake you've ever made? What happened?"
+      },
+      {
+        "who": "Hannah",
+        "text": "Do you think cooking should be a compulsory subject at school? My kids can't even boil an egg! Why or why not?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the course coordinator",
+    "message": "Dear students,\nI'm sorry to tell you that Chef Marco Bellini, who has taught our Italian cooking evenings for six years, is leaving at the end of November to open his own restaurant in Bristol. From December, the classes will be taught by a different guest chef each week, and they will focus on quick, healthy meals instead of Italian food. The price of the course will stay the same.\nBest wishes,\nAnna Clarke, Course Coordinator",
+    "informal": "Write an email to your friend on the course. Write about your feelings and what you are going to do. Write 40-50 words.",
+    "formal": "Write an email to the course coordinator. Write about your feelings and suggest how the school could improve the course after Chef Bellini leaves. Write 120-150 words."
+  }
+}

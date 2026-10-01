@@ -1,0 +1,523 @@
+{
+ "id": "core-07",
+ "title": "Core 7",
+ "grammar": [
+  {
+   "stem": "We ___ hungry, so we ordered a pizza.",
+   "options": [
+    "were",
+    "did",
+    "had"
+   ],
+   "answer": 0,
+   "explain": "En inglés el hambre se expresa con «be»: «we were hungry». «We had hungry» es un calco de «teníamos hambre».",
+   "topic": "be + adjective",
+   "level": "A1"
+  },
+  {
+   "stem": "There isn't ___ milk left in the fridge.",
+   "options": [
+    "no",
+    "some",
+    "any"
+   ],
+   "answer": 2,
+   "explain": "En frases negativas se usa «any»: «There isn't any milk». «Some» es para afirmativas y «no» formaría una doble negación con «isn't».",
+   "topic": "some / any",
+   "level": "A1"
+  },
+  {
+   "stem": "Can you wait ___ me outside the bank?",
+   "options": [
+    "at",
+    "to",
+    "for"
+   ],
+   "answer": 2,
+   "explain": "«Wait» va con «for» cuando dices a quién o qué esperas: «wait for me». «Wait to» va seguido de un verbo («wait to see») y «wait at» indica el lugar.",
+   "topic": "verb + preposition: wait for",
+   "level": "A1"
+  },
+  {
+   "stem": "This is ___ house; we bought it last year.",
+   "options": [
+    "ours",
+    "our",
+    "us"
+   ],
+   "answer": 1,
+   "explain": "Delante de un sustantivo va el adjetivo posesivo: «our house». «Ours» se usa sin sustantivo («It's ours») y «us» es pronombre objeto.",
+   "topic": "possessive adjectives",
+   "level": "A1"
+  },
+  {
+   "stem": "We moved to this flat two years ___.",
+   "options": [
+    "ago",
+    "since",
+    "before"
+   ],
+   "answer": 0,
+   "explain": "Para decir cuánto tiempo hace de algo terminado se pone «ago» detrás del periodo: «two years ago». «Before» necesita otro momento pasado de referencia y «since» indica desde cuándo.",
+   "topic": "ago",
+   "level": "A2"
+  },
+  {
+   "stem": "This is the ___ expensive hotel we've ever stayed in.",
+   "options": [
+    "much",
+    "more",
+    "most"
+   ],
+   "answer": 2,
+   "explain": "Con «the» y «ever» se usa el superlativo: «the most expensive». «More» es comparativo y necesitaría «than».",
+   "topic": "superlatives",
+   "level": "A2"
+  },
+  {
+   "stem": "She ___ play the piano when she was five.",
+   "options": [
+    "can",
+    "could",
+    "might"
+   ],
+   "answer": 1,
+   "explain": "Para una habilidad en el pasado se usa «could». «Can» es presente y «might» expresa posibilidad, no capacidad.",
+   "topic": "could (past ability)",
+   "level": "A2"
+  },
+  {
+   "stem": "A: You're coming to the dinner on Friday, ___?\nB: Yes, of course.",
+   "options": [
+    "aren't you",
+    "don't you",
+    "isn't it"
+   ],
+   "answer": 0,
+   "explain": "La question tag repite el auxiliar de la frase en negativo: «You're coming…, aren't you?». «Isn't it» es el calco del «¿no?» español y «don't you» no corresponde a «are».",
+   "topic": "question tags",
+   "level": "A2"
+  },
+  {
+   "stem": "I ___ swim every morning, but now I go running instead.",
+   "options": [
+    "was used to",
+    "used to",
+    "use to"
+   ],
+   "answer": 1,
+   "explain": "Para un hábito pasado que ya no existe se usa «used to» + infinitivo. «Use to» solo aparece tras «did/didn't» y «was used to» significa «estaba acostumbrado».",
+   "topic": "used to",
+   "level": "A2"
+  },
+  {
+   "stem": "There aren't ___ chairs for everyone in the meeting room.",
+   "options": [
+    "too",
+    "enough",
+    "so"
+   ],
+   "answer": 1,
+   "explain": "«Enough» va delante del sustantivo para decir que la cantidad no basta: «enough chairs». «Too» y «so» no pueden ir directamente delante de un sustantivo (sería «too many», «so many»).",
+   "topic": "enough + noun",
+   "level": "A2"
+  },
+  {
+   "stem": "If we ___ the earlier train, we would have arrived on time.",
+   "options": [
+    "caught",
+    "would catch",
+    "had caught"
+   ],
+   "answer": 2,
+   "explain": "Tercer condicional (pasado irreal): «if» + past perfect y «would have» + participio. «Caught» solo funcionaría en el segundo condicional.",
+   "topic": "third conditional",
+   "level": "B1"
+  },
+  {
+   "stem": "A: Sorry, I've broken your mug.\nB: Don't worry. I never liked it ___.",
+   "options": [
+    "instead",
+    "anyway",
+    "however"
+   ],
+   "answer": 1,
+   "explain": "«Anyway» al final quita importancia a lo anterior (= de todas formas). «However» introduce un contraste formal y «instead» significa «en su lugar».",
+   "topic": "discourse markers: anyway",
+   "level": "B1"
+  },
+  {
+   "stem": "He told me he ___ the film the night before.",
+   "options": [
+    "have seen",
+    "has seen",
+    "had seen"
+   ],
+   "answer": 2,
+   "explain": "En estilo indirecto con «told» el tiempo retrocede: lo anterior a ese momento va en past perfect («had seen»). Además, «the night before» no admite present perfect.",
+   "topic": "reported speech (backshift)",
+   "level": "B1"
+  },
+  {
+   "stem": "I wish I ___ speak German; it would help at work.",
+   "options": [
+    "could",
+    "can",
+    "would"
+   ],
+   "answer": 0,
+   "explain": "Para desear algo que no es real ahora se usa «wish» + pasado: «I wish I could». «Can» no retrocede y «I wish I would» no se usa con el mismo sujeto.",
+   "topic": "wish + could",
+   "level": "B1"
+  },
+  {
+   "stem": "The woman ___ car was stolen called the police.",
+   "options": [
+    "who",
+    "which",
+    "whose"
+   ],
+   "answer": 2,
+   "explain": "«Whose» expresa posesión (= cuyo): el coche de esa mujer. «Who» y «which» no pueden ir seguidos directamente del sustantivo poseído.",
+   "topic": "relative clauses: whose",
+   "level": "B1"
+  },
+  {
+   "stem": "We'll go hiking on Saturday ___ it doesn't rain.",
+   "options": [
+    "unless",
+    "as long as",
+    "otherwise"
+   ],
+   "answer": 1,
+   "explain": "«As long as» = siempre que: iremos con la condición de que no llueva. «Unless it doesn't rain» sería una doble negación (= si llueve) y «otherwise» no introduce una condición.",
+   "topic": "as long as",
+   "level": "B1"
+  },
+  {
+   "stem": "I remember ___ this song at a concert years ago.",
+   "options": [
+    "to hear",
+    "hear",
+    "hearing"
+   ],
+   "answer": 2,
+   "explain": "«Remember + -ing» se refiere al recuerdo de algo que ya hiciste. «Remember to + infinitivo» es acordarse de hacer algo pendiente, que no encaja con «years ago».",
+   "topic": "remember + -ing / to",
+   "level": "B1"
+  },
+  {
+   "stem": "If she were more organised, she ___ the deadline last week.",
+   "options": [
+    "will have met",
+    "would have met",
+    "would meet"
+   ],
+   "answer": 1,
+   "explain": "Condicional mixta: rasgo presente («were more organised») con consecuencia pasada («last week»), por eso va «would have met». «Would meet» no puede referirse a la semana pasada.",
+   "topic": "mixed conditional",
+   "level": "B2"
+  },
+  {
+   "stem": "By the end of this year, we ___ here for a decade.",
+   "options": [
+    "will live",
+    "will have lived",
+    "are living"
+   ],
+   "answer": 1,
+   "explain": "«By the end of…» + duración hasta ese momento futuro pide future perfect: «will have lived». «Will live» y «are living» no expresan lo acumulado hasta esa fecha.",
+   "topic": "future perfect",
+   "level": "B2"
+  },
+  {
+   "stem": "A: Where's Sam? He's two hours late.\nB: He ___ have got stuck in traffic.",
+   "options": [
+    "might",
+    "can",
+    "should"
+   ],
+   "answer": 0,
+   "explain": "«Might have» + participio expresa una posibilidad en el pasado (quizá se quedó atascado). «Can have» no se usa en afirmativa y «should have» indicaría lo que era correcto o esperable.",
+   "topic": "modals of deduction (past)",
+   "level": "B2"
+  },
+  {
+   "stem": "Not only ___ late, but he also forgot the tickets.",
+   "options": [
+    "did he arrive",
+    "arrived he",
+    "he arrived"
+   ],
+   "answer": 0,
+   "explain": "Con «Not only» al principio hay inversión con auxiliar: «Not only did he arrive». «He arrived» no invierte y «arrived he» invierte sin auxiliar, algo imposible con verbos normales.",
+   "topic": "inversion: not only",
+   "level": "B2"
+  },
+  {
+   "stem": "My brother insisted on ___ for the meal.",
+   "options": [
+    "pay",
+    "paying",
+    "to pay"
+   ],
+   "answer": 1,
+   "explain": "«Insist on» lleva preposición, así que va seguido de -ing: «insisted on paying». «Insisted to pay» es un calco de «insistió en pagar».",
+   "topic": "dependent prepositions: insist on",
+   "level": "B2"
+  },
+  {
+   "stem": "The project required a great ___ of effort from the whole team.",
+   "options": [
+    "deal",
+    "number",
+    "lot"
+   ],
+   "answer": 0,
+   "explain": "«A great deal of» va con incontables como «effort». «A great number of» es para contables en plural y «a great lot of» no existe (sería «a lot of»).",
+   "topic": "quantifiers: a great deal of",
+   "level": "B2"
+  },
+  {
+   "stem": "___ the email, she realised she had made a mistake.",
+   "options": [
+    "Having sent",
+    "Have sent",
+    "Sent"
+   ],
+   "answer": 0,
+   "explain": "Oración de participio: «Having sent» = después de haber enviado, con el mismo sujeto que la oración principal. «Sent» tendría valor pasivo y «Have sent» no puede abrir la frase así.",
+   "topic": "participle clauses (perfect)",
+   "level": "B2"
+  },
+  {
+   "stem": "No sooner had we sat down ___ the fire alarm went off.",
+   "options": [
+    "as",
+    "that",
+    "than"
+   ],
+   "answer": 2,
+   "explain": "La estructura fija es «No sooner… than» (en cuanto…, cuando…). Ni «as» ni «that» completan esta inversión; ojo: con «Hardly/Scarcely» se usa «when».",
+   "topic": "inversion: no sooner … than",
+   "level": "C1"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from the list that has the most similar meaning to the word on the left.",
+   "bank": [
+    "never",
+    "wrong",
+    "right",
+    "speak",
+    "under",
+    "carry",
+    "choose",
+    "above",
+    "perhaps",
+    "listen"
+   ],
+   "items": [
+    {
+     "prompt": "below",
+     "answer": "under",
+     "explain": "«Below» y «under» significan «debajo de». «Above» es lo contrario."
+    },
+    {
+     "prompt": "pick",
+     "answer": "choose",
+     "explain": "«Pick» y «choose» significan «elegir». «Carry» es llevar algo encima."
+    },
+    {
+     "prompt": "correct",
+     "answer": "right",
+     "explain": "«Correct» y «right» significan «correcto»; «wrong» es lo contrario."
+    },
+    {
+     "prompt": "talk",
+     "answer": "speak",
+     "explain": "«Talk» y «speak» significan «hablar». «Listen» es escuchar."
+    },
+    {
+     "prompt": "maybe",
+     "answer": "perhaps",
+     "explain": "«Maybe» y «perhaps» significan «quizás». «Never» significa «nunca»."
+    }
+   ]
+  },
+  {
+   "kind": "context-a2",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "say",
+    "broken",
+    "turn",
+    "cancelled",
+    "lazy",
+    "tell",
+    "active",
+    "queue",
+    "spend",
+    "explain"
+   ],
+   "items": [
+    {
+     "prompt": "Don't forget to ___ the lights off when you leave.",
+     "answer": "turn",
+     "explain": "«Turn off» = apagar (la luz, la tele). Ni «spend» ni «say» forman ese phrasal verb."
+    },
+    {
+     "prompt": "My grandmother is ninety, but she's still very ___ and healthy.",
+     "answer": "active",
+     "explain": "«Active» = activa, que hace muchas cosas, lo que contrasta con su edad gracias a «but». «Lazy» (perezosa) no encaja con ese contraste."
+    },
+    {
+     "prompt": "We had to ___ for an hour to get into the museum.",
+     "answer": "queue",
+     "explain": "«Queue» = hacer cola, muy británico. Ningún otro verbo de la lista significa esperar en fila."
+    },
+    {
+     "prompt": "Can you ___ me how to get to the station?",
+     "answer": "tell",
+     "explain": "«Tell me how to…» = decirme cómo. «Explain» necesita «to» antes de la persona («explain to me») y «say» no lleva persona detrás."
+    },
+    {
+     "prompt": "The flight was ___ because of the storm.",
+     "answer": "cancelled",
+     "explain": "«Cancelled» = cancelado, la consecuencia lógica de una tormenta. «Broken» (roto) no se usa con vuelos."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "resume",
+    "essential",
+    "achieved",
+    "raised",
+    "eventual",
+    "pretended",
+    "risen",
+    "actual",
+    "efficient",
+    "employ"
+   ],
+   "items": [
+    {
+     "prompt": "The company has decided to ___ fifty new staff next year.",
+     "answer": "employ",
+     "explain": "«Employ» = contratar, dar empleo a alguien. «Resume» es un falso amigo: significa «reanudar», no «resumir», y no encaja aquí."
+    },
+    {
+     "prompt": "It's ___ that you check your passport is valid before travelling.",
+     "answer": "essential",
+     "explain": "«Essential» = imprescindible. «Actual» es un falso amigo: significa «real», no «actual»."
+    },
+    {
+     "prompt": "After years of training, he finally ___ his dream of running a marathon.",
+     "answer": "achieved",
+     "explain": "«Achieve a dream» = hacer realidad un sueño, lograrlo. «Pretended» es un falso amigo: significa «fingió», no «pretendió»."
+    },
+    {
+     "prompt": "Prices have ___ by almost twenty per cent since January.",
+     "answer": "risen",
+     "explain": "«Rise» es intransitivo (los precios suben solos): «have risen». «Raised» necesita objeto («they have raised prices»)."
+    },
+    {
+     "prompt": "The hotel staff were very ___ and solved every problem in minutes.",
+     "answer": "efficient",
+     "explain": "«Efficient» = eficiente, que resuelve rápido. «Eventual» es un falso amigo: significa «final», no «posible»."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Select a word from the list that matches each definition.",
+   "bank": [
+    "guest",
+    "fee",
+    "host",
+    "library",
+    "visa",
+    "customs",
+    "timetable",
+    "bookshop",
+    "fare",
+    "luggage"
+   ],
+   "items": [
+    {
+     "prompt": "a list of the times when buses or trains leave and arrive",
+     "answer": "timetable",
+     "explain": "«Timetable» es el horario de transportes. «Customs» es la aduana."
+    },
+    {
+     "prompt": "a building or room where you can borrow books for free",
+     "answer": "library",
+     "explain": "«Library» es la biblioteca. «Bookshop» es donde se compran (el falso amigo de «librería»)."
+    },
+    {
+     "prompt": "the money that you pay to travel on a bus, train or plane",
+     "answer": "fare",
+     "explain": "«Fare» es el precio del billete de transporte. «Fee» es lo que pagas por un servicio profesional o una inscripción."
+    },
+    {
+     "prompt": "a person who is staying at a hotel or at someone's home",
+     "answer": "guest",
+     "explain": "«Guest» es el huésped o invitado. «Host» es quien recibe o invita."
+    },
+    {
+     "prompt": "an official stamp in your passport that allows you to enter a country",
+     "answer": "visa",
+     "explain": "«Visa» es el visado. «Luggage» es el equipaje."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from the list that is most often used with the word on the left.",
+   "bank": [
+    "effort",
+    "progress",
+    "attention",
+    "deadline",
+    "disappointed",
+    "agreement",
+    "happy",
+    "unlikely",
+    "mistake",
+    "risk"
+   ],
+   "items": [
+    {
+     "prompt": "meet",
+     "answer": "deadline",
+     "explain": "«Meet a deadline» = cumplir un plazo. «Meet» no se combina con «effort» ni con «risk»."
+    },
+    {
+     "prompt": "bitterly",
+     "answer": "disappointed",
+     "explain": "«Bitterly disappointed» = muy decepcionado. «Bitterly» no se usa con «happy»."
+    },
+    {
+     "prompt": "pay",
+     "answer": "attention",
+     "explain": "«Pay attention» = prestar atención (no «put attention»). «Pay» no se combina con «effort» ni con «mistake»."
+    },
+    {
+     "prompt": "highly",
+     "answer": "unlikely",
+     "explain": "«Highly unlikely» = muy poco probable. «Highly» no va con «disappointed»: se dice «bitterly» o «deeply disappointed»."
+    },
+    {
+     "prompt": "reach",
+     "answer": "agreement",
+     "explain": "«Reach an agreement» = llegar a un acuerdo. No se dice «reach progress»: el progreso se hace con «make progress»."
+    }
+   ]
+  }
+ ]
+}

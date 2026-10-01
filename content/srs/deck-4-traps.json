@@ -1,0 +1,695 @@
+[
+ {
+  "card": "t:actually",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "en realidad / la verdad es que (≠ «actualmente»)",
+   "cloze": "I thought he was Irish, but he's ___ from Wales.",
+   "term": "actually",
+   "example": "I thought he was Irish, but he's actually from Wales."
+  }
+ },
+ {
+  "card": "t:depend-on",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "depender de (ojo: «on», nunca «of»)",
+   "cloze": "Whether we go to the beach or not ___ the weather.",
+   "term": "depend on",
+   "example": "Whether we go to the beach or not depends on the weather."
+  }
+ },
+ {
+  "card": "t:currently",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "actualmente / en este momento (≠ «actually»)",
+   "cloze": "I'm ___ working as a project manager.",
+   "term": "currently / at the moment",
+   "example": "I'm currently working as a project manager."
+  }
+ },
+ {
+  "card": "t:explain-to",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "explicarle algo a alguien (nunca «explain me»)",
+   "cloze": "Could you ___ the rules ___ again?",
+   "term": "explain sth to sb",
+   "example": "Could you explain the rules to me again?"
+  }
+ },
+ {
+  "card": "t:attend",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "asistir a (una clase, una reunión) (≠ «assist», que es ayudar)",
+   "cloze": "Over 300 people ___ the conference.",
+   "term": "attend",
+   "example": "Over 300 people attended the conference."
+  }
+ },
+ {
+  "card": "t:suggest-ing",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "sugerir hacer algo (nunca «suggest to do»)",
+   "cloze": "My friend ___ to the coast for the weekend.",
+   "term": "suggest + -ing",
+   "example": "My friend suggested going to the coast for the weekend."
+  }
+ },
+ {
+  "card": "t:lend",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "prestar (dejarle algo a alguien)",
+   "cloze": "Could you ___ your charger for a minute?",
+   "term": "lend sb sth",
+   "example": "Could you lend me your charger for a minute?"
+  }
+ },
+ {
+  "card": "t:borrow",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "pedir / tomar prestado (de alguien)",
+   "cloze": "I ___ some money from my sister to pay the deposit.",
+   "term": "borrow sth (from sb)",
+   "example": "I borrowed some money from my sister to pay the deposit."
+  }
+ },
+ {
+  "card": "t:look-forward-to-ing",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "tener muchas ganas de + infinitivo (to + -ing)",
+   "cloze": "We're ___ you in June.",
+   "term": "look forward to + -ing",
+   "example": "We're looking forward to seeing you in June."
+  }
+ },
+ {
+  "card": "t:sensible",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "sensato / razonable (≠ «sensible» en español)",
+   "cloze": "It would be ___ to book the tickets in advance.",
+   "term": "sensible",
+   "example": "It would be sensible to book the tickets in advance."
+  }
+ },
+ {
+  "card": "t:sensitive",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "sensible (que se afecta o se ofende con facilidad)",
+   "cloze": "I have very ___ skin, so I always wear sun cream.",
+   "term": "sensitive",
+   "example": "I have very sensitive skin, so I always wear sun cream."
+  }
+ },
+ {
+  "card": "t:worth-ing",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "merece la pena + infinitivo",
+   "cloze": "If you're in Edinburgh, ___ the castle.",
+   "term": "it's worth + -ing",
+   "example": "If you're in Edinburgh, it's worth visiting the castle."
+  }
+ },
+ {
+  "card": "t:used-to",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "solía + infinitivo (hábito en el pasado)",
+   "cloze": "When I was a child, I ___ play football every Saturday.",
+   "term": "used to + infinitive",
+   "example": "When I was a child, I used to play football every Saturday."
+  }
+ },
+ {
+  "card": "t:be-used-to",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "estar acostumbrado a + infinitivo (be used to + -ing)",
+   "cloze": "After ten years in London, ___ on the left.",
+   "term": "be used to + -ing",
+   "example": "After ten years in London, I'm used to driving on the left."
+  }
+ },
+ {
+  "card": "t:get-used-to",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "acostumbrarse a + infinitivo (get used to + -ing)",
+   "cloze": "It took me months to ___ from home.",
+   "term": "get used to + -ing",
+   "example": "It took me months to get used to working from home."
+  }
+ },
+ {
+  "card": "t:remind",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "recordarle a alguien que haga algo",
+   "cloze": "Can you ___ call the dentist tomorrow?",
+   "term": "remind sb to do sth",
+   "example": "Can you remind me to call the dentist tomorrow?"
+  }
+ },
+ {
+  "card": "t:remember-ing",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "acordarse de haber hecho algo (recuerdo del pasado)",
+   "cloze": "I ___ her at a conference in 2019.",
+   "term": "remember + -ing",
+   "example": "I remember meeting her at a conference in 2019."
+  }
+ },
+ {
+  "card": "t:remember-to",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "acordarse de hacer algo (no olvidarse)",
+   "cloze": "Please ___ lock the door when you leave.",
+   "term": "remember to + infinitive",
+   "example": "Please remember to lock the door when you leave."
+  }
+ },
+ {
+  "card": "t:sympathetic",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "comprensivo (ante un problema ajeno) (≠ «simpático»)",
+   "cloze": "My boss was very ___ when I told her I needed time off to look after my father.",
+   "term": "sympathetic",
+   "example": "My boss was very sympathetic when I told her I needed time off to look after my father."
+  }
+ },
+ {
+  "card": "t:friendly",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "simpático / majo (≠ «sympathetic»)",
+   "cloze": "Our new neighbours are really ___ – they've already invited us for dinner.",
+   "term": "nice / friendly",
+   "example": "Our new neighbours are really friendly – they've already invited us for dinner."
+  }
+ },
+ {
+  "card": "t:steal",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "robar (algo: un objeto)",
+   "cloze": "Someone ___ my bike from outside the gym.",
+   "term": "steal sth (from sb / somewhere)",
+   "example": "Someone stole my bike from outside the gym."
+  }
+ },
+ {
+  "card": "t:rob",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "robar (a una persona o un lugar)",
+   "cloze": "Two men ___ a jeweller's on the high street last night.",
+   "term": "rob sb / a place",
+   "example": "Two men robbed a jeweller's on the high street last night."
+  }
+ },
+ {
+  "card": "t:raise",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "subir / aumentar algo (verbo con objeto)",
+   "cloze": "The club has ___ its fees by 20%.",
+   "term": "raise sth",
+   "example": "The club has raised its fees by 20%."
+  }
+ },
+ {
+  "card": "t:rise",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "subir (sin objeto: los precios suben)",
+   "cloze": "Prices have ___ sharply this year.",
+   "term": "rise (rose, risen)",
+   "example": "Prices have risen sharply this year."
+  }
+ },
+ {
+  "card": "t:earn",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "ganar (dinero, trabajando) (≠ «win»)",
+   "cloze": "She ___ about £30,000 a year.",
+   "term": "earn",
+   "example": "She earns about £30,000 a year."
+  }
+ },
+ {
+  "card": "t:beat",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "ganar a (un rival) (nunca «win sb»)",
+   "cloze": "We ___ them 3–1 in the final.",
+   "term": "beat sb",
+   "example": "We beat them 3–1 in the final."
+  }
+ },
+ {
+  "card": "t:tell-sb",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "decirle algo a alguien (con la persona detrás: «tell», no «say»)",
+   "cloze": "She ___ that the meeting had been cancelled.",
+   "term": "tell sb (that)…",
+   "example": "She told me that the meeting had been cancelled."
+  }
+ },
+ {
+  "card": "t:want-sb-to",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "querer que alguien haga algo (nunca «want that»)",
+   "cloze": "I ___ call me when you arrive.",
+   "term": "want sb to do sth",
+   "example": "I want you to call me when you arrive."
+  }
+ },
+ {
+  "card": "t:bookshop",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "librería (≠ «library», que es biblioteca)",
+   "cloze": "I bought this novel in a second-hand ___.",
+   "term": "bookshop",
+   "example": "I bought this novel in a second-hand bookshop."
+  }
+ },
+ {
+  "card": "t:degree",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "carrera (universitaria) (≠ «career», que es la trayectoria profesional)",
+   "cloze": "She's doing a ___ in engineering.",
+   "term": "degree",
+   "example": "She's doing a degree in engineering."
+  }
+ },
+ {
+  "card": "t:folder",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "carpeta (≠ «carpet», que es alfombra o moqueta)",
+   "cloze": "I keep all my bills in a blue ___.",
+   "term": "folder",
+   "example": "I keep all my bills in a blue folder."
+  }
+ },
+ {
+  "card": "t:have-a-cold",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "estar constipado (≠ «constipated», que es estreñido)",
+   "cloze": "___, so I won't come to the gym today.",
+   "term": "have (got) a cold",
+   "example": "I've got a cold, so I won't come to the gym today."
+  }
+ },
+ {
+  "card": "t:embarrassed",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "avergonzado / cortado (≠ «embarazada»)",
+   "cloze": "I was so ___ when I forgot her name.",
+   "term": "embarrassed",
+   "example": "I was so embarrassed when I forgot her name."
+  }
+ },
+ {
+  "card": "t:carry-out",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "realizar (un estudio, una tarea) (≠ «realise», que es darse cuenta)",
+   "cloze": "The university ___ a study on sleep and memory.",
+   "term": "carry out",
+   "example": "The university carried out a study on sleep and memory."
+  }
+ },
+ {
+  "card": "t:bother",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "molestar (≠ «molest», que es abusar de alguien)",
+   "cloze": "Sorry to ___ you, but could you help me with this?",
+   "term": "bother / disturb",
+   "example": "Sorry to bother you, but could you help me with this?"
+  }
+ },
+ {
+  "card": "t:warning",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "advertencia / aviso (≠ «advertisement», que es un anuncio)",
+   "cloze": "The government has issued a ___ about the heatwave.",
+   "term": "warning",
+   "example": "The government has issued a warning about the heatwave."
+  }
+ },
+ {
+  "card": "t:recipe",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "receta (de cocina) (≠ «receipt», que es el tique de compra)",
+   "cloze": "Could you give me the ___ for this cake?",
+   "term": "recipe",
+   "example": "Could you give me the recipe for this cake?"
+  }
+ },
+ {
+  "card": "t:intend",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "pretender (tener intención de) (≠ «pretend», que es fingir)",
+   "cloze": "We ___ open three new shops next year.",
+   "term": "intend to / aim to",
+   "example": "We intend to open three new shops next year."
+  }
+ },
+ {
+  "card": "t:disappointment",
+  "kind": "term",
+  "payload": {
+   "tag": "false friend",
+   "prompt": "decepción (≠ «deception», que es engaño)",
+   "cloze": "The film was a big ___.",
+   "term": "disappointment",
+   "example": "The film was a big disappointment."
+  }
+ },
+ {
+  "card": "t:discuss",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "hablar de / debatir algo (sin «about»)",
+   "cloze": "We ___ the problem at the last meeting.",
+   "term": "discuss sth",
+   "example": "We discussed the problem at the last meeting."
+  }
+ },
+ {
+  "card": "t:on-the-contrary",
+  "kind": "term",
+  "payload": {
+   "tag": "linker",
+   "prompt": "al contrario / todo lo contrario (para contradecir; ≠ «on the other hand»)",
+   "cloze": "'Was the film boring?' '___ – it was brilliant!'",
+   "term": "on the contrary",
+   "example": "'Was the film boring?' 'On the contrary – it was brilliant!'"
+  }
+ },
+ {
+  "card": "t:at-the-end-of",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "al final de (un sitio, un periodo concreto)",
+   "cloze": "The toilets are ___ the corridor.",
+   "term": "at the end of…",
+   "example": "The toilets are at the end of the corridor."
+  }
+ },
+ {
+  "card": "t:bored",
+  "kind": "term",
+  "payload": {
+   "tag": "word formation",
+   "prompt": "aburrido (cómo te sientes tú: -ed, no -ing)",
+   "cloze": "I was so ___ during the meeting that I nearly fell asleep.",
+   "term": "bored",
+   "example": "I was so bored during the meeting that I nearly fell asleep."
+  }
+ },
+ {
+  "card": "t:advise",
+  "kind": "term",
+  "payload": {
+   "tag": "word formation",
+   "prompt": "aconsejar (verbo; se escribe con s)",
+   "cloze": "The doctor ___ rest for a week.",
+   "term": "advise sb to do sth",
+   "example": "The doctor advised me to rest for a week."
+  }
+ },
+ {
+  "card": "t:piece-of-advice",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "un consejo («advice» es incontable)",
+   "cloze": "Can I give you ___? Don't sign anything yet.",
+   "term": "a piece of advice / some advice",
+   "example": "Can I give you a piece of advice? Don't sign anything yet."
+  }
+ },
+ {
+  "card": "t:practise",
+  "kind": "term",
+  "payload": {
+   "tag": "word formation",
+   "prompt": "practicar (verbo; en británico con s: practise ≠ practice)",
+   "cloze": "I ___ speaking English every day with an app.",
+   "term": "practise (verb) / practice (noun)",
+   "example": "I practise speaking English every day with an app."
+  }
+ },
+ {
+  "card": "t:some-good-news",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "una buena noticia («news» es incontable)",
+   "cloze": "I've got ___: I passed my driving test!",
+   "term": "some good news / a piece of good news",
+   "example": "I've got some good news: I passed my driving test!"
+  }
+ },
+ {
+  "card": "t:have-an-effect-on",
+  "kind": "term",
+  "payload": {
+   "tag": "word formation",
+   "prompt": "tener efecto en / repercutir en (sustantivo: «effect»)",
+   "cloze": "The new law ___ small businesses.",
+   "term": "have an effect on",
+   "example": "The new law had a big effect on small businesses."
+  }
+ },
+ {
+  "card": "t:make-sb-do",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "obligar a alguien a / hacer que alguien haga algo (sin «to»)",
+   "cloze": "My boss ___ the whole report.",
+   "term": "make sb do sth",
+   "example": "My boss made me rewrite the whole report."
+  }
+ },
+ {
+  "card": "t:stop-ing",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "dejar de hacer algo",
+   "cloze": "I ___ meat two years ago.",
+   "term": "stop + -ing",
+   "example": "I stopped eating meat two years ago."
+  }
+ },
+ {
+  "card": "t:stop-to",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "pararse a / para hacer algo",
+   "cloze": "We ___ a coffee on the way to Bilbao.",
+   "term": "stop to + infinitive",
+   "example": "We stopped to have a coffee on the way to Bilbao."
+  }
+ },
+ {
+  "card": "t:would-you-mind",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "¿te importaría…? (+ -ing)",
+   "cloze": "___ the window? It's freezing in here.",
+   "term": "Would you mind + -ing?",
+   "example": "Would you mind closing the window? It's freezing in here."
+  }
+ },
+ {
+  "card": "t:married-to",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "casado con (ojo: «to», nunca «with»)",
+   "cloze": "She's ___ a Scottish architect.",
+   "term": "be married to sb",
+   "example": "She's married to a Scottish architect."
+  }
+ },
+ {
+  "card": "t:arrive-in-at",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "llegar a (ciudad: «in»; lugar concreto: «at»; nunca «to»)",
+   "cloze": "We ___ London just after midnight.",
+   "term": "arrive in (a city) / at (a place)",
+   "example": "We arrived in London just after midnight."
+  }
+ },
+ {
+  "card": "t:i-agree",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "estoy de acuerdo (sin «am»)",
+   "cloze": "___ you completely.",
+   "term": "I agree (with…)",
+   "example": "I agree with you completely."
+  }
+ },
+ {
+  "card": "t:first-time-ive",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "es la primera vez que + presente (en inglés: present perfect)",
+   "cloze": "___ been to Scotland – it's beautiful!",
+   "term": "It's the first time I've + past participle",
+   "example": "It's the first time I've been to Scotland – it's beautiful!"
+  }
+ },
+ {
+  "card": "t:ive-been-living-for",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "llevo X años viviendo aquí (present perfect continuous + for)",
+   "cloze": "___ in Madrid for six years.",
+   "term": "I've been + -ing … for…",
+   "example": "I've been living in Madrid for six years."
+  }
+ },
+ {
+  "card": "t:the-more-the-easier",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "cuanto más…, más… (comparativo doble)",
+   "cloze": "___ you practise, ___ it gets.",
+   "term": "The more…, the + comparative…",
+   "example": "The more you practise, the easier it gets."
+  }
+ },
+ {
+  "card": "t:most-people",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "la mayoría de la gente (sin «the» ni «of»)",
+   "cloze": "___ in my town work in tourism.",
+   "term": "most people",
+   "example": "Most people in my town work in tourism."
+  }
+ },
+ {
+  "card": "t:spend-on",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "gastar (dinero) en algo",
+   "cloze": "I ___ too much money ___ clothes.",
+   "term": "spend (money) on sth",
+   "example": "I spend too much money on clothes."
+  }
+ },
+ {
+  "card": "t:wish-past",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "ojalá + pasado (deseo sobre el presente)",
+   "cloze": "___ more free time.",
+   "term": "I wish + past simple",
+   "example": "I wish I had more free time."
+  }
+ },
+ {
+  "card": "t:had-better",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "más vale que… (consejo urgente)",
+   "cloze": "___ leave now, or we'll miss the train.",
+   "term": "had better + infinitive",
+   "example": "We'd better leave now, or we'll miss the train."
+  }
+ },
+ {
+  "card": "t:have-sth-done",
+  "kind": "term",
+  "payload": {
+   "tag": "grammar pattern",
+   "prompt": "hacerse algo (te lo hace otro: el pelo, el coche…)",
+   "cloze": "I need to ___ before the wedding.",
+   "term": "have sth done",
+   "example": "I need to have my hair cut before the wedding."
+  }
+ }
+]

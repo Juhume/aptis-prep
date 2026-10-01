@@ -1,0 +1,523 @@
+{
+ "id": "core-01",
+ "title": "Core 1",
+ "grammar": [
+  {
+   "stem": "My sister ___ in a bank in the city centre.",
+   "options": [
+    "work",
+    "works",
+    "working"
+   ],
+   "answer": 1,
+   "explain": "Con he/she/it el presente simple añade -s: «my sister works». «Work» olvida esa -s y «working» necesitaría «is» delante.",
+   "topic": "present simple",
+   "level": "A1"
+  },
+  {
+   "stem": "There ___ two supermarkets near my flat.",
+   "options": [
+    "have",
+    "is",
+    "are"
+   ],
+   "answer": 2,
+   "explain": "Con un sustantivo plural se usa «there are». «Have» es el calco de «hay»: en inglés «hay» se dice siempre «there is/are».",
+   "topic": "there is / there are",
+   "level": "A1"
+  },
+  {
+   "stem": "My English class is ___ Monday evenings.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": 0,
+   "explain": "Con los días de la semana se usa «on», también si añades la parte del día: «on Monday evenings». «In the evening» lleva «in», pero al poner el día manda «on».",
+   "topic": "prepositions of time",
+   "level": "A1"
+  },
+  {
+   "stem": "I need ___ information about trains to Bilbao.",
+   "options": [
+    "an",
+    "some",
+    "a"
+   ],
+   "answer": 1,
+   "explain": "«Information» es incontable en inglés: no admite «a/an» ni plural, así que se dice «some information». «An information» es un error típico porque en español «una información» sí es correcto.",
+   "topic": "articles / uncountable nouns",
+   "level": "A1"
+  },
+  {
+   "stem": "A: Do your parents live near you?\nB: Yes, they ___. Just two streets away.",
+   "options": [
+    "are",
+    "live",
+    "do"
+   ],
+   "answer": 2,
+   "explain": "A una pregunta con «do» se responde repitiendo el auxiliar: «Yes, they do». «Yes, they live» no funciona como respuesta corta y «are» no corresponde a una pregunta con «do».",
+   "topic": "short answers (spoken)",
+   "level": "A1"
+  },
+  {
+   "stem": "I ___ my keys yesterday, so I couldn't get into my flat.",
+   "options": [
+    "have lost",
+    "lost",
+    "was losing"
+   ],
+   "answer": 1,
+   "explain": "«Yesterday» marca un momento terminado, así que va pasado simple: «I lost». El presente perfecto («have lost») no se combina con expresiones de tiempo pasado como «yesterday».",
+   "topic": "past simple vs present perfect",
+   "level": "A2"
+  },
+  {
+   "stem": "She has worked for this company ___ 2019.",
+   "options": [
+    "since",
+    "for",
+    "from"
+   ],
+   "answer": 0,
+   "explain": "«Since» va con el punto de inicio (2019) y «for» con la duración (for five years). «From» necesitaría un final («from 2019 to 2022») y no encaja con el presente perfecto.",
+   "topic": "present perfect + since/for",
+   "level": "A2"
+  },
+  {
+   "stem": "A: I don't eat meat.\nB: ___ do I. I stopped years ago.",
+   "options": [
+    "So",
+    "Too",
+    "Neither"
+   ],
+   "answer": 2,
+   "explain": "Para decir «yo tampoco» tras una frase negativa se usa «Neither do I». «So do I» responde a frases afirmativas y aquí contradiría «I stopped years ago».",
+   "topic": "so / neither (spoken)",
+   "level": "A2"
+  },
+  {
+   "stem": "You ___ wear a helmet on a motorbike. It's the law.",
+   "options": [
+    "must",
+    "mustn't",
+    "don't have to"
+   ],
+   "answer": 0,
+   "explain": "Una obligación (y más una ley) se expresa con «must» o «have to». «Mustn't» significa «está prohibido» y «don't have to», «no es necesario»: lo contrario de lo que dice la frase.",
+   "topic": "modals: obligation",
+   "level": "A2"
+  },
+  {
+   "stem": "I'm not ___ to drive – I'm only sixteen.",
+   "options": [
+    "enough old",
+    "old enough",
+    "so old"
+   ],
+   "answer": 1,
+   "explain": "«Enough» va detrás del adjetivo: «old enough». «Enough old» sigue el orden del español («suficientemente mayor») y «so old» no puede ir seguido de «to + verbo».",
+   "topic": "enough / too",
+   "level": "A2"
+  },
+  {
+   "stem": "If it ___ tomorrow, we'll have the picnic indoors.",
+   "options": [
+    "will rain",
+    "rained",
+    "rains"
+   ],
+   "answer": 2,
+   "explain": "En el primer condicional, la parte de «if» va en presente aunque hable de mañana: «If it rains». Detrás de «if» no se pone «will», y «rained» corresponde al segundo condicional.",
+   "topic": "first conditional",
+   "level": "A2"
+  },
+  {
+   "stem": "Our plans for Sunday depend ___ the weather.",
+   "options": [
+    "on",
+    "of",
+    "from"
+   ],
+   "answer": 0,
+   "explain": "El verbo es «depend on»: «depend on the weather». «Depend of» es el calco de «depender de» y es uno de los errores más típicos de los hispanohablantes.",
+   "topic": "dependent prepositions",
+   "level": "A2"
+  },
+  {
+   "stem": "By the time we reached the cinema, the film ___.",
+   "options": [
+    "has already started",
+    "already started",
+    "had already started"
+   ],
+   "answer": 2,
+   "explain": "La película empezó antes de que llegáramos: una acción anterior a otra pasada pide pasado perfecto, «had already started». «Has already started» es presente perfecto y «already started» no marca esa anterioridad en inglés británico.",
+   "topic": "past perfect",
+   "level": "B1"
+  },
+  {
+   "stem": "Your shoes are dirty. Please take ___ before you come in.",
+   "options": [
+    "them off",
+    "off them",
+    "it off"
+   ],
+   "answer": 0,
+   "explain": "En un phrasal verb separable, si el objeto es un pronombre va en medio: «take them off». «Take off them» es incorrecto e «it» no concuerda con «shoes», que es plural.",
+   "topic": "phrasal verbs (object position)",
+   "level": "B1"
+  },
+  {
+   "stem": "She asked me ___ I had ever been to Japan.",
+   "options": [
+    "that",
+    "if",
+    "do"
+   ],
+   "answer": 1,
+   "explain": "Las preguntas de sí/no en estilo indirecto se introducen con «if» (o «whether»): «She asked me if…». «That» introduce afirmaciones, no preguntas, y «do» no se usa en preguntas indirectas.",
+   "topic": "reported questions",
+   "level": "B1"
+  },
+  {
+   "stem": "I'll never forget ___ the Alhambra for the first time.",
+   "options": [
+    "to see",
+    "see",
+    "seeing"
+   ],
+   "answer": 2,
+   "explain": "«Forget + -ing» se refiere a un recuerdo de algo que ya viviste: «I'll never forget seeing…». «Forget to see» significaría olvidarse de hacerlo, que aquí no tiene sentido.",
+   "topic": "verb + gerund / infinitive",
+   "level": "B1"
+  },
+  {
+   "stem": "Laura ___ be at home. I've just seen her at the gym.",
+   "options": [
+    "mustn't",
+    "can't",
+    "needn't"
+   ],
+   "answer": 1,
+   "explain": "Para una deducción negativa segura se usa «can't» («no puede estar en casa»). «Mustn't» expresa prohibición, no deducción (error típico al traducir «no debe de estar»), y «needn't» significa «no hace falta».",
+   "topic": "modals: deduction (present)",
+   "level": "B1"
+  },
+  {
+   "stem": "That's the café ___ I first met your mother.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": 0,
+   "explain": "«Where» sustituye a «in which» con lugares: «the café where I first met…». Con «which» faltaría la preposición («the café in which…») y «who» es solo para personas.",
+   "topic": "relative clauses: where",
+   "level": "B1"
+  },
+  {
+   "stem": "A: Did you enjoy the concert?\nB: ___, I didn't go in the end. I was ill.",
+   "options": [
+    "Currently",
+    "Exactly",
+    "Actually"
+   ],
+   "answer": 2,
+   "explain": "«Actually» significa «en realidad» y corrige lo que el otro supone. «Currently» es «actualmente, en este momento» (falso amigo) y «Exactly» sirve para dar la razón.",
+   "topic": "discourse markers (spoken)",
+   "level": "B1"
+  },
+  {
+   "stem": "If I ___ the advert, I wouldn't have applied for the job.",
+   "options": [
+    "didn't see",
+    "hadn't seen",
+    "wouldn't see"
+   ],
+   "answer": 1,
+   "explain": "Tercer condicional (pasado que no ocurrió): «If + had + participio», «would have + participio». «Didn't see» es del segundo condicional y «would» no va en la parte de «if».",
+   "topic": "third conditional",
+   "level": "B2"
+  },
+  {
+   "stem": "You ___ the oven on – I can smell something burning!",
+   "options": [
+    "should have left",
+    "must have left",
+    "can't have left"
+   ],
+   "answer": 1,
+   "explain": "Deducción segura sobre el pasado: «must have + participio» («seguro que lo has dejado encendido»). «Should have left» sería un reproche (deberías haberlo dejado) y «can't have left» contradice el olor a quemado.",
+   "topic": "modals: deduction (past)",
+   "level": "B2"
+  },
+  {
+   "stem": "I wish I ___ to the party last night. Everyone loved it.",
+   "options": [
+    "had gone",
+    "went",
+    "would go"
+   ],
+   "answer": 0,
+   "explain": "Para lamentar algo del pasado se usa «wish + pasado perfecto»: «I wish I had gone». «Went» se usa para deseos sobre el presente y «would go», para quejarse de lo que hace otro.",
+   "topic": "wish / if only",
+   "level": "B2"
+  },
+  {
+   "stem": "Not only ___ the exam, but she also got the highest mark.",
+   "options": [
+    "she passed",
+    "she did pass",
+    "did she pass"
+   ],
+   "answer": 2,
+   "explain": "Cuando una frase empieza por «Not only», el sujeto y el auxiliar se invierten como en una pregunta: «Not only did she pass…». Sin inversión («she passed», «she did pass») es incorrecto.",
+   "topic": "inversion",
+   "level": "B2"
+  },
+  {
+   "stem": "Despite ___ very tired, she finished the marathon in under four hours.",
+   "options": [
+    "of being",
+    "being",
+    "she was"
+   ],
+   "answer": 1,
+   "explain": "«Despite» va seguido de un sustantivo o de un verbo en -ing: «despite being tired». «Despite of» no existe (sí «in spite of») y detrás de «despite» no puede ir una oración completa como «she was».",
+   "topic": "linkers: despite / although",
+   "level": "B2"
+  },
+  {
+   "stem": "We're having our kitchen ___ next month, so we'll eat out a lot.",
+   "options": [
+    "painted",
+    "paint",
+    "to paint"
+   ],
+   "answer": 0,
+   "explain": "«Have something done» indica que otra persona hace el trabajo por nosotros: «having our kitchen painted» (nos pintan la cocina). Lleva participio, no infinitivo.",
+   "topic": "have something done",
+   "level": "B2"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from the list that has the most similar meaning to the word on the left.",
+   "bank": [
+    "only",
+    "large",
+    "father",
+    "always",
+    "call",
+    "small",
+    "normally",
+    "uncle",
+    "write",
+    "too"
+   ],
+   "items": [
+    {
+     "prompt": "big",
+     "answer": "large",
+     "explain": "«Big» y «large» significan «grande». «Small» es justo lo contrario."
+    },
+    {
+     "prompt": "dad",
+     "answer": "father",
+     "explain": "«Dad» es la forma familiar de «father» (papá, padre). «Uncle» es «tío»."
+    },
+    {
+     "prompt": "also",
+     "answer": "too",
+     "explain": "«Also» y «too» significan «también» (ojo: «too» suele ir al final de la frase). «Only» es «solo»."
+    },
+    {
+     "prompt": "phone",
+     "answer": "call",
+     "explain": "«Phone» y «call» significan «llamar por teléfono». «Write» es «escribir»."
+    },
+    {
+     "prompt": "usually",
+     "answer": "normally",
+     "explain": "«Usually» y «normally» significan «normalmente». «Always» es «siempre», que no es lo mismo."
+    }
+   ]
+  },
+  {
+   "kind": "context-a2",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "remind",
+    "lent",
+    "carpet",
+    "do",
+    "library",
+    "remember",
+    "attend",
+    "borrow",
+    "make",
+    "bookshop"
+   ],
+   "items": [
+    {
+     "prompt": "My brother has ___ me fifty pounds until I get paid.",
+     "answer": "lent",
+     "explain": "«Lend» (pasado «lent») es prestar, dar algo a otro: «he lent me fifty pounds». «Borrow» es pedir prestado y nunca lleva a la persona detrás («borrow me» es incorrecto)."
+    },
+    {
+     "prompt": "Can I ___ your charger? My phone's nearly dead.",
+     "answer": "borrow",
+     "explain": "Quien recibe el objeto usa «borrow»: «Can I borrow your charger?» (¿me prestas…?). Con «lend» el sujeto sería quien lo deja, no quien lo pide."
+    },
+    {
+     "prompt": "This song always makes me ___ my first holiday abroad.",
+     "answer": "remember",
+     "explain": "«Remember» es acordarse uno mismo: la canción hace que yo recuerde. «Remind» significa «hacer que otro recuerde» y aquí iría con otra estructura («reminds me of…»)."
+    },
+    {
+     "prompt": "I'm going to the ___ to buy a new novel.",
+     "answer": "bookshop",
+     "explain": "Los libros se compran en una «bookshop» (librería). «Library» es un falso amigo: significa «biblioteca», donde se prestan, no se venden."
+    },
+    {
+     "prompt": "My kids usually ___ their homework at the kitchen table.",
+     "answer": "do",
+     "explain": "Se dice «do homework». «Make» es el calco de «hacer los deberes» y no se combina con «homework»."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "actual",
+    "attended",
+    "career",
+    "sensitive",
+    "exit",
+    "current",
+    "assisted",
+    "degree",
+    "sensible",
+    "realised"
+   ],
+   "items": [
+    {
+     "prompt": "Only half the students ___ the lecture last Friday.",
+     "answer": "attended",
+     "explain": "«Attend» es asistir a un evento: «attended the conference». «Assist» es un falso amigo que significa «ayudar»."
+    },
+    {
+     "prompt": "My ___ contract ends in December, so I'm looking for a new job.",
+     "answer": "current",
+     "explain": "«Current» significa «actual, de ahora». «Actual» es un falso amigo: significa «real, verdadero»."
+    },
+    {
+     "prompt": "She's very ___ – she gets upset when people criticise her.",
+     "answer": "sensitive",
+     "explain": "«Sensitive» es «sensible», que le afectan mucho las cosas. «Sensible» en inglés significa «sensato», que no encaja aquí."
+    },
+    {
+     "prompt": "Halfway to the airport, he ___ he had left his passport at home.",
+     "answer": "realised",
+     "explain": "«Realise» significa «darse cuenta». Ojo: no significa «realizar», que se dice «carry out» o «do»."
+    },
+    {
+     "prompt": "After four years at university, she finally got her ___ in law.",
+     "answer": "degree",
+     "explain": "La carrera universitaria (el título) es un «degree». «Career» es un falso amigo: significa «trayectoria profesional»."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Select a word from the list that matches each definition.",
+   "bank": [
+    "luggage",
+    "queue",
+    "driver",
+    "platform",
+    "destination",
+    "journey",
+    "pedestrian",
+    "crossroads",
+    "passenger",
+    "timetable"
+   ],
+   "items": [
+    {
+     "prompt": "the place that someone is travelling to",
+     "answer": "destination",
+     "explain": "«Destination» es el destino de un viaje. «Journey» es el viaje en sí."
+    },
+    {
+     "prompt": "a person who is travelling in a vehicle but is not driving it",
+     "answer": "passenger",
+     "explain": "«Passenger» es el pasajero. «Driver» es justo quien conduce."
+    },
+    {
+     "prompt": "the part of a station where you get on and off a train",
+     "answer": "platform",
+     "explain": "«Platform» es el andén. «Crossroads» es un cruce de calles o carreteras."
+    },
+    {
+     "prompt": "a person who is walking in the street, not travelling in a vehicle",
+     "answer": "pedestrian",
+     "explain": "«Pedestrian» es el peatón. «Passenger» es quien viaja dentro de un vehículo."
+    },
+    {
+     "prompt": "a line of people or vehicles waiting for something",
+     "answer": "queue",
+     "explain": "En inglés británico una cola es una «queue». «Timetable» es el horario de trenes o autobuses."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from the list that is most often used with the word on the left.",
+   "bank": [
+    "patience",
+    "rain",
+    "party",
+    "kindness",
+    "crime",
+    "alarm",
+    "noise",
+    "speech",
+    "holiday",
+    "friendship"
+   ],
+   "items": [
+    {
+     "prompt": "heavy",
+     "answer": "rain",
+     "explain": "«Heavy rain» es «lluvia fuerte»: en inglés la lluvia intensa es «pesada»; «strong rain» no es natural."
+    },
+    {
+     "prompt": "commit",
+     "answer": "crime",
+     "explain": "«Commit a crime» es «cometer un delito». Ojo: un error no se comete, se hace («make a mistake»)."
+    },
+    {
+     "prompt": "throw",
+     "answer": "party",
+     "explain": "«Throw a party» es «dar o montar una fiesta». «Make a party» es un calco del español."
+    },
+    {
+     "prompt": "set",
+     "answer": "alarm",
+     "explain": "«Set an alarm» es «poner el despertador o una alarma». «Put an alarm» es un calco del español."
+    },
+    {
+     "prompt": "deliver",
+     "answer": "speech",
+     "explain": "«Deliver a speech» es «pronunciar un discurso»; es la combinación habitual en contextos formales, junto con «give a speech»."
+    }
+   ]
+  }
+ ]
+}

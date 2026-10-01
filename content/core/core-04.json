@@ -1,0 +1,523 @@
+{
+ "id": "core-04",
+ "title": "Core 4",
+ "grammar": [
+  {
+   "stem": "How old ___ your children now?",
+   "options": [
+    "is",
+    "have",
+    "are"
+   ],
+   "answer": 2,
+   "explain": "La edad se dice con «be» y «children» es plural: «How old are your children?». «Have» es el calco de «tener… años».",
+   "topic": "be (age)",
+   "level": "A1"
+  },
+  {
+   "stem": "My brother ___ like football. He prefers tennis.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": 0,
+   "explain": "En presente simple, la negativa con he/she/it es «doesn't + infinitivo». «Don't» es para I/you/we/they e «isn't» no se usa con un verbo como «like».",
+   "topic": "present simple: negative",
+   "level": "A1"
+  },
+  {
+   "stem": "We went to Seville ___ train last summer.",
+   "options": [
+    "in",
+    "with",
+    "by"
+   ],
+   "answer": 2,
+   "explain": "El medio de transporte en general va con «by»: «by train, by bus». «In train» es el calco de «en tren» y «with train» no existe.",
+   "topic": "prepositions: by + transport",
+   "level": "A1"
+  },
+  {
+   "stem": "Please be quiet. The baby ___.",
+   "options": [
+    "is sleeping",
+    "sleeps",
+    "sleep"
+   ],
+   "answer": 0,
+   "explain": "Para algo que pasa justo ahora se usa el presente continuo: «The baby is sleeping». «Sleeps» describe un hábito y «sleep» no concuerda con «the baby».",
+   "topic": "present continuous",
+   "level": "A1"
+  },
+  {
+   "stem": "A: Is there a bank near here?\nB: Yes, there ___. It's next to the post office.",
+   "options": [
+    "has",
+    "are",
+    "is"
+   ],
+   "answer": 2,
+   "explain": "La respuesta corta a «Is there…?» es «Yes, there is». «There has» es el calco de «hay» y «are» no concuerda con «a bank».",
+   "topic": "short answers / there is (spoken)",
+   "level": "A1"
+  },
+  {
+   "stem": "My parents ___ married in 1985.",
+   "options": [
+    "have got",
+    "got",
+    "are getting"
+   ],
+   "answer": 1,
+   "explain": "Con una fecha concreta del pasado (1985) se usa pasado simple: «got married». «Have got married» no se combina con una fecha pasada y «are getting» es presente.",
+   "topic": "past simple vs present perfect",
+   "level": "A2"
+  },
+  {
+   "stem": "I haven't seen Pablo ___ three weeks.",
+   "options": [
+    "during",
+    "since",
+    "for"
+   ],
+   "answer": 2,
+   "explain": "«For» va con periodos de tiempo («three weeks»). «Since» necesita un punto de inicio («since Monday») y «during» es el calco de «durante», que no indica duración hasta ahora.",
+   "topic": "present perfect + since/for",
+   "level": "A2"
+  },
+  {
+   "stem": "My sister is as tall ___ my father.",
+   "options": [
+    "than",
+    "as",
+    "like"
+   ],
+   "answer": 1,
+   "explain": "La comparación de igualdad es «as + adjetivo + as»: «as tall as». «Than» es para comparativos de superioridad y «like» no sigue a «as tall».",
+   "topic": "comparatives: as… as",
+   "level": "A2"
+  },
+  {
+   "stem": "You look tired. You ___ go to bed earlier.",
+   "options": [
+    "should",
+    "must to",
+    "would"
+   ],
+   "answer": 0,
+   "explain": "Un consejo se da con «should + infinitivo»: «You should go to bed earlier». «Must to» es incorrecto (los modales no llevan «to») y «would» no sirve para aconsejar.",
+   "topic": "modals: advice",
+   "level": "A2"
+  },
+  {
+   "stem": "Would you like ___ for a coffee after work?",
+   "options": [
+    "going",
+    "go",
+    "to go"
+   ],
+   "answer": 2,
+   "explain": "«Would like» va seguido de «to + infinitivo»: «Would you like to go…?». Con -ing o sin «to» es incorrecto.",
+   "topic": "verb + infinitive",
+   "level": "A2"
+  },
+  {
+   "stem": "___ student in the class has a laptop.",
+   "options": [
+    "All",
+    "Every",
+    "Many"
+   ],
+   "answer": 1,
+   "explain": "«Every» va con un sustantivo contable en singular: «every student has». «All» y «many» necesitarían plural («all/many students have»).",
+   "topic": "quantifiers: every / all",
+   "level": "A2"
+  },
+  {
+   "stem": "A: I haven't finished the report yet.\nB: Neither ___ I. Let's stay late.",
+   "options": [
+    "have",
+    "did",
+    "am"
+   ],
+   "answer": 0,
+   "explain": "Para decir «yo tampoco» se repite el auxiliar de la frase: «haven't finished» → «Neither have I». «Did» y «am» no corresponden al presente perfecto.",
+   "topic": "so / neither (spoken)",
+   "level": "A2"
+  },
+  {
+   "stem": "If I won the lottery, I ___ a house by the sea.",
+   "options": [
+    "will buy",
+    "bought",
+    "would buy"
+   ],
+   "answer": 2,
+   "explain": "Segundo condicional (situación imaginaria): «If + pasado», «would + infinitivo». «Will buy» es del primer condicional y «bought» no va en la parte del resultado.",
+   "topic": "second conditional",
+   "level": "B1"
+  },
+  {
+   "stem": "My car broke ___ on the motorway, so I called a mechanic.",
+   "options": [
+    "down",
+    "up",
+    "off"
+   ],
+   "answer": 0,
+   "explain": "«Break down» significa averiarse (un coche, una máquina). «Break up» es romper una relación y «break off», partir un trozo o cortar una conversación.",
+   "topic": "phrasal verbs",
+   "level": "B1"
+  },
+  {
+   "stem": "My teacher told me ___ more careful with my spelling.",
+   "options": [
+    "be",
+    "to be",
+    "being"
+   ],
+   "answer": 1,
+   "explain": "Una orden o consejo en estilo indirecto se expresa con «tell somebody to do something»: «told me to be». Sin «to» o con -ing es incorrecto.",
+   "topic": "reported commands",
+   "level": "B1"
+  },
+  {
+   "stem": "___ I need now is a long holiday.",
+   "options": [
+    "That",
+    "Which",
+    "What"
+   ],
+   "answer": 2,
+   "explain": "«What» significa «lo que» y puede empezar la frase: «What I need is…». «That» y «which» necesitan un antecedente, aunque parezcan la traducción literal de «lo que».",
+   "topic": "relative clauses: what",
+   "level": "B1"
+  },
+  {
+   "stem": "She ___ the piano since she was six.",
+   "options": [
+    "has been playing",
+    "is playing",
+    "plays"
+   ],
+   "answer": 0,
+   "explain": "«Since» pide presente perfecto (aquí continuo) para algo que empezó en el pasado y sigue: «has been playing». «Is playing since» y «plays since» son calcos del español.",
+   "topic": "present perfect continuous",
+   "level": "B1"
+  },
+  {
+   "stem": "I'm not interested ___ politics at all.",
+   "options": [
+    "on",
+    "in",
+    "for"
+   ],
+   "answer": 1,
+   "explain": "El adjetivo «interested» va con «in»: «interested in politics». «Interested on» es un error típico.",
+   "topic": "dependent prepositions",
+   "level": "B1"
+  },
+  {
+   "stem": "A: Shall we eat out tonight?\nB: I'd rather ___ at home, if you don't mind.",
+   "options": [
+    "to stay",
+    "stay",
+    "staying"
+   ],
+   "answer": 1,
+   "explain": "«Would rather» va seguido del infinitivo sin «to»: «I'd rather stay». Con «to» o con -ing es incorrecto.",
+   "topic": "would rather (spoken)",
+   "level": "B1"
+  },
+  {
+   "stem": "If I'd known you were coming, I ___ a cake.",
+   "options": [
+    "would bake",
+    "had baked",
+    "would have baked"
+   ],
+   "answer": 2,
+   "explain": "Tercer condicional: «If I'd known» (had known), «I would have baked». «Would bake» es del segundo condicional y «had baked» no va en la parte del resultado.",
+   "topic": "third conditional",
+   "level": "B2"
+  },
+  {
+   "stem": "We ___ have taken umbrellas – it didn't rain at all.",
+   "options": [
+    "mustn't",
+    "needn't",
+    "couldn't"
+   ],
+   "answer": 1,
+   "explain": "«Needn't have + participio» indica que hicimos algo que al final no hacía falta (llevamos paraguas y no llovió). «Mustn't» es prohibición y «couldn't have», imposibilidad.",
+   "topic": "modals: needn't have",
+   "level": "B2"
+  },
+  {
+   "stem": "My manager suggested ___ the meeting until Friday.",
+   "options": [
+    "postponing",
+    "to postpone",
+    "us to postpone"
+   ],
+   "answer": 0,
+   "explain": "«Suggest» va seguido de -ing (o de «that…»): «suggested postponing». «Suggest to postpone» y «suggest us to postpone» son errores muy típicos.",
+   "topic": "reporting verbs: suggest",
+   "level": "B2"
+  },
+  {
+   "stem": "If only my flat ___ a bit bigger. There's no room for anything.",
+   "options": [
+    "were",
+    "is",
+    "would be"
+   ],
+   "answer": 0,
+   "explain": "«If only» + pasado («were») expresa un deseo sobre el presente que no se cumple: «If only my flat were bigger». «Is» es presente real y «would be» no se usa así con estados.",
+   "topic": "wish / if only",
+   "level": "B2"
+  },
+  {
+   "stem": "We'd better leave now, ___ we'll miss the last train.",
+   "options": [
+    "unless",
+    "otherwise",
+    "although"
+   ],
+   "answer": 1,
+   "explain": "«Otherwise» significa «si no, de lo contrario». «Unless» necesitaría otra estructura («unless we leave now») y «although» indica contraste.",
+   "topic": "linkers: otherwise",
+   "level": "B2"
+  },
+  {
+   "stem": "Never ___ such a beautiful sunset.",
+   "options": [
+    "I have seen",
+    "I saw",
+    "have I seen"
+   ],
+   "answer": 2,
+   "explain": "Con «Never» al principio de la frase hay inversión como en una pregunta: «Never have I seen…». Sin inversión («I have seen», «I saw») es incorrecto.",
+   "topic": "inversion",
+   "level": "B2"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from the list that has the most similar meaning to the word on the left.",
+   "bank": [
+    "wait",
+    "centre",
+    "single",
+    "loud",
+    "let",
+    "corner",
+    "rush",
+    "quiet",
+    "pair",
+    "refuse"
+   ],
+   "items": [
+    {
+     "prompt": "middle",
+     "answer": "centre",
+     "explain": "«Middle» y «centre» significan «el medio, el centro». «Corner» es «esquina»."
+    },
+    {
+     "prompt": "allow",
+     "answer": "let",
+     "explain": "«Allow» y «let» significan «dejar, permitir». «Refuse» es «negarse», lo contrario."
+    },
+    {
+     "prompt": "couple",
+     "answer": "pair",
+     "explain": "«A couple» y «a pair» significan «un par» (de cosas o personas). «Single» es «uno solo»."
+    },
+    {
+     "prompt": "noisy",
+     "answer": "loud",
+     "explain": "«Noisy» y «loud» significan «ruidoso». «Quiet» es «silencioso», lo contrario."
+    },
+    {
+     "prompt": "hurry",
+     "answer": "rush",
+     "explain": "«Hurry» y «rush» significan «darse prisa, ir con prisas». «Wait» es «esperar»."
+    }
+   ]
+  },
+  {
+   "kind": "context-a2",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "revise",
+    "long",
+    "tiring",
+    "change",
+    "camp",
+    "wide",
+    "countryside",
+    "check",
+    "large",
+    "tired"
+   ],
+   "items": [
+    {
+     "prompt": "My hair is very ___ – I need to get it cut.",
+     "answer": "long",
+     "explain": "El pelo largo es «long». «Large» es un falso amigo: significa «grande»."
+    },
+    {
+     "prompt": "My grandparents live in the ___, surrounded by farms and fields.",
+     "answer": "countryside",
+     "explain": "«The countryside» es el campo, en oposición a la ciudad. «Camp» es un campamento."
+    },
+    {
+     "prompt": "This shirt is too small. Can I ___ it for a bigger one?",
+     "answer": "change",
+     "explain": "En una tienda, cambiar algo por otra talla es «change it for…» (o «exchange»). «Check» es «comprobar»."
+    },
+    {
+     "prompt": "Can you ___ if the shop is open on Sundays?",
+     "answer": "check",
+     "explain": "«Check» es «comprobar, mirar si…». «Revise» en inglés británico significa «repasar» para un examen, no «revisar»."
+    },
+    {
+     "prompt": "I'm so ___ – I've been working since six this morning.",
+     "answer": "tired",
+     "explain": "Para cómo se siente uno se usa el adjetivo en -ed: «tired» (cansado). «Tiring» describe lo que cansa: «a tiring day»."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "propaganda",
+    "intend",
+    "deception",
+    "success",
+    "conference",
+    "advertising",
+    "pretend",
+    "lecture",
+    "exit",
+    "disappointment"
+   ],
+   "items": [
+    {
+     "prompt": "I ___ to start my own business next year.",
+     "answer": "intend",
+     "explain": "«Intend to» es «tener intención de». «Pretend» es un falso amigo: significa «fingir»."
+    },
+    {
+     "prompt": "The concert was a huge ___ – all the tickets sold out in an hour.",
+     "answer": "success",
+     "explain": "«Success» es «éxito». «Exit» es un falso amigo: significa «salida»."
+    },
+    {
+     "prompt": "She works in ___, creating adverts for big brands.",
+     "answer": "advertising",
+     "explain": "«Advertising» es la publicidad. «Propaganda» en inglés es propaganda política, con sentido negativo."
+    },
+    {
+     "prompt": "The film was a real ___ – I expected much more from that director.",
+     "answer": "disappointment",
+     "explain": "«Disappointment» es «decepción». «Deception» es un falso amigo: significa «engaño»."
+    },
+    {
+     "prompt": "The professor gave a fascinating ___ on climate change.",
+     "answer": "lecture",
+     "explain": "Una charla o clase magistral es una «lecture» (que no significa «lectura»). «Conference» es un congreso con muchas charlas, no una charla concreta."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Select a word from the list that matches each definition.",
+   "bank": [
+    "loan",
+    "wallet",
+    "cashier",
+    "discount",
+    "bill",
+    "interest",
+    "bargain",
+    "customer",
+    "change",
+    "budget"
+   ],
+   "items": [
+    {
+     "prompt": "the amount of money that you have available to spend on something",
+     "answer": "budget",
+     "explain": "«Budget» es el presupuesto. «Bill» es la factura que tienes que pagar."
+    },
+    {
+     "prompt": "a reduction in the usual price of something",
+     "answer": "discount",
+     "explain": "«Discount» es el descuento. «Bargain» es una ganga, el producto barato, no la rebaja en sí."
+    },
+    {
+     "prompt": "extra money that you pay to a bank when you borrow money from it",
+     "answer": "interest",
+     "explain": "«Interest» son los intereses. «Loan» es el préstamo, el dinero que te dejan."
+    },
+    {
+     "prompt": "a small flat case for carrying money and cards",
+     "answer": "wallet",
+     "explain": "«Wallet» es la cartera. «Change» son las monedas sueltas o el cambio que te devuelven."
+    },
+    {
+     "prompt": "a person who buys things from a shop or business",
+     "answer": "customer",
+     "explain": "«Customer» es el cliente. «Cashier» es el cajero o la cajera."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from the list that is most often used with the word on the left.",
+   "bank": [
+    "holiday",
+    "contrast",
+    "breakfast",
+    "secret",
+    "aware",
+    "idea",
+    "problem",
+    "speech",
+    "relative",
+    "journey"
+   ],
+   "items": [
+    {
+     "prompt": "keep",
+     "answer": "secret",
+     "explain": "«Keep a secret» es «guardar un secreto»: en inglés se usa «keep», no «save»."
+    },
+    {
+     "prompt": "close",
+     "answer": "relative",
+     "explain": "«Close relative» es un pariente cercano (padres, hermanos, hijos). También se dice «close friend»."
+    },
+    {
+     "prompt": "fully",
+     "answer": "aware",
+     "explain": "«Fully aware» es «plenamente consciente». «Fully» también va con «booked» o «understand»."
+    },
+    {
+     "prompt": "sharp",
+     "answer": "contrast",
+     "explain": "«Sharp contrast» es un contraste muy marcado; aparece mucho en «in sharp contrast to»."
+    },
+    {
+     "prompt": "tackle",
+     "answer": "problem",
+     "explain": "«Tackle a problem» es «abordar o afrontar un problema»; es muy frecuente en textos de política, empresa o medio ambiente."
+    }
+   ]
+  }
+ ]
+}

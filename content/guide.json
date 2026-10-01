@@ -1,0 +1,675 @@
+{
+  "tabs": [
+    {
+      "id": "examen",
+      "title": "El examen",
+      "sections": [
+        {
+          "h": "Aptis ESOL General · 4 destrezas + Core",
+          "body": [
+            {
+              "table": [
+                [
+                  "",
+                  "Tiempo",
+                  "Partes",
+                  "Qué hay"
+                ],
+                [
+                  "Speaking",
+                  "12 min",
+                  "4",
+                  "3 preguntas personales (30 s) · 1 foto (3 × 45 s) · 2 fotos (3 × 45 s) · tema abstracto (1 min prep + 2 min)"
+                ],
+                [
+                  "Core",
+                  "25 min",
+                  "2",
+                  "25 de gramática (3 opciones) + 25 de vocabulario (5 bloques de 5 con banco de 10)"
+                ],
+                [
+                  "Listening",
+                  "~40 min",
+                  "4",
+                  "13 audios cortos · 4 hablantes ↔ 6 frases · hombre/mujer/ambos · 2 monólogos (2 preguntas)"
+                ],
+                [
+                  "Reading",
+                  "35 min",
+                  "4",
+                  "5 huecos · 2 textos para ordenar · 4 opiniones ↔ 7 frases · texto largo: 7 párrafos, 8 títulos"
+                ],
+                [
+                  "Writing",
+                  "50 min",
+                  "4",
+                  "5 respuestas cortas · 20-30 palabras · 3 × 30-40 en un chat · email informal de unas 50 + formal 120-150"
+                ]
+              ]
+            },
+            {
+              "p": "Todo en ordenador, con cascos y micro, en una sola sesión de unas 2 h 45 sin descanso programado. En muchos centros el Speaking va PRIMERO, sin calentamiento; el resto del orden puede variar."
+            },
+            {
+              "note": "Formato vigente desde abril de 2020, sin cambios en 2024-2026. Los materiales anteriores a 2020 (Listening de 55 min, ordenar 7 frases) están obsoletos."
+            }
+          ]
+        },
+        {
+          "h": "La pantalla",
+          "body": [
+            {
+              "ul": [
+                "Listening: cada grabación se puede escuchar como máximo 2 veces. Lees las preguntas antes de darle al play.",
+                "Core: puedes marcar preguntas y volver a ellas. 50 preguntas en 25 minutos, unos 30 s cada una.",
+                "Writing: hay contador de palabras en pantalla.",
+                "Speaking: la pregunta se oye y se lee; suena un pitido y graba con cuenta atrás. Hay botón para terminar antes: no lo toques. En la parte 4 tomas notas en la hoja con tu código de acceso.",
+                "Hablan unas 20 personas a la vez en la misma sala: el ruido es normal. Practica con ruido de fondo."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Pruébalo en la plataforma real",
+          "body": [
+            {
+              "p": "El British Council tiene un test de práctica oficial en TestReach, la misma plataforma del examen. No da nota, pero te acostumbra a las pantallas, los botones y los tiempos. Hazlo una vez antes de un simulacro, en el ordenador (el plan te lo propone unos días antes del primero)."
+            },
+            {
+              "links": [
+                {
+                  "t": "Speaking",
+                  "u": "https://admin.testreach.com/rest/auth-service/v1/deeplinks/987654789472/practice"
+                },
+                {
+                  "t": "Listening",
+                  "u": "https://admin.testreach.com/rest/auth-service/v1/deeplinks/987654789473/practice"
+                },
+                {
+                  "t": "Grammar & Vocabulary",
+                  "u": "https://admin.testreach.com/rest/auth-service/v1/deeplinks/987654789474/practice"
+                },
+                {
+                  "t": "Reading",
+                  "u": "https://admin.testreach.com/rest/auth-service/v1/deeplinks/987654789475/practice"
+                },
+                {
+                  "t": "Writing",
+                  "u": "https://admin.testreach.com/rest/auth-service/v1/deeplinks/987654789476/practice"
+                }
+              ]
+            },
+            {
+              "note": "Mejor en un ordenador con cascos y micro, como el día del examen. Si algún enlace deja de funcionar, búscalos en britishcouncil.org › Aptis › practice materials."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nota",
+      "title": "Tu nota",
+      "sections": [
+        {
+          "h": "¿Cuenta el global o la destreza más baja?",
+          "body": [
+            {
+              "p": "Aptis da un nivel por destreza y un nivel global (la media redondeada de los cuatro niveles). Pero muchas universidades y empresas reconocen el nivel MÁS BAJO de las cuatro destrezas, no el global: un B1 en una sola destreza te deja en B1 aunque las demás sean C1. Comprueba qué pide quien te va a pedir el certificado."
+            },
+            {
+              "p": "Por defecto la app trabaja para ese caso: Listening, Reading, Writing y Speaking por encima del corte del nivel objetivo, cada una por separado, y la destreza más floja es la que manda en tu plan."
+            },
+            {
+              "note": "El nivel objetivo (target_level) y si cuenta la destreza más baja o el global (lowest_skill_counts) se cambian en www/data/scoring.json."
+            }
+          ]
+        },
+        {
+          "h": "Cortes de nivel (escala 0-50)",
+          "body": [
+            {
+              "table": [
+                [
+                  "",
+                  "A2",
+                  "B1",
+                  "B2",
+                  "C1"
+                ],
+                [
+                  "Listening",
+                  "16",
+                  "24",
+                  "34",
+                  "42"
+                ],
+                [
+                  "Reading",
+                  "16",
+                  "26",
+                  "38",
+                  "46"
+                ],
+                [
+                  "Writing",
+                  "18",
+                  "26",
+                  "40",
+                  "48"
+                ],
+                [
+                  "Speaking",
+                  "16",
+                  "26",
+                  "41",
+                  "48"
+                ]
+              ]
+            },
+            {
+              "p": "Tu objetivo (la línea discontinua de cada barra en Hoy) deja unos puntos de margen sobre el corte: el día del examen se rinde algo menos que en casa. El Core no tiene nivel propio: su objetivo es solo una nota."
+            },
+            {
+              "note": "Los objetivos con margen están en www/data/scoring.json > targets."
+            }
+          ]
+        },
+        {
+          "h": "La zona gris y el Core",
+          "c": "core",
+          "body": [
+            {
+              "p": "El Core (gramática y vocabulario) no tiene nivel propio, pero si una destreza se queda justo por debajo de un corte (dentro de su error de medida) y tu Core es alto, Aptis la sube de nivel. Nunca baja."
+            },
+            {
+              "table": [
+                [
+                  "",
+                  "Zona gris de B2",
+                  "Zona gris de C1"
+                ],
+                [
+                  "Listening",
+                  "31-33",
+                  "39-41"
+                ],
+                [
+                  "Reading",
+                  "34-37",
+                  "42-45"
+                ],
+                [
+                  "Writing",
+                  "38-39",
+                  "46-47"
+                ],
+                [
+                  "Speaking",
+                  "38-40",
+                  "45-47"
+                ]
+              ]
+            },
+            {
+              "note": "El umbral de Core no es público: en los ejemplos oficiales sube con 35/50 y no con 30. Apunta a 38-40 y no cuentes con ello."
+            }
+          ]
+        },
+        {
+          "h": "Cómo se puntúa Writing y Speaking",
+          "body": [
+            {
+              "ul": [
+                "Cada parte la corrige un examinador DISTINTO: cada respuesta tiene que valer sola (nunca «como dije antes»).",
+                "Writing 1: 0-3 · Writing 2-3 y Speaking 1-3: 0-5 · Parte 4 de ambos: 0-6. Las bandas 3-4 son el nivel de la tarea; 5, por encima.",
+                "La parte 4 es la que más pesa. Para un B2 seguro necesitas la banda alta (5) en las partes 1-3 y al menos 3-4 en la 4.",
+                "Si en una parte de 3 preguntas contestas mal o fuera de tema una, bajas de banda; con solo una contestada no pasas de 2.",
+                "Respuestas memorizadas = 0 (y es mala praxis). Aprende plantillas flexibles, no guiones."
+              ]
+            },
+            {
+              "note": "Los pesos exactos de cada parte no se publican: la nota 0-50 de esta plataforma es una estimación coherente con los cortes oficiales."
+            }
+          ]
+        },
+        {
+          "h": "¿Cuánto fiarse de la nota de Writing y Speaking?",
+          "body": [
+            {
+              "p": "El corrector se ha calibrado contra 112 textos y 68 hablantes reales con nivel puesto por los examinadores oficiales (Cambridge, IELTS, Trinity, LanguageCert). Sin calibrar, infravaloraba, sobre todo el Speaking (más de un nivel por debajo)."
+            },
+            {
+              "ul": [
+                "Writing: acierta si estás por encima o por debajo del B2 en 9 de cada 10 textos; si falla, suele ser por quedarse algo corto (prudente).",
+                "Speaking: tras la corrección, acierta el lado del B2 en 87 % de los casos. Pero la nota lleva una corrección de calibración de +1 banda por parte, así que es la más incierta de las cuatro: por eso el objetivo que trae la app para Speaking (45) deja más margen sobre el corte de B2 (41) que los demás.",
+                "Mira la tendencia de varias correcciones, no una sola."
+              ]
+            },
+            {
+              "note": "El British Council no publica respuestas de Aptis puntuadas: la calibración usa exámenes equivalentes con nivel MCER oficial. El método está en calib/README.md."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estrategia",
+      "title": "Estrategia",
+      "sections": [
+        {
+          "h": "Writing el día del examen, minuto a minuto",
+          "body": [
+            {
+              "links": [
+                {
+                  "u": "chuleta.html",
+                  "t": "Abrir la chuleta (modelos y tus errores más repetidos)"
+                },
+                {
+                  "u": "memoria.html",
+                  "t": "De memoria: conectores, phrasal verbs y frases"
+                }
+              ]
+            },
+            {
+              "table": [
+                [
+                  "Minuto",
+                  "Parte",
+                  "Qué haces"
+                ],
+                [
+                  "0-3",
+                  "P1",
+                  "1-5 palabras por respuesta y punto. Aquí no puntúa el vocabulario: no pierdas tiempo puliendo."
+                ],
+                [
+                  "3-10",
+                  "P2",
+                  "Cuenta cuántas cosas pide la pregunta (qué + por qué). Dos frases con punto, 20-30 palabras. Relee."
+                ],
+                [
+                  "10-20",
+                  "P3",
+                  "3 minutos por respuesta: contesta → razón → algo B2 → punto. El último minuto, releer las tres."
+                ],
+                [
+                  "20-30",
+                  "P4 informal",
+                  "Unas 50 palabras: nombre → cómo te sientes → qué vas a hacer → una pregunta → firma."
+                ],
+                [
+                  "30-50",
+                  "P4 formal",
+                  "2 min eligiendo 3 propuestas · 13 min escribiendo · 5 min releyendo con la lista."
+                ]
+              ]
+            },
+            {
+              "p": "Si te bloqueas:"
+            },
+            {
+              "ul": [
+                "No sale una palabra: dilo de otra forma («the place where you leave your bike»). Nunca en español.",
+                "No se te ocurre una idea: el email de la tarea siempre trae datos (precio, fecha, sitio). Reutilízalos y propón una alternativa: otra fecha, otro sitio, un descuento.",
+                "Una frase se te está liando: córtala en dos con un punto. Corta y bien gana a larga y rota.",
+                "Vas mal de tiempo: termina primero el email formal, que es lo que más pesa. Una parte a medias baja de banda."
+              ]
+            },
+            {
+              "note": "Dónde está el margen: P1 y P2 son puntos casi seguros si no hay erratas; P3 es la que más se escapa (de 4 a 5 hace falta una estructura B2 en cada respuesta), y P4 es la que más pesa. En Hoy y en cada corrección ves qué parte se te queda corta."
+            }
+          ]
+        },
+        {
+          "h": "Speaking",
+          "c": "speaking",
+          "body": [
+            {
+              "p": "Fórmula para cada respuesta: respuesta → razón → ejemplo concreto → contraste o consecuencia → mini-cierre. Habla hasta que se acabe el tiempo (≥ 90 %)."
+            },
+            {
+              "ul": [
+                "Parte 1: ten preparado material flexible sobre tu trabajo o tus estudios, tu ciudad, tus aficiones, familia, fines de semana, comida, viajes. Usa un pasado, un presente perfecto y un futuro/condicional entre las tres.",
+                "Parte 2: Q1 no hagas lista de objetos: escena → personas y acción → especula sobre el contexto y cómo se sienten. Q2 anécdota en pasado. Q3 opinión con razones y un «on the other hand».",
+                "Parte 3: compara, no describas por separado. Primero lo común, luego diferencias, luego especula (must/might/can't + infinitivo).",
+                "Parte 4: NO describas la foto. En el minuto de preparación, tres columnas con 3-4 palabras clave. Reparte ~35/40/40 s + cierre. Señaliza: «Moving on to…», «As for…», «To sum up…». Si acabas antes, añade un ejemplo o un contraargumento.",
+                "Errores que restan: respuestas cortas, silencios, «and… so… and…», frases sueltas sin conectores, hablar bajo."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Writing",
+          "body": [
+            {
+              "ul": [
+                "Escribe en el ordenador, con teclado. No cuentes con corrector ortográfico: las erratas son de los errores que más bandas cuestan.",
+                "Antes de enviar cada parte: 1) erratas, palabra a palabra; 2) verbos: pasado cuando cuentas algo y did + infinitivo («Did you see», nunca «Did you saw»); 3) finalidad = to + infinitivo («to help us», nunca «for help us»); 4) ¿una coma entre dos frases? → punto o conector; 5) ¿cada frase con sujeto y verbo?",
+                "P2: dos frases bien cerradas, un conector y cero errores. Es la parte más barata: una frase larga sin punto te deja en 4.",
+                "P3 (la que más se escapa): la primera frase contesta literalmente lo que te preguntan (si piden un sitio, nómbralo); luego la razón con because o which; y una estructura B2: if…, so… that, whereas o una relativa. Punto final.",
+                "P4: el cambio de registro es lo que separa el B1 del B2. En los DOS emails: cómo te sientes + qué debería hacer el club. Informal: contracciones, emoción, al grano. Formal: sin contracciones, 4 párrafos (motivo → problema y reacción → propuestas → cierre cortés), 2-3 estructuras complejas, 4-6 conectores distintos.",
+                "Mismas ideas en los dos emails, otras palabras: no copies frases del uno al otro.",
+                "Las plantillas son marcos, no textos aprendidos: un texto memorizado puntúa 0. Rellénalas con lo que pide la tarea."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Reading",
+          "c": "reading",
+          "body": [
+            {
+              "ul": [
+                "Tiempos orientativos: 3 + 8 + 8 + 15 min.",
+                "P2 (ordenar): puntúa por parejas de frases contiguas, así que nunca lo dejes a medias. Cadenas: un pronombre va detrás de su sustantivo; «the X» detrás de «a X»; marcadores de tiempo; however/also.",
+                "P3: lee las cuatro opiniones antes de las preguntas. Una persona puede ser respuesta dos veces.",
+                "P4: lectura rápida del texto entero, luego los títulos. El título resume la IDEA PRINCIPAL; desconfía del que solo repite una palabra del párrafo. Sobra uno: haz primero los fáciles y elimina."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Listening",
+          "c": "listening",
+          "body": [
+            {
+              "ul": [
+                "Lee la pregunta y las opciones antes de darle al play. Espera sinónimos, no las mismas palabras.",
+                "P1: puntos fáciles (horas, precios, lugares). En las A2 se mencionan las opciones falsas: atento a «actually, it's been moved to…».",
+                "Escucha SIEMPRE las dos veces: suele sobrar tiempo y la segunda es para confirmar lo que creíste oír.",
+                "P3 (hombre/mujer/ambos): son opiniones, no hechos. «Absolutely», «I couldn't agree more» → ambos; «I see your point, but…» → solo uno.",
+                "P4: buscas actitud e intención, no datos. Todas las opciones «suenan»; la buena suele ser la postura final del hablante (tras «having said that», «what really matters is…»)."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Core",
+          "c": "core",
+          "body": [
+            {
+              "ul": [
+                "30 s por pregunta. Nunca dejes ninguna en blanco (3 opciones = 33 % al azar). Marca las dudosas y, al acabar, segunda pasada solo por esas: suele sobrar tiempo.",
+                "Un Core alto no cuenta como destreza, pero es lo que sube de nivel a una destreza que se queda a 1-2 puntos del corte (la zona gris): si alguna destreza anda ahí, cada punto de Core cuenta.",
+                "Gramática B2 típica: verbo + -ing/to, condicionales (también mixtos y unless/provided), estilo indirecto y reporting verbs, pasiva y have sth done, modales de deducción, relativos, wish/if only, used to/be used to, much/far + comparativo, cuantificadores, despite/although.",
+                "Vocabulario: el bloque más difícil son las colocaciones B2 (heavy traffic, reach a decision, highly likely). Por eso el Repaso diario va cargado de ellas."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frases",
+      "title": "Frases",
+      "sections": [
+        {
+          "h": "La chuleta",
+          "body": [
+            {
+              "links": [
+                {
+                  "u": "chuleta.html",
+                  "t": "Abrir la chuleta"
+                },
+                {
+                  "u": "memoria.html",
+                  "t": "De memoria: conectores, phrasal verbs y frases"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Tus errores más repetidos (Writing)",
+          "c": "writing",
+          "body": [
+            {
+              "mistakes": "writing"
+            }
+          ]
+        },
+        {
+          "h": "Tus errores más repetidos (Speaking)",
+          "c": "speaking",
+          "body": [
+            {
+              "mistakes": "speaking"
+            }
+          ]
+        },
+        {
+          "h": "Describir una foto (Speaking 2)",
+          "c": "speaking",
+          "body": [
+            {
+              "phrases": [
+                "The photo shows…",
+                "In the foreground / background…",
+                "On the left / right…",
+                "It looks as if…",
+                "They seem to be…",
+                "He might / could be…",
+                "Judging by their clothes, I'd say…",
+                "I can't say for sure, but…",
+                "That reminds me of the time when…",
+                "I used to…"
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Comparar y especular (Speaking 3)",
+          "c": "speaking",
+          "body": [
+            {
+              "phrases": [
+                "Both photos show…",
+                "What these photos have in common is…",
+                "In the first one…, whereas in the second…",
+                "One clear difference is that…",
+                "The first looks more…, while the second seems…",
+                "What strikes me most is…",
+                "This must have been taken…",
+                "They can't be…",
+                "If I had to choose, I'd go for…",
+                "I'd much rather… than…"
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Opinar y estructurar (Speaking 4)",
+          "c": "speaking",
+          "body": [
+            {
+              "phrases": [
+                "As I see it…",
+                "To my mind…",
+                "I'm convinced that…",
+                "On the one hand… on the other hand…",
+                "Having said that…",
+                "Admittedly…, but…",
+                "It depends on…",
+                "Let me start with…",
+                "Moving on to the second question…",
+                "As for…",
+                "To sum up…",
+                "That's an interesting question…",
+                "What I mean is…"
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Email informal (unas 50 palabras)",
+          "c": "writing",
+          "body": [
+            {
+              "phrases": [
+                "Hi Ana,",
+                "Did you see the club's email?",
+                "Guess what?",
+                "I was really looking forward to…",
+                "I'm gutted that…",
+                "I can't believe they've…",
+                "Why don't we…?",
+                "Shall we…?",
+                "Fancy…?",
+                "Speak soon,",
+                "Let me know what you think!"
+              ]
+            },
+            {
+              "model": "Hi Marta,\nDid you see the club's email? They've cancelled the trip to Segovia! I'm gutted – I'd already booked the day off. Why don't we suggest a different date instead? I'll ask the others what they think.\nSpeak soon,\nAlex"
+            }
+          ]
+        },
+        {
+          "h": "Email formal (120-150 palabras)",
+          "c": "writing",
+          "body": [
+            {
+              "phrases": [
+                "Dear Sir or Madam,",
+                "Dear Ms Taylor,",
+                "I am writing in response to your recent email regarding…",
+                "I was disappointed to learn that…",
+                "Many members feel that…",
+                "I would like to suggest that…",
+                "One solution would be to…",
+                "Would it be possible to…?",
+                "I would be grateful if you could…",
+                "I would be happy to help with…",
+                "I look forward to hearing from you.",
+                "Yours faithfully, (Dear Sir or Madam)",
+                "Yours sincerely, (con nombre)"
+              ]
+            },
+            {
+              "model": "Dear Mr Harris,\n\nI am writing in response to your email about the cancellation of the trip to Segovia on 14 November.\n\nI must say I was disappointed to learn that the trip will not go ahead, as many members had already made arrangements to attend. While I understand that the coach company withdrew at short notice, I feel the decision could have been communicated earlier.\n\nI would like to suggest that the trip be rescheduled for a weekend in early December, when prices are usually lower. Alternatively, the club could organise a shorter visit by train, which would reduce costs considerably. I would also be grateful if you could confirm whether the deposit will be refunded.\n\nI would be happy to help with the new arrangements if necessary.\n\nI look forward to hearing from you.\n\nYours sincerely,\nAlex García"
+            }
+          ]
+        },
+        {
+          "h": "Mismo mensaje, dos registros (Writing 4)",
+          "body": [
+            {
+              "table": [
+                [
+                  "Informal",
+                  "Formal"
+                ],
+                [
+                  "I'm gutted they've cancelled it.",
+                  "I was very disappointed to learn that the event has been cancelled."
+                ],
+                [
+                  "Why don't we do a cake sale?",
+                  "One solution would be to organise a cake sale."
+                ],
+                [
+                  "Can you tell me by Friday?",
+                  "I would be grateful if you could let me know by Friday."
+                ],
+                [
+                  "It's way too expensive.",
+                  "Many members may not be able to afford it."
+                ],
+                [
+                  "I'll help, no problem!",
+                  "I would be happy to help organise it."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Propuestas que valen para casi cualquier club (Writing 4)",
+          "body": [
+            {
+              "p": "Las tareas son casi siempre un club que cambia algo: sube la cuota, cancela, cambia de sitio o de horario. Elige tres:"
+            },
+            {
+              "phrases": [
+                "a fundraising event (a sponsored run, a cake sale, a raffle)",
+                "local businesses could sponsor…",
+                "a discount for students and people on low incomes",
+                "paying in instalments",
+                "a different date / venue",
+                "an online option for those who cannot attend",
+                "a survey to ask members what they prefer",
+                "volunteers to help cut costs",
+                "introduce the change gradually"
+              ]
+            },
+            {
+              "model": "La tarea: el club sube la cuota de £30 a £45 para pagar un estudio nuevo. Un modelo de banda alta:\n\nDear Mr Shaw,\n\nI am writing regarding your email about the increase in the membership fee. I understand that the new studio is expensive, but I was disappointed to learn that the fee will rise by fifty per cent.\n\nMany members, especially students and retired people, may not be able to afford it. As a result, some of them might leave the club, which would mean even less money for the studio.\n\nI would like to suggest a few alternatives. Firstly, the club could organise a fundraising event, such as a sponsored run. Secondly, local businesses might be willing to sponsor the new studio. Finally, if the increase were introduced gradually, members would find it much easier to accept.\n\nI would be grateful if you could consider these ideas. I look forward to hearing from you.\n\nYours sincerely,\nAlex García"
+            }
+          ]
+        },
+        {
+          "h": "Conectores para no repetir «and» y «so»",
+          "body": [
+            {
+              "phrases": [
+                "furthermore",
+                "moreover",
+                "not only… but also",
+                "however",
+                "nevertheless",
+                "even though",
+                "despite / in spite of",
+                "whereas",
+                "since / as",
+                "due to",
+                "as a result",
+                "therefore",
+                "which means that",
+                "for instance",
+                "such as",
+                "all in all"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dia",
+      "title": "El día",
+      "sections": [
+        {
+          "h": "El día del examen",
+          "body": [
+            {
+              "ul": [
+                "Unos días antes te llega un email del centro con la SEDE y la hora. La dirección buena es la de ese email. Si no llega, escríbeles tú: es tu responsabilidad.",
+                "Llega 30 min antes. Si llegas tarde, puedes perder el examen.",
+                "Documento de identidad ORIGINAL, físico y en vigor, el MISMO con el que te inscribiste. Las copias y las versiones digitales no suelen valer: mira qué admite tu convocatoria.",
+                "Nada de reloj (ni analógico) ni electrónicos. Solo bolígrafo y una botella de agua transparente sin etiqueta.",
+                "Desayuna bien: son ~2 h 45 seguidas sin descanso.",
+                "De camino, calienta la voz 10 minutos hablando en inglés en voz alta: el Speaking suele ser lo primero y sin calentamiento.",
+                "Haz bien la prueba de sonido y de micro. Habla alto y claro aunque los demás hablen a la vez.",
+                "Si pasa algo (ruido excesivo, fallo técnico): díselo al vigilante antes de salir y escribe al centro cuanto antes, el mismo día."
+              ]
+            }
+          ]
+        },
+        {
+          "h": "Después",
+          "body": [
+            {
+              "ul": [
+                "Resultados por email, normalmente en 48-72 h laborables.",
+                "Certificado solo en PDF, verificable con QR. No caduca (cada organismo decide cuánto tiempo lo acepta).",
+                "Revisión de nota: de pago y con plazo (mira las condiciones de tu centro). Se recorrige todo el examen."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

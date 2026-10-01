@@ -1,0 +1,523 @@
+{
+ "id": "core-06",
+ "title": "Core 6",
+ "grammar": [
+  {
+   "stem": "My father ___ like flying, so we always travel by train.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": 0,
+   "explain": "Con verbos normales como «like», la negación en presente con he/she/it se hace con «doesn't» + infinitivo. «Isn't» solo niega el verbo «be» y «don't» es para I/you/we/they.",
+   "topic": "present simple negative",
+   "level": "A1"
+  },
+  {
+   "stem": "How ___ sugar do you take in your coffee?",
+   "options": [
+    "lot",
+    "many",
+    "much"
+   ],
+   "answer": 2,
+   "explain": "«Sugar» es incontable, así que se pregunta con «How much». «How many» va con contables en plural y «How lot» no existe (sería «a lot of»).",
+   "topic": "much / many",
+   "level": "A1"
+  },
+  {
+   "stem": "The museum is closed ___ Mondays.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 1,
+   "explain": "Con los días de la semana se usa «on» (on Monday, on Mondays). «In» va con meses, años y estaciones; «at», con horas.",
+   "topic": "prepositions of time",
+   "level": "A1"
+  },
+  {
+   "stem": "These boots are too small. I can't wear ___ any more.",
+   "options": [
+    "them",
+    "they",
+    "their"
+   ],
+   "answer": 0,
+   "explain": "Detrás del verbo va el pronombre objeto: «wear them». «They» es pronombre sujeto y «their» es posesivo, que necesita un sustantivo detrás.",
+   "topic": "object pronouns",
+   "level": "A1"
+  },
+  {
+   "stem": "Sorry I didn't answer. I ___ a shower when you called.",
+   "options": [
+    "am having",
+    "was having",
+    "had"
+   ],
+   "answer": 1,
+   "explain": "Para lo que estaba en curso cuando ocurrió otra cosa se usa past continuous: «was having». Con «had» parecería que te duchaste después de la llamada, y eso no explicaría por qué no contestaste.",
+   "topic": "past continuous vs past simple",
+   "level": "A2"
+  },
+  {
+   "stem": "The new flat is ___ bigger than our old one.",
+   "options": [
+    "much",
+    "more",
+    "very"
+   ],
+   "answer": 0,
+   "explain": "Para intensificar un comparativo se usa «much» (o «far», «a lot»): «much bigger». «Very» no acompaña a comparativos y «more bigger» duplica el comparativo.",
+   "topic": "modifying comparatives",
+   "level": "A2"
+  },
+  {
+   "stem": "I haven't replied to her email ___.",
+   "options": [
+    "already",
+    "still",
+    "yet"
+   ],
+   "answer": 2,
+   "explain": "En negativas con present perfect, «yet» va al final: «I haven't replied yet». «Still» iría antes del verbo («I still haven't replied») y «already» no se usa en negativas.",
+   "topic": "yet / already / still",
+   "level": "A2"
+  },
+  {
+   "stem": "You ___ wear a suit to the office, but you can if you want.",
+   "options": [
+    "haven't to",
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": 1,
+   "explain": "«Don't have to» indica que algo no es obligatorio, aunque está permitido («but you can if you want»). «Mustn't» expresa prohibición, aunque en español digamos «no tienes que», y «haven't to» no existe.",
+   "topic": "don't have to vs mustn't",
+   "level": "A2"
+  },
+  {
+   "stem": "A: I don't really like horror films.\nB: ___ do I. Let's watch a comedy.",
+   "options": [
+    "So",
+    "Either",
+    "Neither"
+   ],
+   "answer": 2,
+   "explain": "Para mostrar acuerdo con una frase negativa se usa «Neither do I» (= yo tampoco). «So do I» responde a afirmativas y «either» va al final de una negativa («I don't either»).",
+   "topic": "so / neither",
+   "level": "A2"
+  },
+  {
+   "stem": "I'll text you as soon as I ___ at the hotel.",
+   "options": [
+    "get",
+    "would get",
+    "will get"
+   ],
+   "answer": 0,
+   "explain": "Tras conjunciones de tiempo (as soon as, when, before…) se usa presente aunque hablemos del futuro: «as soon as I get». Poner «will» ahí es un error muy común.",
+   "topic": "future time clauses",
+   "level": "A2"
+  },
+  {
+   "stem": "___ her illness, she went to work as usual.",
+   "options": [
+    "Even though",
+    "Although",
+    "In spite of"
+   ],
+   "answer": 2,
+   "explain": "«In spite of» va seguido de un sustantivo («her illness») o de -ing. «Although» y «even though» introducen una oración con verbo («Although she was ill»), no un sustantivo solo.",
+   "topic": "in spite of / although",
+   "level": "B1"
+  },
+  {
+   "stem": "You won't get a table ___ you book in advance.",
+   "options": [
+    "as long as",
+    "unless",
+    "if"
+   ],
+   "answer": 1,
+   "explain": "«Unless» = a menos que, si no: sin reserva no hay mesa. Con «if» o «as long as» la frase diría que reservar te deja sin mesa, lo contrario de lo lógico.",
+   "topic": "unless",
+   "level": "B1"
+  },
+  {
+   "stem": "The bridge ___ in 1890 by a French engineer.",
+   "options": [
+    "has been built",
+    "was built",
+    "built"
+   ],
+   "answer": 1,
+   "explain": "El puente recibe la acción y hay fecha cerrada, así que va pasiva en past simple: «was built». «Built» sería activa (el puente no construyó nada) y el present perfect no admite «in 1890».",
+   "topic": "past simple passive",
+   "level": "B1"
+  },
+  {
+   "stem": "The receptionist asked me where ___.",
+   "options": [
+    "I lived",
+    "do I live",
+    "did I live"
+   ],
+   "answer": 0,
+   "explain": "En las preguntas indirectas se usa el orden de una afirmación (sujeto + verbo) y sin «do/did»: «asked me where I lived». Las otras opciones mantienen el orden de pregunta directa.",
+   "topic": "reported questions",
+   "level": "B1"
+  },
+  {
+   "stem": "I'm not used to ___ up so early.",
+   "options": [
+    "get",
+    "getting",
+    "got"
+   ],
+   "answer": 1,
+   "explain": "En «be used to» el «to» es una preposición, así que va seguido de -ing: «used to getting up». «Used to get» sería el hábito pasado (solía), que no encaja tras «I'm».",
+   "topic": "be used to + -ing",
+   "level": "B1"
+  },
+  {
+   "stem": "A: Someone's at the door. Is it Tom?\nB: It ___ be Tom. He's in Paris.",
+   "options": [
+    "can't",
+    "doesn't",
+    "mustn't"
+   ],
+   "answer": 0,
+   "explain": "Para deducir que algo es imposible se usa «can't» (no puede ser Tom). «Mustn't» expresa prohibición, no deducción, aunque en español digamos «no debe de ser».",
+   "topic": "modals of deduction (present)",
+   "level": "B1"
+  },
+  {
+   "stem": "A: Do you mind if I open the window?\nB: ___. It's really hot in here.",
+   "options": [
+    "Not at all",
+    "Yes, please",
+    "Yes, I do"
+   ],
+   "answer": 0,
+   "explain": "«Do you mind…?» pregunta si te molesta, así que para dar permiso se responde «Not at all» (no me importa). «Yes, I do» significa que sí te molesta y «Yes, please» responde a un ofrecimiento.",
+   "topic": "Do you mind…? (responses)",
+   "level": "B1"
+  },
+  {
+   "stem": "If I hadn't missed the flight, I ___ in Rome now.",
+   "options": [
+    "would have been",
+    "will be",
+    "would be"
+   ],
+   "answer": 2,
+   "explain": "Condicional mixta: condición pasada («hadn't missed») con resultado presente («now»), por eso va «would be». «Would have been» situaría el resultado en el pasado y choca con «now».",
+   "topic": "mixed conditional",
+   "level": "B2"
+  },
+  {
+   "stem": "The thieves are believed ___ the country last night.",
+   "options": [
+    "to have left",
+    "having left",
+    "to leave"
+   ],
+   "answer": 0,
+   "explain": "Con pasivas de opinión (is believed / said / thought) y una acción anterior se usa el infinitivo perfecto: «are believed to have left». «To leave» no encaja con «last night» y estos verbos no van con -ing.",
+   "topic": "passive reporting verbs",
+   "level": "B2"
+  },
+  {
+   "stem": "We need to get the boiler ___ before winter.",
+   "options": [
+    "check",
+    "to check",
+    "checked"
+   ],
+   "answer": 2,
+   "explain": "Estructura causativa «get + objeto + participio»: encargamos a un técnico que revise la caldera. Con «check» o «to check» parecería que la caldera es la que revisa algo.",
+   "topic": "causative get",
+   "level": "B2"
+  },
+  {
+   "stem": "Hardly ___ the house when it started to pour.",
+   "options": [
+    "I had left",
+    "had I left",
+    "I left"
+   ],
+   "answer": 1,
+   "explain": "Cuando la frase empieza por «Hardly», se invierten auxiliar y sujeto y se usa past perfect: «Hardly had I left… when…». Sin inversión la frase es incorrecta.",
+   "topic": "inversion: hardly … when",
+   "level": "B2"
+  },
+  {
+   "stem": "The manager denied ___ the confidential files.",
+   "options": [
+    "taking",
+    "to take",
+    "that take"
+   ],
+   "answer": 0,
+   "explain": "«Deny» va seguido de -ing (o de «that» + oración completa: «that he took»). «Denied to take» es un calco de «negó llevarse».",
+   "topic": "reporting verbs: deny + -ing",
+   "level": "B2"
+  },
+  {
+   "stem": "You ___ have seen Marta at the gym; she's been abroad all month.",
+   "options": [
+    "needn't",
+    "shouldn't",
+    "can't"
+   ],
+   "answer": 2,
+   "explain": "Para deducir que algo del pasado es imposible se usa «can't have» + participio: Marta no estaba aquí. «Shouldn't have» critica lo que alguien hizo y «needn't have» dice que algo fue innecesario.",
+   "topic": "modals of deduction (past)",
+   "level": "B2"
+  },
+  {
+   "stem": "It's high time the council ___ something about the potholes.",
+   "options": [
+    "does",
+    "do",
+    "did"
+   ],
+   "answer": 2,
+   "explain": "Tras «It's (high) time» + sujeto va el pasado aunque hablemos del presente: «It's high time the council did». Indica que ya deberían haberlo hecho.",
+   "topic": "it's time + past",
+   "level": "B2"
+  },
+  {
+   "stem": "Under no circumstances ___ leave the building during the fire drill.",
+   "options": [
+    "staff should",
+    "should staff",
+    "staff must"
+   ],
+   "answer": 1,
+   "explain": "Las expresiones negativas al principio de la frase (Under no circumstances, Never…) obligan a invertir auxiliar y sujeto: «should staff leave». Sin inversión, como en las otras opciones, la frase es incorrecta.",
+   "topic": "inversion: under no circumstances",
+   "level": "C1"
+  }
+ ],
+ "vocab": [
+  {
+   "kind": "synonym",
+   "instr": "Select a word from the list that has the most similar meaning to the word on the left.",
+   "bank": [
+    "hard",
+    "finish",
+    "open",
+    "easy",
+    "present",
+    "slow",
+    "price",
+    "begin",
+    "close",
+    "fast"
+   ],
+   "items": [
+    {
+     "prompt": "start",
+     "answer": "begin",
+     "explain": "«Start» y «begin» significan «empezar». «Finish» es justo lo contrario."
+    },
+    {
+     "prompt": "shut",
+     "answer": "close",
+     "explain": "«Shut» y «close» significan «cerrar». «Open» es lo contrario."
+    },
+    {
+     "prompt": "quick",
+     "answer": "fast",
+     "explain": "«Quick» y «fast» significan «rápido»; «slow» es lo contrario."
+    },
+    {
+     "prompt": "gift",
+     "answer": "present",
+     "explain": "«Gift» y «present» significan «regalo». «Price» es el precio de algo."
+    },
+    {
+     "prompt": "simple",
+     "answer": "easy",
+     "explain": "«Simple» y «easy» significan «fácil, sencillo»; «hard» es lo contrario (difícil)."
+    }
+   ]
+  },
+  {
+   "kind": "context-a2",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "lend",
+    "order",
+    "fasten",
+    "tie",
+    "honest",
+    "empty",
+    "proud",
+    "delayed",
+    "borrow",
+    "book"
+   ],
+   "items": [
+    {
+     "prompt": "Could you ___ me your pen for a minute?",
+     "answer": "lend",
+     "explain": "«Lend» es prestar algo a alguien: «lend me your pen». «Borrow» es pedir prestado («Can I borrow your pen?») y no admite «me» detrás."
+    },
+    {
+     "prompt": "The train was ___, so we missed our connection in Madrid.",
+     "answer": "delayed",
+     "explain": "«Delayed» = con retraso, y por eso se pierde el enlace. «Empty» (vacío) no explica que perdiéramos el tren."
+    },
+    {
+     "prompt": "Please ___ your seatbelt; we're about to land.",
+     "answer": "fasten",
+     "explain": "Abrocharse el cinturón es «fasten your seatbelt». «Tie» es atar con un nudo (cordones, cuerdas)."
+    },
+    {
+     "prompt": "I'd like to ___ a table for four at nine o'clock.",
+     "answer": "book",
+     "explain": "«Book a table» = reservar mesa. «Order» se usa para pedir comida o productos, no para reservar."
+    },
+    {
+     "prompt": "She's very ___; she always tells the truth.",
+     "answer": "honest",
+     "explain": "«Honest» = sincera, que dice la verdad. «Proud» significa orgullosa."
+    }
+   ]
+  },
+  {
+   "kind": "context-b1",
+   "instr": "Complete each sentence using a word from the drop-down list.",
+   "bank": [
+    "aware",
+    "permitted",
+    "assisted",
+    "achieved",
+    "involved",
+    "guilty",
+    "attended",
+    "afford",
+    "applied",
+    "reliable"
+   ],
+   "items": [
+    {
+     "prompt": "Hundreds of people ___ the conference on renewable energy last week.",
+     "answer": "attended",
+     "explain": "«Attend» = asistir a un evento. «Assist» es un falso amigo: significa «ayudar»."
+    },
+    {
+     "prompt": "We can't ___ a new car until we've paid off the mortgage.",
+     "answer": "afford",
+     "explain": "«Can't afford» = no poder permitirse algo por dinero. «Achieve» es lograr una meta, no comprar algo."
+    },
+    {
+     "prompt": "She ___ for the job, but they never called her back.",
+     "answer": "applied",
+     "explain": "«Apply for a job» = solicitar un empleo. Ningún otro verbo de la lista va con «for the job»."
+    },
+    {
+     "prompt": "Smoking is not ___ anywhere inside the hospital.",
+     "answer": "permitted",
+     "explain": "«Permitted» = permitido (más formal que «allowed»). «Involved» significa «implicado»."
+    },
+    {
+     "prompt": "My old car was cheap but not very ___; it broke down every month.",
+     "answer": "reliable",
+     "explain": "«Reliable» = fiable: un coche que se averiaba cada mes no lo era. «Aware» significa «consciente de algo»."
+    }
+   ]
+  },
+  {
+   "kind": "definition",
+   "instr": "Select a word from the list that matches each definition.",
+   "bank": [
+    "commuter",
+    "recipe",
+    "interview",
+    "passenger",
+    "discount",
+    "receipt",
+    "rent",
+    "refund",
+    "salary",
+    "landlord"
+   ],
+   "items": [
+    {
+     "prompt": "a person who travels some distance to work every day",
+     "answer": "commuter",
+     "explain": "Un «commuter» es quien se desplaza a diario al trabajo. «Passenger» es cualquier viajero de un vehículo, vaya o no a trabajar."
+    },
+    {
+     "prompt": "money that you pay regularly to live in a house that belongs to someone else",
+     "answer": "rent",
+     "explain": "«Rent» es el alquiler que pagas. El «landlord» es el casero que lo cobra."
+    },
+    {
+     "prompt": "a piece of paper that shows you have paid for something",
+     "answer": "receipt",
+     "explain": "«Receipt» es el tique o recibo. «Recipe» es una receta de cocina."
+    },
+    {
+     "prompt": "money that is given back to you when you return something to a shop",
+     "answer": "refund",
+     "explain": "«Refund» es el reembolso. «Discount» es un descuento sobre el precio, no dinero devuelto."
+    },
+    {
+     "prompt": "a formal meeting where you answer questions to see if you are right for a job",
+     "answer": "interview",
+     "explain": "«Interview» es la entrevista de trabajo. «Salary» es el sueldo que cobrarías después."
+    }
+   ]
+  },
+  {
+   "kind": "collocation",
+   "instr": "Select a word from the list that is most often used with the word on the left.",
+   "bank": [
+    "competition",
+    "tired",
+    "research",
+    "awareness",
+    "decision",
+    "noise",
+    "concerned",
+    "homework",
+    "knowledge",
+    "conclusion"
+   ],
+   "items": [
+    {
+     "prompt": "draw",
+     "answer": "conclusion",
+     "explain": "«Draw a conclusion» = sacar una conclusión. Una decisión no se «draw»: se dice «make/take a decision»."
+    },
+    {
+     "prompt": "conduct",
+     "answer": "research",
+     "explain": "«Conduct research» = llevar a cabo una investigación (registro formal). «Conduct» no se combina con «homework» ni con «knowledge»."
+    },
+    {
+     "prompt": "deeply",
+     "answer": "concerned",
+     "explain": "«Deeply concerned» = profundamente preocupado. No se dice «deeply tired», sino «extremely tired»."
+    },
+    {
+     "prompt": "fierce",
+     "answer": "competition",
+     "explain": "«Fierce competition» = competencia feroz. «Fierce» no se combina con «noise» ni con «decision»."
+    },
+    {
+     "prompt": "raise",
+     "answer": "awareness",
+     "explain": "«Raise awareness» = concienciar, sensibilizar. «Knowledge» no va con «raise» (se dice «gain/increase knowledge»)."
+    }
+   ]
+  }
+ ]
+}

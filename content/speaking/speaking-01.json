@@ -1,0 +1,54 @@
+{
+  "id": "speaking-01",
+  "title": "Speaking 1",
+  "p1": {
+    "questions": [
+      "Please tell me about the town or city where you live.",
+      "What do you enjoy most about your job or your studies?",
+      "What do you usually have for breakfast?"
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s01-p2.jpg",
+      "alt": "A couple cooking breakfast together in a modern kitchen",
+      "desc": "A man and a woman, probably in their thirties, are cooking together at a white kitchen island in a bright, modern kitchen. The woman has long brown hair and a beige sleeveless top; she is smiling and holding up a raw rasher of bacon. The man, in a turquoise polo shirt and a black sports watch, is smiling too and using a long wooden spatula on a plate of food on the cooking surface. On the worktop there are eggs in an egg box, slices of bread, red and green peppers and a packet of bacon. Behind them there are wooden shelves with wicker baskets, a built-in oven and a large window letting in daylight. They look relaxed and happy, as if they are making breakfast or brunch at home at the weekend."
+    },
+    "questions": [
+      "Describe this picture.",
+      "Tell me about a meal you cooked for other people.",
+      "Do you think it's important for children to learn to cook? Why?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s01-p3a.jpg",
+        "alt": "Travellers with suitcases walking through a busy railway station",
+        "desc": "A large, busy railway station in a city, with a high curved roof made of glass and metal arches resting on old brick walls. Sunlight comes through the roof and makes strong patterns of light and shadow on the floor. Dozens of travellers are walking along the platforms; many are pulling suitcases on wheels or carrying bags, some in business clothes and others in casual clothes. Several modern passenger trains are waiting at the platforms behind metal barriers, and tall black signs show platform numbers 5, 6 and 7. The atmosphere is busy and full of movement."
+      },
+      {
+        "src": "img/speaking/s01-p3b.jpg",
+        "alt": "A person driving a car along a tree-lined road, seen from the back seat",
+        "desc": "The photo is taken from the back seat inside a car. A person with long dark hair and a checked shirt is driving, seen from behind, with one hand on the steering wheel and a watch on the wrist. A passenger sits in the front seat beside them, mostly hidden by the headrest. Through the windscreen you can see a two-lane road curving through green trees and hills on a cloudy day, with several cars coming the other way with their headlights on. The inside of the car is light grey, with a radio and controls on the dashboard and a rear-view mirror. Only the people in the car are there; it is quiet and private."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "What are the advantages and disadvantages of travelling by train and by car?",
+      "Which would you choose for a long journey, and why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s01-p4.jpg",
+      "alt": "Three friends laughing and walking together",
+      "desc": "Three young women are walking side by side outdoors on a cloudy day, holding hands and laughing. The woman on the left wears a black-and-white striped T-shirt and has her dark hair tied up; the woman in the middle wears a grey sweatshirt with a polar bear on it; the woman on the right wears a black top and has a colourful patterned blanket round her shoulders. They look relaxed and very happy together. Behind them there are tall grain silos, a railway track and dry grass, so it seems to be a small country town."
+    },
+    "questions": [
+      "Tell me about a time when a good friend really helped you.",
+      "How did you feel, and what do you think makes someone a true friend?",
+      "Why do you think many adults find it hard to make new friends?"
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+ "id": "reading-06",
+ "title": "Reading 6",
+ "p1": {
+  "intro": "Read the note from Ana to her flatmate Sam.",
+  "text": "Hi Sam,\nI'm at the park with friends from work. We're picking up {0} from the grass. Please put the empty bottles in the green {1}. Don't {2} the heating on all day. There's some {3} soup in the fridge. I'll be {4} at about six.\nAna",
+  "gaps": [
+   {
+    "options": [
+     "music",
+     "weather",
+     "rubbish"
+    ],
+    "answer": 2,
+    "explain": "En una limpieza del parque se recoge «rubbish» (basura) del césped. «Music» y «weather» (el tiempo) no son cosas que se puedan recoger del suelo."
+   },
+   {
+    "options": [
+     "bin",
+     "sky",
+     "hour"
+    ],
+    "answer": 0,
+    "explain": "Las botellas vacías se tiran al contenedor verde: «bin». «Sky» (cielo) y «hour» (hora) no son sitios donde meter botellas."
+   },
+   {
+    "options": [
+     "eat",
+     "leave",
+     "sing"
+    ],
+    "answer": 1,
+    "explain": "«Leave something on» es dejar algo encendido: «Don't leave the heating on all day». «Eat» y «sing» no tienen sentido con la calefacción."
+   },
+   {
+    "options": [
+     "vegetable",
+     "tall",
+     "kind"
+    ],
+    "answer": 0,
+    "explain": "«Vegetable soup» es sopa de verduras. «Tall» (alto) y «kind» (amable) no pueden describir una sopa."
+   },
+   {
+    "options": [
+     "young",
+     "home",
+     "long"
+    ],
+    "answer": 1,
+    "explain": "«I'll be home at about six» = estaré en casa sobre las seis. «Young» no tiene sentido con una hora, y «long» solo se usa en frases como «I won't be long» (no tardaré)."
+   }
+  ]
+ },
+ "p2": [
+  {
+   "title": "Never too late",
+   "first": "Margaret Lowe left school at fifteen to work in her parents' shop in Leeds.",
+   "sentences": [
+    "As a result, she never had the chance to go to university.",
+    "Many years later, after her husband died, her grandchildren encouraged her to apply for a history degree.",
+    "At first, she was nervous about studying with people fifty years younger than her.",
+    "However, these young students soon became her friends and even helped her with her laptop.",
+    "Last summer, aged seventy-two, she finally got her degree while her whole family watched."
+   ],
+   "explain": "«As a result» es la consecuencia de dejar el colegio a los quince. «Many years later» da el salto en el tiempo y presenta la solicitud a la universidad. «At first» y «However» contrastan sus nervios con la amistad posterior, y «these young students» retoma «people fifty years younger». «Finally» cierra la historia."
+  },
+  {
+   "title": "The station piano",
+   "first": "Last spring, a local charity put an old piano in the main hall of the city's railway station.",
+   "sentences": [
+    "A sign on it invites anyone who is passing to sit down and play.",
+    "At first, though, very few travellers accepted this invitation.",
+    "Then a video of a cleaner playing jazz on it during her break appeared online.",
+    "It was watched by more than two million people in a single week.",
+    "Since then, the piano has hardly ever been silent, and some people now visit the station just to listen."
+   ],
+   "explain": "En «A sign on it», «it» es el piano. «This invitation» retoma el cartel que invita a tocar, y «At first… Then» marca el cambio. «It was watched» se refiere al vídeo, y «Since then» cierra con la consecuencia."
+  }
+ ],
+ "p3": {
+  "topic": "Cash or card?",
+  "instr": "Four people give their opinion about paying with cash or by card. Read the texts and answer the questions.",
+  "people": [
+   {
+    "name": "Helen",
+    "text": "I've gone back to paying in cash for everyday things like food and petrol. When I tap a card, the money doesn't feel real, whereas handing over a twenty-pound note makes me ask myself whether I really need what I'm buying. It's less convenient, I'll admit. What worries me more, though, is my mother's generation: if shops stop accepting coins and notes, people who never got used to online banking could find themselves shut out."
+   },
+   {
+    "name": "Rafael",
+    "text": "When I opened my café, I insisted on taking cash only, because banks charge a fee on every card payment. Within six months I'd reversed that decision. Customers kept walking out when they saw the sign, and counting the till every night was eating up an hour I didn't have. A few older regulars grumbled at first, but even they have adapted. The fees still annoy me, but losing customers would cost me far more."
+   },
+   {
+    "name": "Joanna",
+    "text": "I don't think cards are evil, but I'm uncomfortable with how much they reveal. Every payment I make tells my bank, and possibly other companies, where I was, what I bought and when. Most people shrug and say they've got nothing to hide. Perhaps, but I'd rather not be turned into a profile for advertisers. So I use cash for small, personal purchases and keep my card for bills and travel, which seems a reasonable compromise."
+   },
+   {
+    "name": "Dev",
+    "text": "People who use cash say it gives them more control, but I'd argue the opposite. My banking app sorts every purchase into categories, so I always know when I've spent too much on takeaways. You can't do that with a purse full of receipts. I'm not claiming it's foolproof, as on holiday last year I didn't check it once and came home to a nasty surprise, but on the whole I'm far better organised."
+   }
+  ],
+  "items": [
+   {
+    "statement": "Who changed their mind about how they wanted to be paid?",
+    "answer": 1,
+    "explain": "Rafael empezó aceptando solo efectivo en su café y en seis meses cambió de idea («I'd reversed that decision»). Helen también ha cambiado, pero en cómo paga ella, no en cómo le pagan."
+   },
+   {
+    "statement": "Who says that physical currency encourages them to spend more carefully?",
+    "answer": 0,
+    "explain": "Helen dice que dar un billete de veinte libras le hace preguntarse si de verdad necesita lo que compra. Dev descubre que ha gastado de más, pero después de gastar y gracias a una app, no al dinero físico."
+   },
+   {
+    "statement": "Who believes that a digital tool offers a clearer picture of their finances?",
+    "answer": 3,
+    "explain": "Dev explica que su app del banco clasifica cada compra y así siempre sabe cuándo gasta demasiado. Helen defiende el efectivo para controlar el gasto, pero no habla de ninguna herramienta digital."
+   },
+   {
+    "statement": "Who objects to details of their spending being used to sell them things?",
+    "answer": 2,
+    "explain": "Joanna no quiere convertirse en «a profile for advertisers», es decir, que usen lo que compra para venderle cosas. Dev también ve sus compras clasificadas, pero es él quien usa esa información, y le parece bien."
+   },
+   {
+    "statement": "Who fears that a cashless society could exclude certain groups?",
+    "answer": 0,
+    "explain": "A Helen le preocupa la generación de su madre: si las tiendas dejan de aceptar efectivo, quienes no usan la banca online podrían quedarse fuera. Rafael menciona clientes mayores que se quejaron, pero dice que se han adaptado."
+   },
+   {
+    "statement": "Who says their method let them down when they stopped paying attention to it?",
+    "answer": 3,
+    "explain": "Dev reconoce que su sistema no es infalible: en vacaciones no miró la app ni una vez y volvió con «a nasty surprise». Helen admite que el efectivo es menos cómodo, pero no cuenta que le haya fallado."
+   },
+   {
+    "statement": "Who mentions saving time as one advantage of their current approach?",
+    "answer": 1,
+    "explain": "Rafael cuenta que contar la caja cada noche le quitaba una hora; con las tarjetas eso desaparece. Helen dice justo lo contrario de su método: el efectivo es «less convenient»."
+   }
+  ]
+ },
+ "p4": {
+  "title": "Crowded skies: the growing problem of space junk",
+  "paragraphs": [
+   "In November 2021, the seven people on board the International Space Station were ordered to shelter inside the spacecraft docked to it, ready to escape if necessary. A few hours earlier, a missile fired from Earth had blown apart an old satellite, and the resulting cloud of fragments was crossing the station's path roughly every ninety minutes. Nobody was hurt, and the immediate risk soon passed. But the episode was a sharp reminder that the region just above our atmosphere, once imagined as empty and endless, has become a place where a single stray object can put human lives in jeopardy.",
+   "Space junk is a broad term. It covers dead satellites, the discarded upper stages of rockets, lost tools and, above all, countless fragments left by explosions and collisions. Agencies currently track more than thirty thousand pieces larger than about ten centimetres, but estimates suggest there are around a million bits bigger than a centimetre and over a hundred million below that. Size, however, is misleading. In low orbit, objects travel at roughly 28,000 kilometres an hour, several times faster than a rifle bullet, so even a fleck of paint can strike with enough force to chip a window.",
+   "How did it come to this? For the first fifty years of the space age, there were almost no rules about what happened to hardware once its job was done. Spent rockets were simply left in orbit, and old satellites were abandoned wherever they stopped working. Two incidents then made matters far worse. In 2007, China destroyed one of its own weather satellites in a weapons test, scattering thousands of fragments. Two years later, a defunct Russian satellite collided with an active American one, adding thousands more. Between them, these two events are thought to account for a large share of today's tracked debris.",
+   "In 1978, a NASA scientist named Donald Kessler described a frightening possibility. If the number of objects in a particular orbit passed a critical point, he argued, collisions would start to create debris faster than it could naturally fall back to Earth. Each crash would produce fragments that caused further crashes, in a chain reaction that could continue for centuries. Eventually, some orbits might become so hazardous that no satellite could survive there. Many experts believe that certain altitudes are already close to this threshold, which is why the idea, now known as the Kessler syndrome, is taken very seriously.",
+   "All this might seem remote from daily life, but it is not. Satellites guide the navigation apps on our phones, provide the images behind weather forecasts, relay television broadcasts and supply the precise timing signals that banks use to process payments. Farmers rely on them to monitor crops, and emergency services use them to coordinate rescues after floods and earthquakes. If key orbits became unusable, many of these services would be disrupted or would become far more expensive to provide. In other words, the problem is not only one for astronauts and space agencies; it affects nearly everyone on the planet.",
+   "Engineers have proposed a remarkable range of ways to tidy up. Ideas range from nets that wrap around tumbling objects and harpoons that spear them to magnetic plates fitted to satellites before launch, so that they can later be towed away, and even powerful lasers on Earth that would nudge small fragments into lower orbits, where they burn up. In 2019, a British-led mission successfully fired a harpoon into a target panel in orbit. The obstacles, though, are considerable. Each removal mission costs tens of millions of pounds and typically captures a single object, while international law forbids touching another country's hardware without permission.",
+   "Removing junk is only half the answer; the other half is not creating more. Private companies are now launching satellites by the thousand to provide internet access from space, and the total in orbit could rise several times over within a decade. Regulators have responded with rules requiring operators to bring old satellites down within a few years rather than leaving them up there indefinitely. But orbit belongs to no single nation, and guidelines are only as strong as the willingness of every country to follow them. Like the oceans and the atmosphere, near-Earth space is a shared resource, and protecting it will demand genuine cooperation."
+  ],
+  "headings": [
+   "Huge numbers, and even the tiniest specks are dangerous",
+   "Preventing further clutter calls for worldwide teamwork",
+   "A near miss that served as a warning",
+   "Fishing equipment finds an unlikely new purpose",
+   "Inventive clean-up methods, but serious hurdles remain",
+   "A warning of an unstoppable domino effect",
+   "Why this matters to people on the ground",
+   "Decades of neglect and two disastrous moments"
+  ],
+  "answers": [
+   2,
+   0,
+   7,
+   5,
+   6,
+   4,
+   1
+  ],
+  "explain": "1 «When the threat suddenly became impossible to ignore»: la tripulación de la estación tuvo que refugiarse; el peligro dejó de ser teórico. 2 «Huge numbers, and even the tiniest specks are dangerous»: cuántos objetos hay y por qué hasta una mota de pintura hace daño a esa velocidad. 3 «Decades of neglect and two disastrous moments»: cincuenta años sin normas más dos incidentes (2007 y 2009). 4 «A warning of an unstoppable domino effect»: el síndrome de Kessler, una reacción en cadena de choques. 5 «Why this matters to people on the ground»: GPS, previsión del tiempo, pagos y rescates dependen de los satélites. 6 «Inventive clean-up methods, but serious hurdles remain»: redes, arpones, imanes y láseres, pero caros y con trabas legales. 7 «Preventing further clutter calls for worldwide teamwork»: hay que evitar crear más basura y eso exige que todos los países cooperen. Sobra «Fishing equipment finds an unlikely new purpose»: las redes y el arpón son solo ejemplos del párrafo 6, cuya idea principal es que limpiar es posible pero difícil."
+ }
+}

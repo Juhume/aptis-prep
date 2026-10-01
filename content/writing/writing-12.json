@@ -1,0 +1,41 @@
+{
+  "id": "writing-12",
+  "title": "Travel club",
+  "p1": {
+    "context": "You want to join a travel club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "Where did you go on your last holiday?",
+      "Do you prefer beaches or mountains?",
+      "Who do you usually travel with?",
+      "How do you like to travel?",
+      "Which country would you most like to visit?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the travel club. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us about the kind of trips you enjoy and why."
+  },
+  "p3": {
+    "context": "You are a member of the travel club. You are talking to three other members in the club chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Tasha",
+        "text": "Hi there! What's the most memorable trip you've ever been on? Where did you go, and what happened?"
+      },
+      {
+        "who": "Will",
+        "text": "Some people say we should fly less because of climate change. Would you take a 12-hour train instead of a 2-hour flight? Why?"
+      },
+      {
+        "who": "Anjali",
+        "text": "A few of us want to visit your country for five days in autumn. Where should we go, and what should we definitely try?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the travel club manager",
+    "message": "Dear member,\nWe regret to inform you that our group trip to Lisbon (12-16 April) has been postponed until 18-22 October, because our hotel has been fully booked for an international conference. Unfortunately, flights are more expensive in October, so the total price will rise from £540 to £610. If you can no longer travel, you may cancel, but the £100 booking fee will not be refunded.\nKind regards,\nLaura Kemp, Club Manager",
+    "informal": "Write an email to your friend who was going on the trip with you. Write about your feelings and what you are going to do. Write 40-50 words.",
+    "formal": "Write an email to the travel club manager. Write about your feelings and suggest what the club should offer members who cannot travel in October. Write 120-150 words."
+  }
+}

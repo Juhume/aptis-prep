@@ -1,0 +1,41 @@
+{
+  "id": "writing-08",
+  "title": "Animal shelter volunteers",
+  "p1": {
+    "context": "You want to join a volunteering group at an animal shelter. You have 5 messages from a member of the group. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "Do you have any pets?",
+      "Which animals do you like best?",
+      "Which day of the week are you free?",
+      "How will you travel to the shelter?",
+      "What's your job?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new volunteer at the animal shelter. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us why you want to volunteer with animals and what skills you can offer."
+  },
+  "p3": {
+    "context": "You are a volunteer at the animal shelter. You are talking to three other volunteers in the group chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Megan",
+        "text": "Hi! Did you have any animals when you were a child? Tell us about your first pet or an animal you remember well."
+      },
+      {
+        "who": "Liam",
+        "text": "I think people should take a short course before they're allowed to adopt a dog. Good idea or not? What's your view?"
+      },
+      {
+        "who": "Sara",
+        "text": "In your country, do most people adopt their pets or buy them? And is it normal to see dogs in cafés and shops there?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the shelter manager",
+    "message": "Dear volunteers,\nGreat news! Pet World, the national pet shop chain, has offered to pay for a new outdoor play area for our dogs, but only if we raise £3,000 ourselves by 31 March. We are planning a sponsored dog walk in Victoria Park on Sunday 14 March and a charity cake sale. We need people to help organise both events, especially at weekends.\nThank you,\nKaren Doyle, Shelter Manager",
+    "informal": "Write an email to your friend. Write about your feelings and how you could help. Write 40-50 words.",
+    "formal": "Write an email to the shelter manager. Write about your feelings, offer to help and suggest other ideas for raising the money. Write 120-150 words."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "speaking-07",
+  "title": "Speaking 7",
+  "p1": {
+    "questions": [
+      "Please tell me about the last holiday you went on.",
+      "When did you start learning English, and why?",
+      "Are you a morning person? Why, or why not?"
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s07-p2.jpg",
+      "alt": "A group of hikers walking up a mountain path",
+      "desc": "A sunny summer day in a high mountain landscape in the Pyrenees, in Spain. In the foreground, five hikers walk in a line up a narrow stony path across a steep, green, grassy slope. They are wearing sports clothes, caps and small backpacks, and several of them are using walking poles. Further up the path there are a few more walkers and a small building. Behind them there is a wide valley with tracks, a small blue mountain lake and high rocky grey mountains under a clear blue sky with a few thin clouds. The scene looks peaceful, healthy and a little tiring."
+    },
+    "questions": [
+      "Tell me what you see in this picture.",
+      "Tell me about a walk or a hike that you really enjoyed.",
+      "Why do you think outdoor activities are good for people?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s07-p3a.jpg",
+        "alt": "Tall blocks of flats in a city",
+        "desc": "Two tall, modern blocks of flats in a city, each about twelve floors high, built of pale grey concrete. The buildings have rows of windows and small balconies; many balconies have been closed in with glass and have curtains, and on one of the lower balconies there is washing hanging out to dry. Air-conditioning units are fixed to the outside walls. The tops of some trees are visible at the bottom of the picture and the sky is clear and blue. No people can be seen, but hundreds of people probably live in these buildings."
+      },
+      {
+        "src": "img/speaking/s07-p3b.jpg",
+        "alt": "A quiet street of white houses in a Spanish village",
+        "desc": "A narrow, sloping street in a small Spanish village on a sunny day. On both sides there are white two-storey houses with tiled roofs, black iron balconies, window bars and old-style street lamps. A silver car is parked on the right and a white car is driving up the street. In the middle of the street a small group of adults stand chatting, one of them with a baby's pushchair. There is an orange tree and a tall palm tree, and behind the village rise steep green hills covered with trees. The place looks quiet and traditional."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "How would daily life be different in each of these places?",
+      "Do you think more young people will move to villages in the future? Why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s07-p4.jpg",
+      "alt": "Volunteers with litter pickers and rubbish bags",
+      "desc": "Four smiling middle-aged women in bright yellow high-visibility vests stand on a paved path next to a park with green grass and bare trees. They are holding metal litter pickers and large blue plastic rubbish bags. Behind them there are a brick wall, some bushes, a ramp with railings, parked cars and old brick buildings. It is a cloudy day. They appear to be volunteers taking part in a community litter pick to clean up their local area."
+    },
+    "questions": [
+      "Tell me about something you do to help protect the environment.",
+      "How do you feel when you see people dropping litter in the street?",
+      "Who should be most responsible for protecting the environment: individuals, companies or governments? Why?"
+    ]
+  }
+}

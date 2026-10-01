@@ -1,0 +1,41 @@
+{
+  "id": "writing-01",
+  "title": "Cycling club",
+  "p1": {
+    "context": "You want to join a cycling club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "Hi! How often do you ride a bike?",
+      "What colour is your bike?",
+      "Where do you usually cycle?",
+      "What's the weather like today?",
+      "Which day are you free for rides?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the cycling club. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us why you are interested in cycling and what kind of rides you enjoy."
+  },
+  "p3": {
+    "context": "You are a member of the cycling club. You are talking to three other members in the club chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Sophie",
+        "text": "Welcome to the club! I only learnt to ride last year, at 35. When did you learn, and who taught you? Any funny memories?"
+      },
+      {
+        "who": "Tom",
+        "text": "My sister says cycling in big cities is just too dangerous. Do you agree? What would make the roads safer for cyclists?"
+      },
+      {
+        "who": "Raj",
+        "text": "I'm visiting your country next spring and want to hire a bike for a few days. Which area would you recommend, and why?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the club secretary",
+    "message": "Dear member,\nWe are sorry to announce that our two-day ride to the Cotswolds on Saturday 14 and Sunday 15 November has been cancelled. The hotel in Cheltenham has closed for urgent repairs, and we could not find another hotel for 30 riders. Unfortunately, we cannot return your £60 deposit, but you can use it for any club trip next year.\nBest wishes,\nHelen Price, Club Secretary",
+    "informal": "Write an email to your friend. Write about your feelings and what you think the club should do about it. Write 40-50 words.",
+    "formal": "Write an email to the club secretary. Write about your feelings and explain why the club should give the deposits back. Write 120-150 words."
+  }
+}

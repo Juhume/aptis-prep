@@ -1,0 +1,54 @@
+{
+  "id": "speaking-09",
+  "title": "Speaking 9",
+  "p1": {
+    "questions": [
+      "Tell me about a journey you make regularly.",
+      "Where would you like to go on your next holiday?",
+      "What do you find most difficult about speaking English?"
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s09-p2.jpg",
+      "alt": "A band playing at an outdoor country music concert",
+      "desc": "An outdoor music concert in the early evening. On a stage with coloured lights hanging from a metal frame, a band is playing: in the centre a man in a black suit sings and plays an acoustic guitar, another man plays an electric guitar, a woman in a black dress sings into a microphone, a drummer wears a cowboy hat, and a man plays a keyboard on the left. In front of the stage a crowd, mostly middle-aged and older people, stand watching with their backs to the camera. Several of them wear cowboy hats, one woman has a jacket with fringes, and a man carries a backpack. It looks like a country music festival."
+    },
+    "questions": [
+      "Tell me what you see in this picture.",
+      "Tell me about the last time you went to a concert or festival.",
+      "Why do people pay to see live music when they can listen to it online?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s09-p3a.jpg",
+        "alt": "A student studying alone in a library",
+        "desc": "A young man sits alone at a long table in a large, quiet library reading room, working on a laptop. He is wearing a black T-shirt and white earphones and is looking at the screen. Around him there are many empty wooden chairs with pink seats, small table lamps and shelves full of books on the right. On the wall in the background there are several televisions. The ceiling has exposed pipes and long strip lights. Nobody else is in the room."
+      },
+      {
+        "src": "img/speaking/s09-p3b.jpg",
+        "alt": "Four students studying together around a table",
+        "desc": "Four young men sit around a small round table, studying together. They are writing in notebooks, and the table is covered with open textbooks, sheets of paper with diagrams and three calculators. They look serious and concentrated, as if they are working on maths or physics problems. The photo is taken from above; in the background there are armchairs and a carpet, so it may be a common room in a university."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "What are the advantages of studying in each of these ways?",
+      "How do you think technology will change the way people study in the future?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s09-p4.jpg",
+      "alt": "Construction cranes above a busy London street",
+      "desc": "A busy street in central London on a cloudy day. Seven tall red construction cranes rise high above a building site. In the street there are two red double-decker buses, traffic lights, streetlamps and pedestrians on the pavement. On the right there is an old red-brick building and a sign for an Underground station; in the background there are newer modern buildings and an older cream-coloured building. The picture shows a city where a lot of new building work is going on."
+    },
+    "questions": [
+      "Tell me about a place in your town that has changed a lot.",
+      "How do you feel about the way it has changed?",
+      "Do big building projects in cities do more good than harm? Why?"
+    ]
+  }
+}

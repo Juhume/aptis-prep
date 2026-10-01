@@ -1,0 +1,54 @@
+{
+  "id": "speaking-08",
+  "title": "Speaking 8",
+  "p1": {
+    "questions": [
+      "Do you prefer shopping online or in shops? Why?",
+      "Please describe the room where you spend the most time at home.",
+      "Tell me about a song that means a lot to you."
+    ]
+  },
+  "p2": {
+    "photo": {
+      "src": "img/speaking/s08-p2.jpg",
+      "alt": "Two gardeners harvesting beetroot in a city garden",
+      "desc": "Two men are working in a vegetable garden next to a pavement in a city park on a sunny day. Both have beards and wear sunglasses and blue work clothes. The man on the left crouches among the plants, smiling, and holds up a freshly pulled beetroot towards the camera; the man on the right kneels on the edge of the flowerbed wearing black gloves. A row of dug-up beetroots with their red stalks and green leaves lies on the soil. Behind them there are orange and yellow flowers, leafy vegetables and tall bean poles. A large red plastic tub is in the foreground, and a small work truck, parked cars and large stone buildings can be seen in the background."
+    },
+    "questions": [
+      "Describe this picture.",
+      "Have you ever grown your own fruit, vegetables or plants? Tell me about it.",
+      "Why do you think gardening is becoming popular with people who live in cities?"
+    ]
+  },
+  "p3": {
+    "photos": [
+      {
+        "src": "img/speaking/s08-p3a.jpg",
+        "alt": "A group of friends having dinner in a restaurant",
+        "desc": "About ten young women are sitting and standing around a table in a Chinese restaurant in the evening. They are smiling at the camera, and several of them are raising their glasses for a toast. The table has a red and white checked tablecloth and is covered with shared dishes, including bamboo steamer baskets, noodles, rice, drinks, glasses and paper napkins. Behind them there is a bar with many bottles, framed pictures on the wall and red Chinese lanterns and decorations. The atmosphere is lively, noisy and friendly, like a celebration."
+      },
+      {
+        "src": "img/speaking/s08-p3b.jpg",
+        "alt": "A man serving a home-cooked meal in his kitchen",
+        "desc": "A man in a black T-shirt stands at the counter of a modern kitchen at home, using a black serving spoon to put food from a bowl onto plates of rice. On the white marble worktop there is a large dish of stir-fried vegetables, a bowl of what looks like prawns, three plates of food, a wooden spoon, an onion, a box of small yellow tomatoes and a bottle of sauce. Behind him there is a cooker, a dishwasher, a sink and some kitchen utensils. He is alone and concentrating on what he is doing."
+      }
+    ],
+    "questions": [
+      "Tell me what you see in the two pictures.",
+      "How is eating with friends in a restaurant different from cooking at home?",
+      "Do you think people will cook less at home in the future? Why?"
+    ]
+  },
+  "p4": {
+    "photo": {
+      "src": "img/speaking/s08-p4.jpg",
+      "alt": "People in traditional costume doing a folk dance",
+      "desc": "A group of about ten young people in traditional folk costumes dance in a circle on the grass, holding hands, in front of an old black wooden house with white windows. The women wear long black skirts with colourful checked or striped aprons, white blouses and black knitted hats with long tassels; some of the men wear white shirts, braces and flat caps. It is a sunny day, and they seem to be performing a traditional dance, perhaps at an outdoor museum or a local festival."
+    },
+    "questions": [
+      "Tell me about a tradition or celebration that is important in your family.",
+      "How do you feel when old customs and traditions start to disappear?",
+      "Is it possible for a country to keep its traditions and still be modern? Why?"
+    ]
+  }
+}

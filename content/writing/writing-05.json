@@ -1,0 +1,41 @@
+{
+  "id": "writing-05",
+  "title": "Hiking group",
+  "p1": {
+    "context": "You want to join a hiking group. You have 5 messages from a member of the group. Write short answers (1-5 words) to each message.",
+    "questions": [
+      "Where do you live?",
+      "Who do you usually go walking with?",
+      "What do you like to eat on a long walk?",
+      "How do you prefer to travel to the countryside?",
+      "What's your favourite season?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the hiking group. Fill in the form. Write in sentences. Use 20-30 words.",
+    "question": "Please tell us about your fitness and your experience of walking in the mountains."
+  },
+  "p3": {
+    "context": "You are a member of the hiking group. You are talking to three other members in the group chat room. Talk to them using sentences. Use 30-40 words per answer.",
+    "messages": [
+      {
+        "who": "Ben",
+        "text": "Next summer I want to go on a walking holiday in your country. Which region would you recommend, and when's the best time to go?"
+      },
+      {
+        "who": "Amira",
+        "text": "Should popular mountains limit the number of visitors each day, or should nature be free for everyone? Interested to hear what you think!"
+      },
+      {
+        "who": "Gareth",
+        "text": "Have you ever got lost or been caught in bad weather on a walk? What happened, and what did you learn from it?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "Email from the walks coordinator",
+    "message": "Dear walkers,\nOur special sunrise walk up Snowdon will take place on Saturday 6 March. Because of the mountain guide's safety rules, there are only 15 places, so they will go to members who have joined at least six group walks since January. I'm afraid this means that newer members cannot come this time. The £85 price includes the minibus from Chester, the guide and breakfast. Please reply by 1 February.\nKind regards,\nOwen Hughes, Walks Coordinator",
+    "informal": "Write an email to your friend in the group. Write about your feelings and what you are going to do. Write 40-50 words.",
+    "formal": "Write an email to the walks coordinator. Write about your feelings and suggest a fairer way of giving out the places. Write 120-150 words."
+  }
+}
