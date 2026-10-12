@@ -1,0 +1,181 @@
+{
+ "_doc": "Cortes oficiales Aptis General (revisión 2020, repetidos en Scoring System v2.1 feb-2024). Pesos y conversión a 0-50 de writing/speaking NO son públicos: estimación (ver README).",
+ "_help": {
+  "target_level": "Nivel CEFR objetivo (A1, A2, B1, B2 o C1). Las marcas y veredictos de la app se miden contra cuts[destreza][target_level].",
+  "lowest_skill_counts": "true: cuenta tu destreza más baja (lo que piden muchas universidades y empresas); false: cuenta el CEFR global de Aptis (overall_rule).",
+  "targets": "Objetivo con margen, en la escala 0-50, por componente (core incluido). Nunca por debajo del corte del nivel objetivo. Los valores que vienen son el corte de B2 más ~1 SEM: si cambias target_level, ajústalos.",
+  "target_bands": "Banda por parte (writing/speaking) que pide el nivel objetivo; marca la parte que se queda corta. Los valores que vienen son los de B2.",
+  "diag_pool": "Set de cada componente para el diagnóstico de los primeros días; no sale en la práctica hasta hacer ese diagnóstico.",
+  "mock_pool": "Sets reservados para los simulacros (hasta 3): la práctica nunca los usa.",
+  "cuts": "Cortes CEFR oficiales por destreza en la escala 0-50.",
+  "weights / rating / rating_weights": "Cómo se pasa de aciertos o bandas por parte a la escala 0-50 (estimación: ver README).",
+  "calibration": "Corrección del corrector medida contra actuaciones con nivel oficial (calib/)."
+ },
+ "target_level": "B2",
+ "lowest_skill_counts": true,
+ "cuts": {
+  "reading": {
+   "A1": 8,
+   "A2": 16,
+   "B1": 26,
+   "B2": 38,
+   "C1": 46
+  },
+  "listening": {
+   "A1": 8,
+   "A2": 16,
+   "B1": 24,
+   "B2": 34,
+   "C1": 42
+  },
+  "writing": {
+   "A1": 6,
+   "A2": 18,
+   "B1": 26,
+   "B2": 40,
+   "C1": 48
+  },
+  "speaking": {
+   "A1": 4,
+   "A2": 16,
+   "B1": 26,
+   "B2": 41,
+   "C1": 48
+  }
+ },
+ "sem": {
+  "listening": 3.83,
+  "reading": 4.03,
+  "speaking": 3.7,
+  "writing": 2.0
+ },
+ "gv_upgrade_estimate": 36,
+ "weights": {
+  "core": {
+   "1": 1,
+   "2": 1
+  },
+  "reading": {
+   "1": 1,
+   "2": 0.6,
+   "3": 1,
+   "4": 1
+  },
+  "listening": {
+   "1": 1,
+   "2": 1,
+   "3": 1,
+   "4": 1
+  }
+ },
+ "rating": {
+  "writing": {
+   "1": 3,
+   "2": 5,
+   "3": 5,
+   "4": 6
+  },
+  "speaking": {
+   "1": 5,
+   "2": 5,
+   "3": 5,
+   "4": 6
+  }
+ },
+ "rating_weights": {
+  "writing": {
+   "1": 3,
+   "2": 5,
+   "3": 7,
+   "4": 9
+  },
+  "speaking": {
+   "1": 3,
+   "2": 5,
+   "3": 5,
+   "4": 9
+  }
+ },
+ "overall_rule": "mean_round_half_up",
+ "mock_order": [
+  "speaking",
+  "listening",
+  "core",
+  "reading",
+  "writing"
+ ],
+ "targets": {
+  "core": 38,
+  "listening": 37,
+  "reading": 41,
+  "writing": 42,
+  "speaking": 45
+ },
+ "mock_pool": {
+  "core": [
+   "core-08",
+   "core-09",
+   "core-10"
+  ],
+  "reading": [
+   "reading-06",
+   "reading-07",
+   "reading-08"
+  ],
+  "listening": [
+   "listening-07",
+   "listening-08",
+   "listening-09"
+  ],
+  "writing": [
+   "writing-10",
+   "writing-11",
+   "writing-12"
+  ],
+  "speaking": [
+   "speaking-08",
+   "speaking-09",
+   "speaking-10"
+  ]
+ },
+ "diag_pool": {
+  "core": "core-01",
+  "reading": "reading-01",
+  "listening": "listening-01",
+  "writing": "writing-01",
+  "speaking": "speaking-01"
+ },
+ "target_bands": {
+  "writing": {
+   "1": 3,
+   "2": 5,
+   "3": 5,
+   "4": 4
+  },
+  "speaking": {
+   "1": 5,
+   "2": 5,
+   "3": 5,
+   "4": 4
+  }
+ },
+ "task_level": {
+  "writing": {
+   "1": "A1",
+   "2": "A2",
+   "3": "B1",
+   "4": "B2"
+  },
+  "speaking": {
+   "1": "A2",
+   "2": "B1",
+   "3": "B1",
+   "4": "B2"
+  }
+ },
+ "calibration": {
+  "speaking_band_shift": 1,
+  "writing_band_shift": 0,
+  "_doc": "Corrector medido contra 112 textos y 68 hablantes con nivel oficial (Cambridge, IELTS, Trinity, LanguageCert; calib/). Con anclas: Writing acierta el lado del B2 en 88 % (sesgo -0.27); Speaking infravalora ~0.8 niveles -> +1 banda por parte (validación cruzada: lado del B2 de 63 % a 87 %)."
+ }
+}

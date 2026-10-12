@@ -1,0 +1,41 @@
+{
+  "id": "writing-16",
+  "title": "Open-water swimming club",
+  "p1": {
+    "context": "You want to join an open-water swimming club. You have 5 messages from a member of the club. Write short answers (1–5 words) to each message. Recommended time: 3 minutes. Example: How are you? I'm fine, thanks.",
+    "questions": [
+      "How well can you swim?",
+      "Where did you learn to swim?",
+      "Do you prefer the sea or a pool?",
+      "What do you usually have for breakfast?",
+      "What's your favourite summer activity?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the swimming club. Fill in the form. Write in sentences. Use 20–30 words. Recommended time: 7 minutes.",
+    "question": "Please tell us about your swimming experience and why you want to swim outdoors."
+  },
+  "p3": {
+    "context": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "messages": [
+      {
+        "who": "Callum",
+        "text": "Hi! What's the coldest water you've ever swum in? Where was it?"
+      },
+      {
+        "who": "Rosa",
+        "text": "Some people think outdoor swimming is too dangerous for beginners. Do you agree?"
+      },
+      {
+        "who": "Imogen",
+        "text": "Are there any good beaches or lakes for swimming near where you live?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "You are a member of Wenford Open Water Swimmers. You have received this email from the club captain:",
+    "message": "Dear Member,\n\nUnfortunately, tests by the Environment Agency have found high levels of pollution in Lake Wenford, so all our lake swims are cancelled until further notice. From Monday 5 July, club sessions will move to the pool at Westfield Leisure Centre, on Monday and Wednesday evenings only (8–9 pm). Members will need to pay £6 per session for pool entry, and the annual membership fee of £70 will stay the same.\n\nBest wishes,\nSam Lowe\nClub Captain",
+    "informal": "Write an email to your friend in the club. Write about your feelings and what you are going to do. Write about 50 words. Recommended time: 10 minutes.",
+    "formal": "Write an email to the club captain. Write about your feelings and what you think the club should do about the situation. Write 120–150 words. Recommended time: 20 minutes."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "writing-17",
+  "title": "Nature reserve volunteers",
+  "p1": {
+    "context": "You want to join a volunteer group at a nature reserve. You have 5 messages from a member of the group. Write short answers (1–5 words) to each message. Recommended time: 3 minutes. Example: How are you? I'm fine, thanks.",
+    "questions": [
+      "Where are you from?",
+      "What do you do at weekends?",
+      "Have you got a garden?",
+      "What's your favourite outdoor place?",
+      "How did you hear about us?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the volunteer group. Fill in the form. Write in sentences. Use 20–30 words. Recommended time: 7 minutes.",
+    "question": "Please tell us why you want to volunteer and what skills you can bring to the group."
+  },
+  "p3": {
+    "context": "You are communicating online with other volunteers in the group. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "messages": [
+      {
+        "who": "Jade",
+        "text": "Welcome! Have you done any volunteering before? What did you do?"
+      },
+      {
+        "who": "Liam",
+        "text": "Should people pay a fine if they leave rubbish in parks or on beaches? What's your opinion?"
+      },
+      {
+        "who": "Noor",
+        "text": "What's the biggest environmental problem in your city?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "You are a volunteer at Marsh Lane Nature Reserve. You have received this email from the volunteer coordinator:",
+    "message": "Dear Volunteers,\n\nI'm afraid the city council has cut its grant to our group from £4,000 a year to £1,500. As a result, from 1 April our work days at the reserve will be reduced from every Saturday to the first Saturday of each month. We will also stop providing free gloves, tools and lunch, so volunteers will need to bring their own. We would welcome any ideas for raising money.\n\nKind regards,\nDebbie Clarke\nVolunteer Coordinator",
+    "informal": "Write an email to your friend in the group. Write about your feelings and what you think the group should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+    "formal": "Write an email to the volunteer coordinator. Write about your feelings and suggest some ways the group could raise money. Write 120–150 words. Recommended time: 20 minutes."
+  }
+}

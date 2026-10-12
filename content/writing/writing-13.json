@@ -1,0 +1,41 @@
+{
+  "id": "writing-13",
+  "title": "Running club",
+  "p1": {
+    "context": "You want to join a running club. You have 5 messages from a member of the club. Write short answers (1–5 words) to each message. Recommended time: 3 minutes. Example: How are you? I'm fine, thanks.",
+    "questions": [
+      "How often do you go running?",
+      "What time of day do you like to run?",
+      "Where do you usually run?",
+      "What do you wear when you run?",
+      "What's your favourite sport to watch?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the running club. Fill in the form. Write in sentences. Use 20–30 words. Recommended time: 7 minutes.",
+    "question": "Please tell us about your running experience and what you would like to achieve this year."
+  },
+  "p3": {
+    "context": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "messages": [
+      {
+        "who": "Chloe",
+        "text": "Hi! Welcome to the club. Why did you start running? Can you remember your first race?"
+      },
+      {
+        "who": "Dev",
+        "text": "Some people say running on a treadmill at the gym is just as good as running outside. What do you think?"
+      },
+      {
+        "who": "Hannah",
+        "text": "I'm visiting your country next spring. Where's a nice place to go for a run there?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "You are a member of Riverside Running Club. You have received this email from the club secretary:",
+    "message": "Dear Member,\n\nOur annual Riverside 10K will take place on Sunday 14 May as usual. However, because of building work on the river path, the race will follow a new route this year: two laps around Hayes Business Park. The entry fee for club members will also rise from £12 to £20 to pay for extra marshals and road closures, and runners will no longer receive a medal at the finish. Please book your place by 30 April.\n\nBest wishes,\nKaren Doyle\nClub Secretary",
+    "informal": "Write an email to your friend in the club. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+    "formal": "Write an email to the club secretary. Write about your feelings and what you think the club should do about the situation. Write 120–150 words. Recommended time: 20 minutes."
+  }
+}

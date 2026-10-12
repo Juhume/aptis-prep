@@ -1,0 +1,41 @@
+{
+  "id": "writing-14",
+  "title": "Language school",
+  "p1": {
+    "context": "You want to join an Italian course at a language school. You have 5 messages from a teacher at the school. Write short answers (1–5 words) to each message. Recommended time: 3 minutes. Example: How are you? I'm fine, thanks.",
+    "questions": [
+      "Which languages do you speak?",
+      "When did you start learning English?",
+      "Which day is best for your classes?",
+      "How will you travel to the school?",
+      "What's your favourite Italian dish?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new student at the language school. Fill in the form. Write in sentences. Use 20–30 words. Recommended time: 7 minutes.",
+    "question": "Please tell us why you want to learn Italian and how you will use it."
+  },
+  "p3": {
+    "context": "You are communicating online with other students on the course. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "messages": [
+      {
+        "who": "Olivia",
+        "text": "Hi, nice to meet you! Have you ever studied a language abroad? What was it like?"
+      },
+      {
+        "who": "Kofi",
+        "text": "Do you think you can really learn a language with an app, or do you need a teacher?"
+      },
+      {
+        "who": "Ellen",
+        "text": "I'm going to work in your country for a few months. What should I know before I go?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "You are a student at Westbridge Language School. You have received this email from the school:",
+    "message": "Dear Student,\n\nWe regret to inform you that the Intermediate Italian evening course (Tuesdays and Thursdays, 7–9 pm), which was due to start on 3 February, has been cancelled because only four students have enrolled. You can either join our Saturday morning group (9.30 am–12.30 pm) for the same price, or receive a refund of your £240 fee minus a £25 administration charge. Please let us know your decision by 27 January.\n\nYours sincerely,\nAlison Grant\nCourse Director",
+    "informal": "Write an email to your friend. Write about your feelings and what you are going to do. Write about 50 words. Recommended time: 10 minutes.",
+    "formal": "Write an email to the course director. Write about your feelings and what you would like the school to do. Write 120–150 words. Recommended time: 20 minutes."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "writing-18",
+  "title": "Astronomy society",
+  "p1": {
+    "context": "You want to join an astronomy society. You have 5 messages from a member of the society. Write short answers (1–5 words) to each message. Recommended time: 3 minutes. Example: How are you? I'm fine, thanks.",
+    "questions": [
+      "What time do you usually go to bed?",
+      "Do you live in a city or a village?",
+      "What was your favourite subject at school?",
+      "Have you got a telescope?",
+      "What's your favourite science-fiction film?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the astronomy society. Fill in the form. Write in sentences. Use 20–30 words. Recommended time: 7 minutes.",
+    "question": "Please tell us when you first became interested in the stars and planets."
+  },
+  "p3": {
+    "context": "You are communicating online with other members of the society. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "messages": [
+      {
+        "who": "Ravi",
+        "text": "Hi! What's the most amazing thing you've ever seen in the night sky? Where were you?"
+      },
+      {
+        "who": "Georgia",
+        "text": "Should governments spend money on exploring space, or on solving problems here on Earth?"
+      },
+      {
+        "who": "Eleanor",
+        "text": "Is there a good place in your country to look at the stars? Why would you recommend it?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "You are a member of the Northgate Astronomy Society. You have received this email from the society:",
+    "message": "Dear Member,\n\nOur stargazing weekend at Ravensmoor Dark Sky Park (8–10 October) will go ahead, but the coach company has cancelled our booking, so members will have to travel there by themselves. The journey takes about five hours. The price of £145, which included transport, two nights in a hostel and a telescope workshop, will be reduced to £110. Unfortunately, the visit to the observatory on Saturday night has also been cancelled.\n\nBest wishes,\nDr Helen Marsh\nPresident",
+    "informal": "Write an email to your friend in the society. Write about your feelings and what you think the society should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+    "formal": "Write an email to the president of the society. Write about your feelings and what you would like the society to do. Write 120–150 words. Recommended time: 20 minutes."
+  }
+}

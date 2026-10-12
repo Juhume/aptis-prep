@@ -1,0 +1,41 @@
+{
+  "id": "writing-15",
+  "title": "Theatre group",
+  "p1": {
+    "context": "You want to join an amateur theatre group. You have 5 messages from a member of the group. Write short answers (1–5 words) to each message. Recommended time: 3 minutes. Example: How are you? I'm fine, thanks.",
+    "questions": [
+      "When did you last go to the theatre?",
+      "Who is your favourite actor?",
+      "Do you prefer comedies or dramas?",
+      "What do you do on Friday evenings?",
+      "Can you sing or play an instrument?"
+    ]
+  },
+  "p2": {
+    "context": "You are a new member of the theatre group. Fill in the form. Write in sentences. Use 20–30 words. Recommended time: 7 minutes.",
+    "question": "Please tell us if you would like to act or help behind the scenes, and why."
+  },
+  "p3": {
+    "context": "You are communicating online with other members of the group. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "messages": [
+      {
+        "who": "Fiona",
+        "text": "Welcome to the group! Have you ever performed in front of an audience? How did you feel?"
+      },
+      {
+        "who": "Marcus",
+        "text": "Should schools spend more time on drama and music, or are other subjects more important?"
+      },
+      {
+        "who": "Priya",
+        "text": "What do people in your town like to do for entertainment at the weekend?"
+      }
+    ]
+  },
+  "p4": {
+    "from": "You are a member of the Castlegate Players theatre group. You have received this email from the group:",
+    "message": "Dear Member,\n\nI'm sorry to tell you that the Kings Theatre has cancelled our booking for 17–19 June because its roof needs urgent repairs. Our summer production of A Midsummer Night's Dream will therefore take place outdoors in Abbey Park, with just one performance on Saturday 19 June instead of three. As we now have to hire a stage, lights and chairs, we are asking every member to pay £35 towards the extra costs.\n\nKind regards,\nTom Ashby\nChair, Castlegate Players",
+    "informal": "Write an email to your friend in the group. Write about your feelings and what you think the group should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+    "formal": "Write an email to the chair of the group. Write about your feelings and suggest what the group should do. Write 120–150 words. Recommended time: 20 minutes."
+  }
+}
