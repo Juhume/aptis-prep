@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chuleta Aptis</title>
+<meta name="description" content="Chuleta del examen Aptis ESOL: plantillas por parte, errores típicos, tus errores más repetidos y el día del examen.">
+<meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+/* Chuleta de Aptis: modelos y errores típicos de hispanohablantes. «Tus errores más repetidos» sale de tus
+   correcciones (/api/mistakes, script al final). */
+:root {
+  --bg: #f5f3ee; --surface: #fff; --surface-2: #efece5; --ink: #1b1d22; --ink-2: #4a4f59; --ink-3: #8a8f99;
+  --line: #e2ded5; --ok: #1f8a5b; --ok-bg: #e3f3ea; --bad: #c8412b; --bad-bg: #fbe7e2;
+  --core: #6a55d4; --reading: #0e8a8c; --listening: #b07a00; --writing: #e0532c; --speaking: #2f6fde;
+  --serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111316; --surface: #1a1d22; --surface-2: #22262d; --ink: #ecebe7; --ink-2: #b4b8c0; --ink-3: #7c818b;
+    --line: #2c3038; --ok: #46c08a; --ok-bg: #16302a; --bad: #ff7a5f; --bad-bg: #3a1f1a;
+    --core: #9d8cff; --reading: #3cc1c3; --listening: #f2b632; --writing: #ff7f57; --speaking: #6aa1ff;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111316; --surface: #1a1d22; --surface-2: #22262d; --ink: #ecebe7; --ink-2: #b4b8c0; --ink-3: #7c818b;
+  --line: #2c3038; --ok: #46c08a; --ok-bg: #16302a; --bad: #ff7a5f; --bad-bg: #3a1f1a;
+  --core: #9d8cff; --reading: #3cc1c3; --listening: #f2b632; --writing: #ff7f57; --speaking: #6aa1ff;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 64px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
+main { max-width: 720px; margin: 0 auto; padding: 0 16px 64px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -.01em; margin: 0; }
+h1 { font-size: 34px; line-height: 1.1; }
+h2 { font-size: 24px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+h2 small { font: 500 14px var(--sans); color: var(--ink-3); }
+h3 { font-size: 17px; margin-bottom: 8px; }
+p { margin: 0 0 .6em; }
+
+header { padding: 28px 0 12px; }
+header .when { color: var(--ink-2); margin-top: 6px; }
+.decide { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.decide span { background: var(--writing); color: #fff; border-radius: 999px; padding: 4px 12px; font-weight: 600; font-size: 14px; }
+.decide span.sp { background: var(--speaking); }
+
+nav { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line);
+      margin: 0 -16px; padding: 10px 16px; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+nav::-webkit-scrollbar { display: none; }
+nav a { flex: none; text-decoration: none; font-size: 14px; font-weight: 600; padding: 5px 12px; border-radius: 999px;
+        border: 1.5px solid var(--c, var(--ink-3)); color: var(--c, var(--ink-2)); }
+
+section { margin-top: 30px; }
+section > h2 { padding-left: 12px; border-left: 5px solid var(--c, var(--ink-3)); margin-bottom: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 12px; }
+
+.rules { counter-reset: r; list-style: none; padding: 0; margin: 0; }
+.rules li { counter-increment: r; display: grid; grid-template-columns: 30px 1fr; gap: 8px; padding: 6px 0; }
+.rules li::before { content: counter(r); width: 26px; height: 26px; border-radius: 50%; background: var(--ink); color: var(--bg);
+                    display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+
+.fx { display: grid; gap: 2px; padding: 7px 0; border-top: 1px solid var(--line); }
+.fx:first-of-type { border-top: 0; }
+.fx s, .fx b { display: block; padding: 2px 8px 2px 28px; border-radius: 6px; position: relative; font-weight: 500; }
+.fx s { color: var(--bad); text-decoration-thickness: 1px; }
+.fx b { color: var(--ink); font-weight: 600; }
+.fx s::before, .fx b::before { position: absolute; left: 8px; text-decoration: none; display: inline-block; font-weight: 700; }
+.fx s::before { content: "✗"; color: var(--bad); }
+.fx b::before { content: "✓"; color: var(--ok); }
+.fx em { font-style: normal; color: var(--ink-3); font-size: 14px; padding-left: 28px; }
+
+.steps { list-style: none; padding: 0; margin: 0; }
+.steps li { display: grid; grid-template-columns: auto 1fr; gap: 10px; padding: 6px 0; align-items: baseline; }
+.steps li > span { font-size: 13px; font-weight: 700; color: var(--c, var(--ink-2)); min-width: 44px; }
+.en { font-weight: 600; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips span { background: var(--surface-2); border-radius: 8px; padding: 3px 9px; font-size: 15px; }
+.chips span i { font-style: normal; color: var(--ink-3); }
+
+.model { white-space: pre-line; background: var(--surface-2); border-radius: 10px; padding: 12px 14px; font-size: 15px; line-height: 1.55; }
+.model mark { background: none; color: var(--c, var(--ink)); font-weight: 700; }
+.words { float: right; font-size: 12px; color: var(--ink-3); font-weight: 600; }
+
+.bar { display: flex; border-radius: 10px; overflow: hidden; font-size: 13px; font-weight: 700; color: #fff; text-align: center; }
+.bar div { padding: 8px 2px; background: var(--writing); }
+.bar div:nth-child(odd) { filter: brightness(.88); }
+.bar div small { display: block; font-weight: 500; opacity: .9; }
+
+.check { list-style: none; padding: 0; margin: 0; }
+.check li { padding: 5px 0 5px 30px; position: relative; }
+.check li::before { content: ""; position: absolute; left: 2px; top: 8px; width: 16px; height: 16px; border: 2px solid var(--ink-3); border-radius: 4px; }
+
+.q { margin: 12px 0 4px; font-weight: 600; color: var(--ink-2); font-size: 15px; }
+.task { margin: 4px 2px 12px; color: var(--ink-2); font-size: 15px; }
+.reg { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border-radius: 10px; overflow: hidden; font-size: 15px; }
+.reg div { background: var(--surface); padding: 7px 10px; }
+.reg div.h { background: var(--surface-2); font-weight: 700; font-size: 13px; color: var(--ink-2); }
+.reg div:nth-child(even):not(.h) { font-weight: 600; }
+.tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--c); border: 1.5px solid var(--c); border-radius: 6px; padding: 0 6px; margin-right: 4px; }
+.two { display: grid; gap: 12px; }
+@media (min-width: 640px) { .two { grid-template-columns: 1fr 1fr; } .two .card { margin-bottom: 0; } }
+footer { margin-top: 36px; color: var(--ink-3); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Chuleta</h1>
+  <div class="when">El día del examen · en la sede 30 min antes</div>
+  <div class="decide" title="Las partes que más pesan"><span>Writing P4</span><span class="sp">Speaking P4</span></div>
+</header>
+
+<nav>
+  <a href="memoria.html" style="--c:var(--ok)">De memoria →</a>
+  <a href="#reglas">3 reglas</a>
+  <a href="#speaking" style="--c:var(--speaking)">Speaking</a>
+  <a href="#listening" style="--c:var(--listening)">Listening</a>
+  <a href="#core" style="--c:var(--core)">Core</a>
+  <a href="#reading" style="--c:var(--reading)">Reading</a>
+  <a href="#writing" style="--c:var(--writing)">Writing</a>
+  <a href="#dia">El día</a>
+</nav>
+
+<section id="reglas">
+  <div class="card">
+    <ol class="rules">
+      <li><div>Termina cada frase. Si te pierdes: <span class="en">«What I mean is…»</span></div></li>
+      <li><div>Nunca una coma entre dos frases: punto, o <span class="en">because · so · which</span>.</div></li>
+      <li><div>En Writing, 2 minutos al final de cada parte para releer: erratas, verbos y preposiciones.</div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────────── SPEAKING ───────────── -->
+<section id="speaking" style="--c:var(--speaking)">
+  <h2>Speaking <small>12 min · lo primero, sin calentar</small></h2>
+
+  <div class="card">
+    <h3>Cada respuesta</h3>
+    <ol class="steps">
+      <li><span>1</span><div>Contesta: <span class="en">I'd go for the mountains.</span></div></li>
+      <li><span>2</span><div>Razón: <span class="en">I love hiking, and being up there is really calming.</span></div></li>
+      <li><span>3</span><div>Ejemplo: <span class="en">For instance, last summer we hiked up a mountain to watch the sunrise…</span></div></li>
+      <li><span>4</span><div>Cierre: <span class="en">So overall, mountains, every time.</span></div></li>
+    </ol>
+  </div>
+
+  <div class="two">
+    <div class="card">
+      <h3>Describir (P2 y P3)</h3>
+      <ol class="steps">
+        <li><span>1</span><div class="en">In the picture I can see…</div></li>
+        <li><span>2</span><div class="en">On the left / In the background…</div></li>
+        <li><span>3</span><div class="en">They seem to be + -ing…</div></li>
+        <li><span>4</span><div class="en">Judging by…, I'd say…</div></li>
+      </ol>
+      <div class="fx"><s>what it seems like a station</s><b>what looks like a station</b></div>
+      <div class="fx"><s>On the picture</s><b>In the picture</b></div>
+    </div>
+    <div class="card">
+      <h3>Comparar y especular (P3)</h3>
+      <p class="en">The main advantage of the first one is…, whereas the second…</p>
+      <p class="en">I reckon more people will… · It's likely that…</p>
+      <div class="fx"><s>It depends.</s><b>It depends on the person, but I'd choose… because…</b></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:12px">
+    <h3>La pregunta de opinión (la 3.ª de P2, P3 y P4)</h3>
+    <div class="model">I'd say yes. There are <mark>two main reasons</mark>. <mark>First,</mark> … <mark>On top of that,</mark> … <mark>For instance,</mark> … <mark>So overall,</mark> …</div>
+  </div>
+
+  <div class="card">
+    <h3>Parte 4 · 1 min de notas + 2 min hablando</h3>
+    <p>En la hoja, 3 líneas. Unos 40 segundos cada bloque y habla hasta que se acabe el tiempo.</p>
+    <ol class="steps">
+      <li><span>Q1</span><div class="en">The last time I… was… <i style="font-style:normal;color:var(--ink-3);font-weight:400">· en pasado</i></div></li>
+      <li><span>Q2</span><div class="en">As for how I felt, at first I was…, but then…</div></li>
+      <li><span>Q3</span><div class="en">When it comes to…, I'd say… two reasons… So overall…</div></li>
+    </ol>
+    <div class="chips" style="margin-top:8px"><span>went</span><span>felt</span><span>was</span><span>ended up + -ing</span><span>I had always wanted to…</span><span>Looking back,…</span></div>
+    <div class="fx" style="margin-top:8px"><s>as I said in the answer before</s><b>(cada parte la corrige otro examinador: cada respuesta tiene que valer sola)</b></div>
+  </div>
+
+  <div class="card">
+    <h3>Errores típicos al hablar <small style="font:500 13px var(--sans);color:var(--ink-3)">hispanohablantes</small></h3>
+    <div class="fx"><s>but also can be crowded</s><b>but it can also be crowded</b><em>siempre con sujeto</em></div>
+    <div class="fx"><s>a course for learn</s><b>a course to learn</b><em>finalidad: to + infinitivo</em></div>
+    <div class="fx"><s>two persons · people is</s><b>two people · people are</b></div>
+    <div class="fx"><s>I have 25 years</s><b>I'm 25</b></div>
+    <div class="fx"><s>I lost the train</s><b>I missed the train</b></div>
+    <div class="fx"><s>be by your own</s><b>be on your own</b></div>
+    <div class="fx"><s>quite better</s><b>much better</b></div>
+    <div class="fx"><s>do a research · a great work</s><b>do some research · great work</b><em>incontables</em></div>
+    <div class="fx"><s>if you want to success</s><b>if you want to succeed</b></div>
+    <div class="fx"><s>explain me · it depends of</s><b>explain to me · it depends on</b></div>
+    <h3 style="margin-top:12px">Pronuncia distinto</h3>
+    <div class="chips"><span>working <i>≠</i> walking</span><span>plans <i>≠</i> plants</span><span>flights <i>≠</i> flies</span><span>feet <i>≠</i> food</span></div>
+  </div>
+
+  <div class="card" data-mistakes="speaking">
+    <h3>Tus errores más repetidos <small style="font:500 13px var(--sans);color:var(--ink-3)">últimas 3 semanas</small></h3>
+  </div>
+</section>
+
+<!-- ───────────── LISTENING ───────────── -->
+<section id="listening" style="--c:var(--listening)">
+  <h2>Listening <small>~40 min</small></h2>
+  <div class="card">
+    <ol class="steps">
+      <li><span>Antes</span><div>Lee la pregunta y las opciones antes de darle al play. Escucha siempre las 2 veces.</div></li>
+      <li><span>P3</span><div><b>Ambos</b> solo si lo dicen los DOS. Desacuerdo: <span class="en">I'm not so sure · Even so · Hmm · I doubt it</span>. Acuerdo: <span class="en">Exactly · You're absolutely right · Mine too</span>.</div></li>
+      <li><span>P4</span><div>La respuesta buena viene con otras palabras; la opción que repite palabras del audio suele ser la trampa. Atento a <span class="en">should · I'd be careful · what I didn't expect</span>.</div></li>
+    </ol>
+    <p class="muted" style="margin:8px 0 0;color:var(--ink-2)">P3 y P4 son donde más puntos se pierden: opiniones e intención, no datos.</p>
+  </div>
+</section>
+
+<!-- ───────────── CORE ───────────── -->
+<section id="core" style="--c:var(--core)">
+  <h2>Core <small>25 min · 30 s por pregunta · ninguna en blanco</small></h2>
+  <div class="card">
+    <h3>Gramática que más se falla en B2</h3>
+    <ol class="steps">
+      <li><span>So/Neither</span><div>El MISMO auxiliar: <span class="en">I enjoyed it. → So did I.</span> · <span class="en">I haven't finished. → Neither have I.</span> · <span class="en">I enjoy it. → So do I.</span></div></li>
+      <li><span>+ -ing</span><div class="en">look forward to seeing · object to paying · despite being · suggest postponing · accuse sb of lying · without hesitating</div></li>
+      <li><span>Inversión</span><div class="en">Not only did she pass… · Hardly had I sat down when… · Had I known, I wouldn't have… · So tired was he that…</div></li>
+      <li><span>If</span><div class="en">If I won, I would buy… · If I'd listened, I would have a better job now · I'd rather you told me</div></li>
+      <li><span>Modales</span><div><span class="en">can't be</span> (imposible) · <span class="en">must have left</span> (seguro, pasado) · <span class="en">needn't have caught</span> (lo hice y no hacía falta)</div></li>
+      <li><span>Otros</span><div class="en">He told us not to be late · the colleague with whom I shared an office · such bad weather</div></li>
+    </ol>
+  </div>
+  <div class="card">
+    <h3>Conectores que se confunden</h3>
+    <div class="chips">
+      <span><b>whereas</b> <i>contraste en la misma frase</i></span>
+      <span><b>despite</b> <i>+ -ing / nombre</i></span>
+      <span><b>although</b> <i>+ frase</i></span>
+      <span><b>Nevertheless, / However,</b> <i>empieza frase</i></span>
+      <span><b>On the other hand,</b> <i>otra opción</i></span>
+      <span><b>provided</b> <i>solo si</i></span>
+      <span><b>unless</b> <i>a menos que</i></span>
+      <span><b>supposing</b> <i>imagina que</i></span>
+    </div>
+  </div>
+  <div class="two">
+    <div class="card">
+      <h3>Falsos amigos</h3>
+      <div class="fx"><s>actual contract</s><b>current contract</b></div>
+      <div class="fx"><s>argument (de una peli)</s><b>plot</b></div>
+      <div class="fx"><s>installations</s><b>facilities</b></div>
+      <div class="fx"><s>I pretend to start a business</s><b>I intend to</b></div>
+      <div class="fx"><s>propaganda (anuncios)</s><b>advertising</b></div>
+      <div class="fx"><s>conference (del profesor)</s><b>lecture</b></div>
+      <div class="fx"><b>sensible = sensato</b></div>
+    </div>
+    <div class="card">
+      <h3>Colocaciones</h3>
+      <div class="chips"><span>hay fever</span><span>brain drain</span><span>ring road</span><span>flat battery</span><span>earn a living</span><span>tell a lie</span><span>tackle a problem</span><span>pose a threat</span><span>sound advice</span><span>sharp contrast</span><span>book a table</span><span>traffic lights</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── READING ───────────── -->
+<section id="reading" style="--c:var(--reading)">
+  <h2>Reading <small>35 min</small></h2>
+  <div class="card">
+    <ol class="steps">
+      <li><span>Tiempo</span><div>3 + 8 + 8 + 15 min. No gastes de más: guarda energía para el Writing.</div></li>
+      <li><span>P2</span><div>Ordenar: el pronombre va detrás de su sustantivo; <span class="en">the X</span> detrás de <span class="en">a X</span>.</div></li>
+      <li><span>P3-P4</span><div>Lee todas las opiniones o titulares antes de empezar a emparejar.</div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────────── WRITING ───────────── -->
+<section id="writing" style="--c:var(--writing)">
+  <h2>Writing <small>50 min · suele ir al final, ya cansado</small></h2>
+  <div class="bar">
+    <div style="flex:3">P1<small>3′</small></div>
+    <div style="flex:7">P2<small>7′</small></div>
+    <div style="flex:10">P3<small>10′</small></div>
+    <div style="flex:10">P4 inf.<small>10′</small></div>
+    <div style="flex:20">P4 formal<small>20′</small></div>
+  </div>
+  <p style="margin-top:8px;color:var(--ink-2)">No cuentes con corrector ortográfico: las erratas cuentan en P3 y P4.</p>
+
+  <div class="card">
+    <h3>Minuto a minuto</h3>
+    <ol class="steps">
+      <li><span>0-3</span><div>P1: 1-5 palabras y punto. Aquí no puntúa el vocabulario.</div></li>
+      <li><span>3-10</span><div>P2: cuenta cuántas cosas pide la pregunta. 2 frases con punto. Relee.</div></li>
+      <li><span>10-20</span><div>P3: 3 min por respuesta. El último minuto, releer las tres.</div></li>
+      <li><span>20-30</span><div>P4 informal: nombre → cómo te sientes → qué vas a hacer → pregunta → firma.</div></li>
+      <li><span>30-50</span><div>P4 formal: 2 min eligiendo 3 propuestas · 13 escribiendo · 5 releyendo.</div></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Si te bloqueas</h3>
+    <ol class="steps">
+      <li><span>Palabra</span><div>Dilo de otra forma: <span class="en">the place where you leave your bike</span>. Nunca en español.</div></li>
+      <li><span>Idea</span><div>El email de la tarea trae datos (precio, fecha, sitio): úsalos y propón otra fecha, otro sitio o un descuento.</div></li>
+      <li><span>Frase</span><div>Si se te lía, córtala en dos con un punto. Corta y bien gana a larga y rota.</div></li>
+      <li><span>Tiempo</span><div>Termina primero el email formal: es lo que más pesa.</div></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3><span class="tag">P2</span>20-30 palabras · qué + por qué · sin saludo</h3>
+    <div class="model"><span class="words">28</span>I would like to grow tomatoes and herbs <mark>because</mark> I love cooking. I have never had a garden, <mark>so</mark> I would also like to learn from other members.</div>
+  </div>
+
+  <div class="card">
+    <h3><span class="tag">P3</span>30-40 palabras × 3 · donde más se escapa la banda</h3>
+    <p>Para el B2 hace falta un 5 de 5 en cada respuesta. La receta:</p>
+    <ol class="steps">
+      <li><span>1</span><div>Contesta justo lo que preguntan: si piden un sitio, nómbralo.</div></li>
+      <li><span>2</span><div>Razón con <span class="en">because / which</span>.</div></li>
+      <li><span>3</span><div>Una estructura B2: <span class="en">if… · so… that · whereas · which…</span></div></li>
+      <li><span>4</span><div>Punto final. Cada frase, con sujeto y verbo.</div></li>
+    </ol>
+    <p style="margin-top:12px"><b>Tres modelos</b> (chat de un club de deporte):</p>
+    <p class="q">What did you learn as a child?</p>
+    <div class="model"><span class="words">38</span>I learned to play the guitar when I was eight, and I took lessons every week for years. It wasn't always fun, but it taught me patience, <mark>which</mark> has helped me in many other areas of my life.</div>
+    <p class="q">Is it better to exercise alone or with others?</p>
+    <div class="model"><span class="words">39</span>I prefer exercising with other people. In a group, I push myself harder and it's more fun, <mark>whereas</mark> on my own I tend to give up. <mark>That said,</mark> going alone is better if you want to clear your head.</div>
+    <p class="q">I'm visiting your city. Where can I do sport?</p>
+    <div class="model"><span class="words">39</span>You should go to the park by the river. It's the best place to run in the city, and <mark>if you go</mark> early in the morning, it's quiet and cool. Afterwards, have breakfast in one of the cafés nearby.</div>
+  </div>
+
+  <p class="task">La tarea de los dos emails: el club sube la cuota de £30 a £45 para pagar un estudio nuevo. Dos modelos de banda alta.</p>
+
+  <div class="card">
+    <h3><span class="tag">P4</span>Email informal · unas 50 palabras</h3>
+    <div class="model"><span class="words">48</span>Hi Marta,
+Did you see the email about the new fee? <mark>I'm a bit annoyed</mark>, to be honest, because £45 is a lot. Still, the new studio sounds great, so <mark>I'll stay for now</mark>. <mark>Why don't we</mark> suggest a cake sale at the next meeting?
+Speak soon,
+Alex</div>
+    <p style="margin-top:8px">Nombre → cómo te sientes → qué vas a hacer → pregunta → firma.</p>
+  </div>
+
+  <div class="card">
+    <h3><span class="tag">P4</span>Email formal · 120-150 palabras · 4 párrafos</h3>
+    <div class="model"><span class="words">140</span>Dear Mr Shaw,
+
+<mark>I am writing regarding</mark> your email about the increase in the membership fee. <mark>I understand that</mark> the new studio is expensive, <mark>but I was disappointed to learn that</mark> the fee will rise by fifty per cent.
+
+Many members, especially students and retired people, <mark>may not be able to afford it</mark>. <mark>As a result,</mark> some of them might leave the club, <mark>which would mean</mark> even less money for the studio.
+
+<mark>I would like to suggest</mark> a few alternatives. <mark>Firstly,</mark> the club could organise a fundraising event, such as a sponsored run. <mark>Secondly,</mark> local businesses might be willing to sponsor the new studio. <mark>Finally, if</mark> the increase were introduced gradually, members <mark>would</mark> find it much easier to accept.
+
+<mark>I would be grateful if you could</mark> consider these ideas. <mark>I look forward to hearing from you.</mark>
+
+Yours sincerely,
+Alex García</div>
+    <div class="chips" style="margin-top:10px"><span>sin contracciones</span><span><b>Dear Sir or Madam</b> → Yours faithfully</span><span><b>Dear Mr Shaw</b> → Yours sincerely</span><span>en los DOS: cómo te sientes + una propuesta</span></div>
+    <p style="margin-top:8px;color:var(--ink-2)">Es un marco, no un texto para aprender: uno memorizado puntúa 0. Rellénalo con lo que pida la tarea.</p>
+  </div>
+
+  <div class="card">
+    <h3>Mismo mensaje, dos registros</h3>
+    <div class="reg">
+      <div class="h">Informal</div><div class="h">Formal</div>
+      <div>I'm gutted they've cancelled it.</div><div>I was very disappointed to learn that the event has been cancelled.</div>
+      <div>Why don't we do a cake sale?</div><div>One solution would be to organise a cake sale.</div>
+      <div>Can you tell me by Friday?</div><div>I would be grateful if you could let me know by Friday.</div>
+      <div>It's way too expensive.</div><div>Many members may not be able to afford it.</div>
+      <div>I'll help, no problem!</div><div>I would be happy to help organise it.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Propuestas que valen para casi cualquier club</h3>
+    <p>Siempre es un club que cambia algo: la cuota, la fecha, el sitio o el horario. Elige tres:</p>
+    <div class="chips"><span>a fundraising event <i>(a sponsored run, a cake sale, a raffle)</i></span><span>local businesses could sponsor…</span><span>a discount for students and people on low incomes</span><span>paying in instalments</span><span>a different date / venue</span><span>an online option for those who cannot attend</span><span>a survey to ask members</span><span>volunteers to help cut costs</span><span>introduce the change gradually</span></div>
+  </div>
+
+  <div class="card">
+    <h3>Errores típicos al escribir <small style="font:500 13px var(--sans);color:var(--ink-3)">hispanohablantes</small></h3>
+    <div class="fx"><s>Did you saw the email?</s><b>Did you see the email?</b></div>
+    <div class="fx"><s>I am agree with you</s><b>I agree with you</b></div>
+    <div class="fx"><s>I don't mind to pay more</s><b>I don't mind paying more</b></div>
+    <div class="fx"><s>if you want improve</s><b>if you want to improve</b></div>
+    <div class="fx"><s>for help us · for make it safer</s><b>to help us · to make it safer</b></div>
+    <div class="fx"><s>join to the club</s><b>join the club</b></div>
+    <div class="fx"><s>an unique · a great work · all kind of · your childrens</s><b>a unique · great work · all kinds of · your children</b></div>
+    <div class="fx"><s>on a peaceful way · thank you with</s><b>in a peaceful way · thank you for</b></div>
+    <div class="fx"><s>I disagree, cooking shouldn't be taught at school.</s><b>I disagree. Cooking shouldn't be taught at school because…</b><em>nunca una coma entre dos frases</em></div>
+    <div class="fx"><s>So easy to prepare.</s><b>It's really easy to make.</b></div>
+    <div class="fx"><s>english · monday · october</s><b>English · Monday · October</b></div>
+  </div>
+
+  <div class="card">
+    <h3>Antes de enviar cada parte</h3>
+    <ul class="check">
+      <li>Erratas, palabra a palabra</li>
+      <li>Verbos: pasado cuando cuentas algo · <span class="en">did + base</span></li>
+      <li>¿Una coma entre dos frases? → punto o conector</li>
+      <li>¿Cada frase con sujeto y verbo?</li>
+      <li>Preposiciones: <span class="en">in / on / at · to + verbo</span></li>
+      <li>Formal: sin contracciones y con <span class="en">I look forward to hearing from you</span></li>
+    </ul>
+  </div>
+
+  <div class="card" data-mistakes="writing">
+    <h3>Tus errores más repetidos <small style="font:500 13px var(--sans);color:var(--ink-3)">últimas 3 semanas</small></h3>
+  </div>
+</section>
+
+<!-- ───────────── EL DÍA ───────────── -->
+<section id="dia">
+  <h2>El día</h2>
+  <div class="card">
+    <ol class="steps">
+      <li><span>−30′</span><div>En la sede que viene en el email de la convocatoria, 30 minutos antes.</div></li>
+      <li><span>ID</span><div>Documento de identidad ORIGINAL, el de la inscripción. Copias y versiones digitales no suelen valer.</div></li>
+      <li><span>Nada</span><div>Sin reloj. Solo bolígrafo y agua en botella transparente sin etiqueta.</div></li>
+      <li><span>2 h 45</span><div>Seguidas, normalmente con el Speaking primero. Desayuna bien.</div></li>
+      <li><span>Voz</span><div>De camino, 10 minutos hablando en inglés en voz alta.</div></li>
+      <li><span>Micro</span><div>Haz bien la prueba de micro. Habla alto aunque hablen 20 a la vez. No toques «terminar antes».</div></li>
+    </ol>
+  </div>
+</section>
+
+<footer>«Errores típicos»: fallos frecuentes de hispanohablantes. «Tus errores más repetidos»: salen de tus correcciones. <a href="./">Volver a la app</a></footer>
+</main>
+<script>
+// «Tus errores más repetidos» (de tus correcciones de Writing y Speaking, /api/mistakes): el error, cuántas veces
+// y tu ejemplo más reciente. Sin correcciones todavía, o abierta sin el servidor, lo dice.
+for (const box of document.querySelectorAll('[data-mistakes]')) {
+  const c = box.dataset.mistakes;
+  const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+  const note = (t) => { const p = el('p', t); p.style.color = 'var(--ink-2)'; box.append(p); };
+  fetch('api/mistakes?c=' + c).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((m) => {
+    if (!m.top?.length) return note(`Todavía no hay errores en tus correcciones de ${c === 'writing' ? 'Writing' : 'Speaking'}: cuando los haya, saldrán aquí.`);
+    for (const x of m.top) {
+      const fx = el('div', null, 'fx');
+      const ex = x.examples?.[0];
+      if (ex) fx.append(el('s', ex.original), el('b', ex.corrected));
+      fx.append(el('em', `${x.label} · ×${x.n}`));
+      box.append(fx);
+    }
+  }).catch(() => note('No llego al servidor: abre la chuleta desde la app para ver aquí tus errores.'));
+}
+</script>
+</body>
+</html>
