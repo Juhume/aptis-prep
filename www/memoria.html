@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>De memoria</title>
+<meta name="description" content="Conectores, phrasal verbs y frases de B2 para aprender casi de memoria antes del examen Aptis.">
+<meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111316" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+/* Aptis · lista para memorizar: conectores, phrasal verbs y frases de B2, con ejemplos y errores típicos de hispanohablantes. */
+:root {
+  --bg: #f5f3ee; --surface: #fff; --surface-2: #efece5; --ink: #1b1d22; --ink-2: #4a4f59; --ink-3: #8a8f99;
+  --line: #e2ded5; --ok: #1f8a5b; --bad: #c8412b; --star: #c98a00;
+  --c1: #e0532c; --c2: #6a55d4; --c3: #2f6fde; --c4: #0e8a8c; --c5: #b07a00; --c6: #1f8a5b;
+  --serif: ui-serif, "New York", "Iowan Old Style", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111316; --surface: #1a1d22; --surface-2: #22262d; --ink: #ecebe7; --ink-2: #b4b8c0; --ink-3: #7c818b;
+    --line: #2c3038; --ok: #46c08a; --bad: #ff7a5f; --star: #f2b632;
+    --c1: #ff7f57; --c2: #9d8cff; --c3: #6aa1ff; --c4: #3cc1c3; --c5: #f2b632; --c6: #46c08a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111316; --surface: #1a1d22; --surface-2: #22262d; --ink: #ecebe7; --ink-2: #b4b8c0; --ink-3: #7c818b;
+  --line: #2c3038; --ok: #46c08a; --bad: #ff7a5f; --star: #f2b632;
+  --c1: #ff7f57; --c2: #9d8cff; --c3: #6aa1ff; --c4: #3cc1c3; --c5: #f2b632; --c6: #46c08a;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 112px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.45 var(--sans); -webkit-font-smoothing: antialiased; }
+main { max-width: 720px; margin: 0 auto; padding: 0 16px 64px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -.01em; margin: 0; }
+h1 { font-size: 34px; line-height: 1.1; }
+h2 { font-size: 24px; padding-left: 12px; border-left: 5px solid var(--c); margin: 30px 0 12px; }
+h3 { font-size: 15px; font-family: var(--sans); font-weight: 700; color: var(--c); text-transform: uppercase; letter-spacing: .04em; margin: 14px 0 4px; }
+header { padding: 28px 0 10px; }
+header p { color: var(--ink-2); margin: 6px 0 0; }
+header a { color: var(--ink-2); }
+
+.bar { position: sticky; top: 0; z-index: 2; background: var(--bg); margin: 0 -16px; padding: 10px 16px 8px; border-bottom: 1px solid var(--line); }
+.toggles { display: flex; gap: 8px; }
+.toggles button { flex: 1; border: 1.5px solid var(--ink-3); background: var(--surface); color: var(--ink); border-radius: 10px;
+                  padding: 8px 6px; font: 600 14px var(--sans); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.toggles button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+nav { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin-top: 8px; }
+nav::-webkit-scrollbar { display: none; }
+nav a { flex: none; text-decoration: none; font-size: 13px; font-weight: 600; padding: 4px 11px; border-radius: 999px; border: 1.5px solid var(--c); color: var(--c); }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px 14px 10px; margin-bottom: 12px; }
+ul.l { list-style: none; margin: 0; padding: 0; }
+.it { padding: 8px 0 8px 22px; border-top: 1px solid var(--line); position: relative; }
+.card h3 + ul.l .it:first-child, .card > ul.l:first-child .it:first-child { border-top: 0; }
+.it.s::before { content: "★"; position: absolute; left: 0; top: 8px; color: var(--star); font-size: 14px; }
+.it b { font-weight: 700; }
+.it .es { color: var(--ink-2); margin-left: 6px; }
+.it .es::before { content: "· "; color: var(--ink-3); }
+.it .f { display: inline-block; margin-left: 6px; font-size: 13px; font-weight: 700; color: var(--c4); border: 1.5px solid var(--c4); border-radius: 6px; padding: 0 6px; }
+.it i { display: block; font-style: normal; color: var(--ink-2); font-size: 15px; margin-top: 2px; }
+.it i::before { content: "→ "; color: var(--ink-3); }
+.it u { text-decoration: none; display: block; color: var(--bad); font-size: 14px; margin-top: 2px; }
+.it u::before { content: "✗ "; }
+
+.warn { background: var(--surface-2); border-radius: 12px; padding: 10px 14px; color: var(--ink-2); font-size: 15px; margin-top: 14px; }
+
+/* solo ★ */
+body.only .it:not(.s) { display: none; }
+body.only .card:not(:has(.it.s)) { display: none; }
+/* tapar el inglés: se ve el español; tocar descubre */
+body.quiz .it { cursor: pointer; }
+body.quiz .it:not(.show) b, body.quiz .it:not(.show) i, body.quiz .it:not(.show) .f { filter: blur(7px); user-select: none; }
+body.quiz .it:not(.show) u { visibility: hidden; }
+body.quiz .it .es { color: var(--ink); font-weight: 600; }
+footer { margin-top: 36px; color: var(--ink-3); font-size: 13px; }
+footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>De memoria</h1>
+  <p>★ = imprescindible · <a href="chuleta.html">volver a la chuleta</a></p>
+</header>
+
+<div class="bar">
+  <div class="toggles">
+    <button id="only" aria-pressed="false">Solo ★</button>
+    <button id="quiz" aria-pressed="false">Tapar el inglés</button>
+  </div>
+  <nav>
+    <a href="#conectores" style="--c:var(--c1)">Conectores</a>
+    <a href="#phrasal" style="--c:var(--c2)">Phrasal verbs</a>
+    <a href="#opinar" style="--c:var(--c3)">Opinar</a>
+    <a href="#hablar" style="--c:var(--c4)">Hablando</a>
+    <a href="#estructuras" style="--c:var(--c5)">Estructuras B2</a>
+    <a href="#expresiones" style="--c:var(--c6)">Expresiones</a>
+  </nav>
+</div>
+
+<!-- ───────────── CONECTORES ───────────── -->
+<section id="conectores" style="--c:var(--c1)">
+  <h2>Conectores</h2>
+
+  <div class="card"><h3>Añadir</h3><ul class="l">
+    <li class="it s"><b>On top of that,</b><span class="es">además</span><i>It's cheaper. On top of that, it's much faster.</i></li>
+    <li class="it"><b>What's more,</b><span class="es">es más, además</span><i>What's more, the new studio would attract new members.</i></li>
+    <li class="it"><b>Furthermore, / Moreover,</b><span class="es">además (formal)</span><i>Furthermore, many members cannot attend on Saturdays.</i></li>
+    <li class="it s"><b>not only… but also…</b><span class="es">no solo… sino también…</span><i>Running is not only cheap but also great for my head.</i></li>
+    <li class="it"><b>as well as + -ing</b><span class="es">además de</span><i>As well as running, I go to the gym twice a week.</i></li>
+  </ul></div>
+
+  <div class="card"><h3>Contrastar</h3><ul class="l">
+    <li class="it s"><b>However,</b><span class="es">sin embargo · empieza frase</span><i>The plan is good. However, it is too expensive.</i></li>
+    <li class="it s"><b>Although + frase</b><span class="es">aunque</span><i>Although I was exhausted, I finished the race.</i></li>
+    <li class="it s"><b>Despite + -ing / nombre</b><span class="es">a pesar de</span><i>Despite the rain, we went out. · Despite being tired, I kept going.</i><u>despite of</u></li>
+    <li class="it s"><b>whereas / while</b><span class="es">mientras que</span><i>I prefer the mountains, whereas my sister loves the beach.</i></li>
+    <li class="it"><b>On the other hand,</b><span class="es">por otro lado</span><i>Flying is quick. On the other hand, the train is more comfortable.</i></li>
+    <li class="it s"><b>That said, / Having said that,</b><span class="es">dicho esto</span><i>I love my job. That said, I'd like more free time.</i></li>
+    <li class="it"><b>Even so,</b><span class="es">aun así</span><i>It was expensive. Even so, it was worth it.</i></li>
+    <li class="it"><b>Nevertheless,</b><span class="es">no obstante (formal)</span><i>The hotel was expensive. Nevertheless, we had a great time.</i></li>
+  </ul></div>
+
+  <div class="card"><h3>Causa y consecuencia</h3><ul class="l">
+    <li class="it"><b>since / as + frase</b><span class="es">como, ya que</span><i>As it was raining, we stayed at home.</i></li>
+    <li class="it"><b>due to + nombre</b><span class="es">debido a (formal)</span><i>The event was cancelled due to the weather.</i></li>
+    <li class="it s"><b>As a result,</b><span class="es">como resultado</span><i>As a result, some members might leave the club.</i></li>
+    <li class="it s"><b>which means that…</b><span class="es">lo que significa que</span><i>The fee will rise, which means that some people won't be able to pay.</i></li>
+    <li class="it s"><b>That's why…</b><span class="es">por eso</span><i>I love the sea. That's why I miss living near it.</i></li>
+    <li class="it"><b>Therefore,</b><span class="es">por lo tanto (formal)</span><i>Therefore, I would like to suggest an alternative.</i></li>
+  </ul></div>
+
+  <div class="card"><h3>Para · si · ejemplos</h3><ul class="l">
+    <li class="it s"><b>to + verbo</b><span class="es">para</span><i>I'm saving money to travel next summer.</i><u>for help us · for learn</u></li>
+    <li class="it s"><b>so that + can / could</b><span class="es">para que</span><i>Please send it early so that we can plan.</i></li>
+    <li class="it s"><b>unless</b><span class="es">a menos que</span><i>I'll go running unless it rains.</i></li>
+    <li class="it"><b>as long as / provided that</b><span class="es">siempre que</span><i>You can borrow my bike as long as you bring it back.</i></li>
+    <li class="it"><b>Otherwise,</b><span class="es">si no, de lo contrario</span><i>Book early. Otherwise, there won't be any tickets left.</i></li>
+    <li class="it s"><b>For instance,</b><span class="es">por ejemplo</span><i>For instance, last summer we went hiking every weekend.</i></li>
+    <li class="it s"><b>such as + nombre</b><span class="es">como (ejemplos)</span><i>outdoor activities such as hiking or cycling</i></li>
+  </ul></div>
+
+  <div class="card"><h3>Ordenar y cerrar</h3><ul class="l">
+    <li class="it"><b>To begin with, / First of all,</b><span class="es">para empezar</span><i>First of all, I'd like to thank you for your email.</i></li>
+    <li class="it"><b>Secondly, · Apart from that,</b><span class="es">en segundo lugar · aparte de eso</span><i>Apart from that, it's very well connected.</i></li>
+    <li class="it"><b>Finally, · Last but not least,</b><span class="es">por último</span><i>Finally, we could ask local businesses for help.</i></li>
+    <li class="it s"><b>All in all, / Overall,</b><span class="es">en resumen</span><i>All in all, I'd say it was worth it.</i></li>
+  </ul></div>
+
+  <div class="card"><h3>Para contar algo pasado</h3><ul class="l">
+    <li class="it s"><b>At first,</b><span class="es">al principio</span><i>At first, I felt really nervous.</i></li>
+    <li class="it"><b>After a while,</b><span class="es">al cabo de un rato</span><i>After a while, I calmed down.</i></li>
+    <li class="it s"><b>Eventually,</b><span class="es">al final (tras esfuerzo)</span><i>Eventually, we got home safe and sound.</i><u>no es «eventualmente»</u></li>
+    <li class="it s"><b>In the end,</b><span class="es">al final</span><i>In the end, it was a great trip.</i><u>at the end = al final de algo: at the end of the day</u></li>
+    <li class="it"><b>As soon as</b><span class="es">en cuanto</span><i>As soon as I finish work, I go for a run.</i></li>
+    <li class="it"><b>By the time</b><span class="es">para cuando</span><i>By the time we arrived, the train had left.</i></li>
+    <li class="it"><b>Meanwhile,</b><span class="es">mientras tanto · empieza frase</span><i>I cooked dinner. Meanwhile, my friends set the table.</i><u>no une dos frases con coma</u></li>
+  </ul></div>
+
+  <div class="card"><h3>Trampas</h3><ul class="l">
+    <li class="it s"><b>actually</b><span class="es">en realidad</span><i>Actually, I prefer the train.</i><u>actualmente = currently / nowadays</u></li>
+    <li class="it"><b>In my opinion,</b><span class="es">en mi opinión</span><i>In my opinion, it should be free.</i><u>In my humble opinion I think…</u></li>
+  </ul></div>
+</section>
+
+<!-- ───────────── PHRASAL VERBS ───────────── -->
+<section id="phrasal" style="--c:var(--c2)">
+  <h2>Phrasal verbs</h2>
+
+  <div class="card"><h3>Para los emails del club · y su versión formal</h3><ul class="l">
+    <li class="it s"><b>call off</b><span class="f">cancel</span><span class="es">cancelar</span><i>They've called off the trip to Lisbon.</i></li>
+    <li class="it s"><b>put off</b><span class="f">postpone</span><span class="es">aplazar</span><i>Can we put off the meeting until Friday?</i></li>
+    <li class="it s"><b>go up</b><span class="f">increase / rise</span><span class="es">subir (precios)</span><i>The fee is going up to £45.</i></li>
+    <li class="it s"><b>come up with</b><span class="f">suggest / propose</span><span class="es">idear</span><i>We need to come up with a better plan.</i></li>
+    <li class="it"><b>set up</b><span class="f">organise</span><span class="es">montar</span><i>We could set up a cake sale.</i></li>
+    <li class="it"><b>look into</b><span class="f">consider / investigate</span><span class="es">estudiar, mirar</span><i>Could you look into other venues?</i></li>
+    <li class="it s"><b>find out</b><span class="f">discover / learn</span><span class="es">enterarse, averiguar</span><i>I've just found out that the trip has been cancelled.</i></li>
+    <li class="it"><b>go ahead</b><span class="f">take place</span><span class="es">seguir adelante, celebrarse</span><i>The trip will not go ahead.</i></li>
+    <li class="it"><b>sort out</b><span class="f">resolve</span><span class="es">solucionar</span><i>I'm sure we can sort it out.</i></li>
+    <li class="it"><b>get back to</b><span class="f">reply to</span><span class="es">contestar</span><i>Get back to me when you can! → I look forward to your reply.</i></li>
+  </ul></div>
+
+  <div class="card"><h3>Para hablar de ti</h3><ul class="l">
+    <li class="it s"><b>take up</b><span class="es">empezar (un hobby)</span><i>I took up running a few years ago.</i></li>
+    <li class="it"><b>get into</b><span class="es">aficionarse</span><i>I'm trying to get into the habit of reading.</i></li>
+    <li class="it"><b>give up</b><span class="es">dejar, rendirse</span><i>I almost gave up, but I kept going.</i></li>
+    <li class="it s"><b>end up + -ing</b><span class="es">acabar (haciendo)</span><i>We got lost and ended up at a village festival.</i></li>
+    <li class="it s"><b>look forward to + -ing</b><span class="es">tener ganas de</span><i>I'm looking forward to seeing you.</i><u>looking forward to see</u></li>
+    <li class="it s"><b>work out</b><span class="es">hacer ejercicio · resolver</span><i>I work out three times a week.</i><u>«a workout» es el nombre</u></li>
+    <li class="it"><b>get on (well) with</b><span class="es">llevarse bien</span><i>I get on really well with my neighbour.</i></li>
+    <li class="it"><b>grow up</b><span class="es">criarse</span><i>I grew up near the sea, so I really miss it.</i></li>
+    <li class="it"><b>keep up with</b><span class="es">seguir el ritmo</span><i>It's hard to keep up with everything at work.</i></li>
+    <li class="it"><b>catch up on</b><span class="es">ponerse al día</span><i>At Christmas we catch up on each other's news.</i></li>
+    <li class="it"><b>look after</b><span class="es">cuidar</span><i>My parents looked after my plants while I was away.</i></li>
+    <li class="it"><b>pick up</b><span class="es">recoger · aprender de oídas</span><i>I picked up some Italian on holiday.</i></li>
+  </ul></div>
+
+  <div class="card"><h3>Para contar historias</h3><ul class="l">
+    <li class="it s"><b>turn into</b><span class="es">convertirse en</span><i>The light snow turned into a snowstorm.</i><u>became into</u></li>
+    <li class="it s"><b>run out of</b><span class="es">quedarse sin</span><i>We ran out of time.</i></li>
+    <li class="it"><b>set off</b><span class="es">salir de viaje</span><i>We set off early in the morning.</i></li>
+    <li class="it"><b>take off</b><span class="es">despegar</span><i>The flights couldn't take off.</i></li>
+    <li class="it"><b>fall over</b><span class="es">caerse</span><i>The path was so icy that I kept falling over.</i></li>
+    <li class="it"><b>figure out</b><span class="es">entender cómo, resolver</span><i>I couldn't figure out how to fix it.</i></li>
+    <li class="it"><b>deal with</b><span class="es">ocuparse de, lidiar con</span><i>I have to deal with a lot of emails at work.</i></li>
+    <li class="it"><b>put up with</b><span class="es">aguantar</span><i>I can't put up with so much noise.</i></li>
+    <li class="it"><b>miss out on</b><span class="es">perderse</span><i>I didn't want to miss out on the trip.</i></li>
+    <li class="it"><b>bring up</b><span class="es">sacar un tema</span><i>I'll bring it up at the next meeting.</i></li>
+  </ul></div>
+</section>
+
+<!-- ───────────── OPINAR ───────────── -->
+<section id="opinar" style="--c:var(--c3)">
+  <h2>Opinar</h2>
+  <div class="card"><ul class="l">
+    <li class="it s"><b>I'd say (that)…</b><span class="es">yo diría que</span><i>I'd say the train is the best option.</i></li>
+    <li class="it s"><b>As far as I'm concerned,</b><span class="es">en lo que a mí respecta</span><i>As far as I'm concerned, public transport should be cheaper.</i></li>
+    <li class="it"><b>Personally, I think…</b><span class="es">personalmente, creo</span><i>Personally, I think cooking should be taught at home.</i></li>
+    <li class="it"><b>I'm convinced that…</b><span class="es">estoy convencido de que</span><i>I'm convinced that learning never stops.</i></li>
+    <li class="it s"><b>I see your point, but…</b><span class="es">entiendo lo que dices, pero</span><i>I see your point, but apps can't replace real conversation.</i></li>
+    <li class="it"><b>I couldn't agree more.</b><span class="es">totalmente de acuerdo</span><i>I couldn't agree more: music should be compulsory.</i><u>I am agree</u></li>
+    <li class="it"><b>I'm not so sure.</b><span class="es">no lo tengo tan claro</span><i>I'm not so sure. It depends on the person.</i></li>
+    <li class="it"><b>I'm in two minds about it.</b><span class="es">tengo sentimientos encontrados</span><i>I'm in two minds about it: it's useful but expensive.</i></li>
+    <li class="it s"><b>There are two main reasons. First,… On top of that,…</b><span class="es">dos razones</span><i>There are two main reasons. First, it's cheaper. On top of that, it's greener.</i></li>
+    <li class="it s"><b>The main advantage of… is…, whereas…</b><span class="es">la gran ventaja</span><i>The main advantage of the train is comfort, whereas the plane is faster.</i></li>
+    <li class="it s"><b>If I had to choose, I'd go for…</b><span class="es">si tuviera que elegir</span><i>If I had to choose, I'd go for the mountains.</i></li>
+    <li class="it"><b>I'd rather… than…</b><span class="es">prefiero… a…</span><i>I'd rather take the train than fly.</i></li>
+  </ul></div>
+</section>
+
+<!-- ───────────── HABLANDO ───────────── -->
+<section id="hablar" style="--c:var(--c4)">
+  <h2>Hablando · ganar tiempo y arreglarlo</h2>
+  <div class="card"><ul class="l">
+    <li class="it s"><b>That's an interesting question. Let me think…</b><span class="es">déjame pensar</span><i>(y sigues: I'd say…)</i></li>
+    <li class="it s"><b>What I mean is…</b><span class="es">lo que quiero decir es</span><i>What I mean is, it's not about the money.</i></li>
+    <li class="it"><b>Let me put it another way.</b><span class="es">dicho de otra forma</span><i>Let me put it another way: it's a question of time.</i></li>
+    <li class="it s"><b>Sorry, I mean…</b><span class="es">perdón, quiero decir</span><i>It's on Tuesday — sorry, I mean Thursday.</i></li>
+    <li class="it s"><b>As for… / When it comes to…</b><span class="es">en cuanto a</span><i>As for how I felt, I was really proud.</i></li>
+    <li class="it"><b>Looking back,</b><span class="es">mirándolo ahora</span><i>Looking back, it was the best decision I've made.</i></li>
+    <li class="it"><b>To be honest,</b><span class="es">la verdad</span><i>To be honest, I was a bit scared.</i></li>
+    <li class="it s"><b>It looks as if… · They seem to be…</b><span class="es">parece que</span><i>It looks as if they've just finished a long walk.</i><u>what it seems like a…</u></li>
+    <li class="it"><b>I can't say for sure, but they might be…</b><span class="es">no lo sé seguro</span><i>I can't say for sure, but they might be colleagues.</i></li>
+    <li class="it"><b>Judging by…, I'd say…</b><span class="es">a juzgar por</span><i>Judging by their clothes, I'd say it's winter.</i></li>
+  </ul></div>
+</section>
+
+<!-- ───────────── ESTRUCTURAS ───────────── -->
+<section id="estructuras" style="--c:var(--c5)">
+  <h2>Estructuras B2</h2>
+  <div class="card"><ul class="l">
+    <li class="it s"><b>The more…, the more…</b><span class="es">cuanto más…, más…</span><i>The more I run, the better I feel.</i></li>
+    <li class="it s"><b>I'm used to + -ing</b><span class="es">estoy acostumbrado a</span><i>I'm used to getting up early.</i><u>no confundir: I used to play the guitar = antes tocaba</u></li>
+    <li class="it s"><b>If I had known…, I would have…</b><span class="es">si hubiera sabido…, habría…</span><i>If I had known about the strike, I would have taken the bus.</i></li>
+    <li class="it s"><b>so + adjetivo + that · such a + adj + nombre + that</b><span class="es">tan… que</span><i>It was so quiet that I could hear the birds. · It was such a long day that I fell asleep.</i></li>
+    <li class="it s"><b>What I like most about… is…</b><span class="es">lo que más me gusta de</span><i>What I like most about my city is its parks.</i></li>
+    <li class="it"><b>It's (not) worth + -ing</b><span class="es">(no) merece la pena</span><i>It's worth visiting in spring.</i></li>
+    <li class="it"><b>I wish I had… / If only…</b><span class="es">ojalá tuviera</span><i>I wish I had more free time.</i></li>
+    <li class="it"><b>It's the first time I've…</b><span class="es">es la primera vez que</span><i>It's the first time I've done an exam like this.</i></li>
+    <li class="it"><b>have something done</b><span class="es">que te hagan algo</span><i>I had my bike repaired.</i></li>
+    <li class="it"><b>I'd rather you + pasado</b><span class="es">preferiría que tú</span><i>I'd rather you told me in advance.</i></li>
+  </ul></div>
+</section>
+
+<!-- ───────────── EXPRESIONES ───────────── -->
+<section id="expresiones" style="--c:var(--c6)">
+  <h2>Expresiones naturales</h2>
+  <div class="card"><ul class="l">
+    <li class="it s"><b>make the most of</b><span class="es">aprovechar al máximo</span><i>We should make the most of the good weather.</i></li>
+    <li class="it s"><b>at short notice</b><span class="es">con poco tiempo de aviso</span><i>The trip was cancelled at short notice.</i></li>
+    <li class="it s"><b>in the long run</b><span class="es">a la larga</span><i>In the long run, it will save money.</i></li>
+    <li class="it"><b>get the hang of it</b><span class="es">pillarle el truco</span><i>Skiing was hard, but I eventually got the hang of it.</i></li>
+    <li class="it"><b>I can't wait to…</b><span class="es">estoy deseando</span><i>I can't wait to see you!</i></li>
+    <li class="it"><b>It's a shame that…</b><span class="es">es una pena que</span><i>It's a shame that the café is closing.</i></li>
+    <li class="it"><b>It's not my cup of tea.</b><span class="es">no es lo mío</span><i>Golf isn't really my cup of tea.</i></li>
+    <li class="it"><b>keep in touch</b><span class="es">seguir en contacto</span><i>Let's keep in touch!</i></li>
+    <li class="it"><b>sooner or later</b><span class="es">tarde o temprano</span><i>Sooner or later, everyone has to change.</i></li>
+  </ul></div>
+  <p class="warn">Frases sueltas, sí: úsalas cuando encajen. Textos enteros aprendidos, no: un texto memorizado puntúa 0. En el email formal, mejor el verbo de la etiqueta verde que el phrasal verb.</p>
+</section>
+
+<footer>Los ✗ en rojo son errores típicos de hispanohablantes (o notas para no confundirse). <a href="chuleta.html">Chuleta</a> · <a href="./">Volver a la app</a></footer>
+</main>
+<script>
+// «Solo ★» y «Tapar el inglés»: se recuerdan en este navegador; en modo tapar, tocar una fila la descubre
+const body = document.body;
+const keep = (k, v) => { try { localStorage.setItem('memoria:' + k, v ? '1' : ''); } catch (e) {} };
+const read = (k) => { try { return localStorage.getItem('memoria:' + k) === '1'; } catch (e) { return false; } };
+for (const id of ['only', 'quiz']) {
+  const b = document.getElementById(id);
+  const set = (on) => { body.classList.toggle(id, on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); };
+  set(read(id));
+  b.addEventListener('click', () => {
+    const on = !body.classList.contains(id);
+    set(on); keep(id, on);
+    if (id === 'quiz') document.querySelectorAll('.it.show').forEach((el) => el.classList.remove('show'));
+  });
+}
+document.addEventListener('click', (e) => {
+  const it = e.target.closest('.it');
+  if (it && body.classList.contains('quiz')) it.classList.toggle('show');
+});
+</script>
+</body>
+</html>
