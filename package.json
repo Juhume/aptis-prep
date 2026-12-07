@@ -1,0 +1,13 @@
+{
+  "name": "aptis-prep",
+  "private": true,
+  "description": "Browser checks for the Aptis Prep PWA (optional): build/e2e.mjs and build/shot.mjs",
+  "type": "module",
+  "scripts": {
+    "e2e": "node build/e2e.mjs",
+    "shot": "node build/shot.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.48.0"
+  }
+}

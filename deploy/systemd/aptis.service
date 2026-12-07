@@ -1,0 +1,24 @@
+# Aptis Prep server as a systemd USER unit (it runs as you, so the Claude Code CLI uses your login).
+# Assumes the repo is in ~/aptis-prep with a venv in it (README > Full setup): change the paths below if not;
+# without a venv, use /usr/bin/python3 in ExecStart.
+#
+#   cp deploy/systemd/aptis.service ~/.config/systemd/user/
+#   systemctl --user daemon-reload && systemctl --user enable --now aptis
+#   loginctl enable-linger "$USER"     # keep it running when you are logged out
+#
+# Settings come from ~/aptis-prep/.env (the app reads it itself).
+[Unit]
+Description=Aptis Prep server
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/aptis-prep
+ExecStart=%h/aptis-prep/venv/bin/python server/app.py
+# where the `claude` binary lives, if it is not in the default PATH of user services
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

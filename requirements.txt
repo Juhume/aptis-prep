@@ -1,0 +1,6 @@
+# Optional: only for audio generation (build/build.py without --no-tts) and Speaking transcription.
+# The server itself uses the Python standard library only.
+faster-whisper      # Speaking transcription (server/transcribe.py)
+kokoro-onnx         # Listening and prompt audio (build/tts.py, build/sala.py)
+soundfile
+numpy

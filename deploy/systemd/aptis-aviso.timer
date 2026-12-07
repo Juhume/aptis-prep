@@ -1,0 +1,14 @@
+# When the daily reminder goes out. Change the time (and the time zone) to suit you.
+#
+#   cp deploy/systemd/aptis-aviso.* ~/.config/systemd/user/
+#   systemctl --user daemon-reload && systemctl --user enable --now aptis-aviso.timer
+#   systemctl --user start aptis-aviso.service     # send one now, to test it
+[Unit]
+Description=Aptis Prep daily reminder
+
+[Timer]
+OnCalendar=*-*-* 08:00:00 Europe/Madrid
+Persistent=true
+
+[Install]
+WantedBy=timers.target

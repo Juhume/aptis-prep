@@ -1,0 +1,13 @@
+# Daily Telegram reminder (optional): sends today's tasks. Started by aptis-aviso.timer.
+# Needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID in ~/aptis-prep/.env and the server running.
+# Outside the plan (before the start date or after the exam) it sends nothing.
+[Unit]
+Description=Aptis Prep daily reminder
+Wants=aptis.service
+After=aptis.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/aptis-prep
+# the reminder only needs the standard library: /usr/bin/python3 works too
+ExecStart=%h/aptis-prep/venv/bin/python server/aviso.py
